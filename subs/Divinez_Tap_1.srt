@@ -189,7 +189,7 @@ Anh hai, anh không sao chứ?
 
 45
 00:04:20,230 --> 00:04:22,870
-Anh vừa mơ một giấc mơ kỳ lạ nhất.
+Quả đúng là một giấc mơ kỳ lạ.
 
 46
 00:04:23,370 --> 00:04:26,170
@@ -236,7 +236,7 @@ Vậy mà anh lại cảm thấy bình yên một cách kỳ lạ.
 56
 00:04:54,470 --> 00:04:58,070
 Nghe mơ hồ quá,
-em chẳng tài nào hình dung ra được.
+chẳng tài nào hình dung ra được nhỉ.
 
 57
 00:04:59,150 --> 00:05:00,240
@@ -257,7 +257,7 @@ Suýt chút là được rồi!
 61
 00:05:12,370 --> 00:05:15,590
 Người thắng lần này là
-một học sinh cấp ba giống tụi mình nữa chứ.
+một học sinh cấp ba giống tụi mình đấy.
 
 62
 00:05:15,750 --> 00:05:17,010
@@ -290,7 +290,7 @@ Hikari-chan dạo này khỏe không?
 
 69
 00:05:33,870 --> 00:05:36,690
-Nó đang háo hức cho chuyến dã ngoại
+Em ấy đang háo hức cho chuyến dã ngoại
 của trường tuần sau lắm.
 
 70
@@ -361,7 +361,7 @@ Mày muốn gây sự với tao à?!
 
 86
 00:06:30,930 --> 00:06:32,620
-Biến khỏi đây ngay!
+Tao đã bảo mày miến khỏi đây rồi cơ mà!
 
 87
 00:06:32,730 --> 00:06:34,790
@@ -399,7 +399,7 @@ Thằng này bị làm sao vậy?
 
 95
 00:06:56,890 --> 00:07:00,240
-Em biếu các anh cơm nắm của em,
+Em sẽ cho các anh cơm nắm của em,
 nên hãy tha cho cậu ấy nhé!
 
 96
@@ -889,11 +889,11 @@ Ta đã bảo ngươi bình tĩnh lại!
 211
 00:15:30,770 --> 00:15:33,950
 Ta trông thì giống thú bông,
-nhưng đó không phải hình dạng thật của ta!
+nhưng đây không phải hình dạng thật của ta!
 
 212
 00:15:34,450 --> 00:15:36,200
-Ta là Gabwelius.
+Tên của ta là Gabwelius.
 
 213
 00:15:36,470 --> 00:15:38,830
@@ -906,7 +906,7 @@ Gab? Linh thể?
 
 215
 00:15:41,230 --> 00:15:42,700
-Thê đúng là ma thật rồi còn gì.
+Thế đúng là ma thật rồi còn gì.
 
 216
 00:15:42,990 --> 00:15:45,460
