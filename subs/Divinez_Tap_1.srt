@@ -880,7 +880,7 @@ Mà khoan, thú bông cũng biết bay luôn à?
 
 210
 00:15:29,130 --> 00:15:30,570
-Ta đã bảo ngươi bình tĩnh lại!
+Ta đã bảo ngươi bình tĩnh lại mà!
 
 211
 00:15:30,770 --> 00:15:33,950
@@ -914,12 +914,11 @@ Ngươi đã giành được cơ hội thay đổi vận mệnh.
 
 218
 00:15:50,430 --> 00:15:53,220
-Sáu người các ngươi đã được chọn bởi
-những lá Vận Mệnh Giả
+Sáu người được chọn bởi những lá Vận Mệnh Giả
 
 219
 00:15:53,250 --> 00:15:58,470
-để tranh tài giành lấy sức mạnh thay đổi Vận Mệnh
+sẽ tranh tài giành lấy sức mạnh thay đổi Vận Mệnh
 qua những trận đấu Vanguard.
 
 220
@@ -1067,8 +1066,7 @@ em phải nằm viện một thời gian.
 
 252
 00:18:01,250 --> 00:18:03,970
-Này, sao anh lại
-ủ rũ hơn cả em vậy?!
+Này, sao anh lại ủ rũ hơn cả em vậy?!
 
 253
 00:18:04,350 --> 00:18:06,770
@@ -1130,7 +1128,7 @@ từ khi mình còn nhỏ.
 266
 00:18:42,370 --> 00:18:47,680
 "Dẫu chỉ là một tia sáng mong manh, thì Kỳ Tích
-sẽ chỉ giáng xuống (Vũ Giáng) với những ai dám vươn tay mình ra"
+vẫn sẽ giáng xuống (Vũ Giáng) với những ai dám vươn tay mình ra"
 
 267
 00:18:49,010 --> 00:18:51,020
@@ -1301,8 +1299,8 @@ Lyrical Monasterio.
 
 306
 00:20:46,070 --> 00:20:49,140
-Quốc gia nổi tiếng
-với công nghệ khoa học tiên tiến, Brandt Gate.
+Quốc gia nổi tiếng với công nghệ khoa học tiên tiến, 
+Brandt Gate.
 
 307
 00:20:49,810 --> 00:20:53,140
@@ -1372,7 +1370,7 @@ Vâng ạ.
 
 323
 00:21:35,250 --> 00:21:37,100
-Đầu tiên, em cần chuẩn bị.
+Đầu tiên là chuẩn bị trước trận đấu.
 
 324
 00:21:37,750 --> 00:21:40,650
