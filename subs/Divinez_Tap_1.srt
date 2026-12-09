@@ -4,12 +4,12 @@ Vanguard.
 
 2
 00:00:20,070 --> 00:00:23,970
-Một trò chơi thẻ bài được con người
+Đó chính là một trò chơi thẻ bài được con người
 yêu thích từ thuở xa xưa.
 
 3
 00:00:24,770 --> 00:00:28,810
-Những cuộc gặp gỡ giữa thẻ bài và con người
+Những cuộc gặp gỡ giữa những lá bài và con người
 nhiều như sao trên trời.
 
 4
@@ -19,59 +19,58 @@ cũng nhiều như sao trên trời.
 
 5
 00:00:33,070 --> 00:00:37,750
-Tâm tư gửi gắm qua thẻ bài
-có thể vượt qua cả quy luật của thế giới này.
+Những tâm niệm kết nối gửi gắm qua những lá bài
+có thể vượt qua cả quy luật của chính thế giới này.
 
 6
 00:00:43,770 --> 00:00:47,110
-Sáu lá bài được định mệnh dẫn lối...
+Sáu lá bài được vận mệnh dẫn lối...
 
 7
 00:00:47,390 --> 00:00:49,370
-Sáu số phận đan xen.
+Sáu vận mệnh đan xen.
 
 8
 00:00:50,730 --> 00:00:54,370
-Nhờ những ước nguyện tha thiết, sáu người
-đã được chọn làm Người Định Mệnh.
+Từ những ước nguyện tha thiết, các Vận Mệnh Giả đã hiện thân.
 
 9
 00:00:55,370 --> 00:00:58,500
-Một người tìm kiếm phép màu,
-một người mơ trở thành vô song,
+Người tìm kiếm Kỳ Tích,
+Người ước mơ trở nên Vô Song,
 
 10
 00:00:58,890 --> 00:01:03,050
-một người vươn tay tới điều cấm kỵ,
-một người bước trên con đường luôn đổi thay,
+Người vươn tay tới những điều Cấm Kỵ,
+Người bước trên con đường Vạn Hóa (luôn đổi thay),
 
 11
 00:01:03,550 --> 00:01:07,430
-một người phải trở thành ngôi sao dẫn lối,
-một người tìm kiếm chân lý trong số không.
+Người phải trở thành kẻ Dẫn Lối,
+Người tìm kiếm chân lý từ Số Không.
 
 12
 00:01:08,270 --> 00:01:12,640
-Người Định Mệnh sẽ đáp lời những ai
-khao khát chân lý hơn bất kỳ ai.
+Với những người mang ước nguyện mãnh liệt hơn bất kỳ ai,
+Vận Mệnh Giả sẽ hồi đáp lại họ.
 
 13
 00:01:13,490 --> 00:01:18,060
-Trên vùng đất nơi số phận đan xen này,
-ai sẽ là người đầu tiên?
+Trên vùng đất nơi những mối duyên được kết nối này,
+liệu ai sẽ trở thành người đầu tiên người đầu tiên?
 
 14
 00:01:18,670 --> 00:01:21,980
 Người đầu tiên có được lá bài
-sẽ thay đổi số phận của mình...
+có thể thay thay đổi Vận Mệnh của mình...
 
 15
 00:01:59,270 --> 00:02:02,720
-{\an8}Người Định Mệnh của Phép Màu
+{\an8} Vận Mệnh Giả của Kỳ Tích
 
 16
 00:02:01,990 --> 00:02:04,150
-Anh hai, sắp bắt đầu rồi kìa!
+Anh hai, sắp bắt đầu rồi đó!
 
 17
 00:02:05,690 --> 00:02:07,400
@@ -79,7 +78,7 @@ Stand up, Vanguard.
 
 18
 00:02:07,790 --> 00:02:09,900
-Nhanh lên, bắt đầu rồi kìa!
+Nhanh lên nào, bắt đầu rồi kìa!
 
 19
 00:02:10,650 --> 00:02:11,700
@@ -88,7 +87,7 @@ Anh đang xem mà.
 20
 00:02:11,970 --> 00:02:15,910
 Sao anh chẳng hào hứng gì vậy?
-Chung kết Deluxe đấy, biết không?
+Là Deluxe đấy, trận chung kết đấy?
 
 21
 00:02:16,150 --> 00:02:19,830
@@ -97,7 +96,7 @@ dọn bàn ăn đi em.
 
 22
 00:02:21,670 --> 00:02:23,500
-Này, anh biết em nghe thấy rồi nhé.
+Này, anh biết em nghe thấy rồi đấy.
 
 23
 00:02:26,250 --> 00:02:29,090
@@ -105,11 +104,11 @@ Nhà vô địch Deluxe lần thứ hai là...
 
 24
 00:02:29,250 --> 00:02:31,380
-Raika Koshiba!
+Koshiba Raika!
 
 25
 00:02:34,550 --> 00:02:36,310
-Lại chỉ thiếu chút xíu nữa thôi.
+Vậy là lại không thể chạm tới sao.
 
 26
 00:02:36,650 --> 00:02:38,560
@@ -129,7 +128,7 @@ Trận đấu đỉnh quá đi!
 
 30
 00:02:54,230 --> 00:02:56,700
-Em định khóc hay định ăn? Chọn một thôi.
+Khóc hay ăn thì chọn một thôi chứ?.
 
 31
 00:02:57,790 --> 00:02:59,330
@@ -137,20 +136,20 @@ Món hầm ngon thật đấy.
 
 32
 00:02:59,690 --> 00:03:01,620
-Em chắc là em muốn ăn món hầm chứ?
+Em chắc là em chỉ muốn ăn món hầm chứ?
 
 33
 00:03:01,950 --> 00:03:04,580
-Em đã giữ được sức khỏe
-trọn một năm rồi-
+Năm vừa rồi tình trạng sức khỏe của em khá tốt,
+đáng lẽ mình nên-
 
 34
 00:03:04,710 --> 00:03:07,750
-Em đã bảo anh đừng làm quá lên mà.
+Em đã bảo anh đừng có làm quá lên mà.
 
 35
 00:03:08,190 --> 00:03:10,840
-Có phải ngày kỷ niệm gì đâu.
+Cũng có phải ngày kỷ niệm hay gì đâu.
 
 36
 00:03:11,250 --> 00:03:14,090
@@ -158,15 +157,15 @@ Với lại, em thích món hầm lắm.
 
 37
 00:03:14,730 --> 00:03:16,600
-Được rồi, tùy em vậy.
+Được rồi, miễn là em thấy ổn.
 
 38
 00:03:48,750 --> 00:03:50,230
-Đây là đâu?
+Chỗ này, là đâu?
 
 39
 00:03:51,210 --> 00:03:52,130
-Khoan đã...
+Mà khoan ...
 
 40
 00:03:55,210 --> 00:03:57,140
@@ -174,11 +173,11 @@ Chuyện quái gì đang xảy ra thế này?!
 
 41
 00:04:02,730 --> 00:04:03,850
-Ai...
+Người đó...
 
 42
 00:04:05,330 --> 00:04:06,400
-thế kia?
+là ai vậy?
 
 43
 00:04:12,710 --> 00:04:14,610
@@ -194,12 +193,12 @@ Anh vừa mơ một giấc mơ kỳ lạ nhất.
 
 46
 00:04:23,370 --> 00:04:26,170
-Kiểu mơ mà chỉ tuổi dậy thì mới thấy à?
+Là kiểu mơ mà chỉ tuổi dậy thì mới thấy á?
 
 47
 00:04:26,610 --> 00:04:29,880
-Em nói gì vậy?
-Em nghĩ anh là ai hả?
+Em nói kiểu gì vậy?
+Em nghĩ anh trai em là người như nào hả?
 
 48
 00:04:30,030 --> 00:04:33,260
@@ -212,15 +211,15 @@ Tiếc là em chẳng nhớ nổi.
 
 50
 00:04:36,590 --> 00:04:39,010
-Ờm, em có định nghe anh kể không đấy?
+Ano, em có định nghe anh kể không đấy?
 
 51
 00:04:39,230 --> 00:04:40,430
-Úi, anh kể đi.
+Vâng, xin mời.
 
 52
 00:04:41,330 --> 00:04:44,310
-Kiểu như, cả thị trấn lơ lửng trên không.
+Kiểu như, cả thị trấn lơ lửng trên bầu trời.
 
 53
 00:04:44,850 --> 00:04:47,080
@@ -228,20 +227,20 @@ Và đó là nơi anh chưa từng đến bao giờ.
 
 54
 00:04:47,850 --> 00:04:50,440
-Có một sinh vật gì đó bay qua đầu anh.
+Rồi còn có một sinh vật gì đó bay qua đầu anh nữa.
 
 55
 00:04:50,850 --> 00:04:54,360
-Vậy mà anh lại thấy bình yên lạ thường.
+Vậy mà anh lại cảm thấy bình yên một cách kỳ lạ.
 
 56
 00:04:54,470 --> 00:04:58,070
 Nghe mơ hồ quá,
-em chẳng hình dung ra được.
+em chẳng tài nào hình dung ra được.
 
 57
 00:04:59,150 --> 00:05:00,240
-Ừ, cũng đúng.
+Ừ, đúng thật.
 
 58
 00:05:04,990 --> 00:05:07,370
@@ -249,16 +248,16 @@ Trận Deluxe hôm qua đỉnh thật!
 
 59
 00:05:08,090 --> 00:05:10,790
-Tao cứ tưởng Taizo Kiyokura sẽ thắng chứ.
+Cứ tưởng Kiyokura Taizo thắng chắc rồi chứ.
 
 60
 00:05:10,870 --> 00:05:12,170
-Suýt nữa là được rồi!
+Suýt chút là được rồi!
 
 61
 00:05:12,370 --> 00:05:15,590
-Người thắng lại là
-một học sinh cấp ba giống tụi mình.
+Người thắng lần này là
+một học sinh cấp ba giống tụi mình nữa chứ.
 
 62
 00:05:15,750 --> 00:05:17,010
@@ -271,19 +270,19 @@ Akina.
 64
 00:05:19,390 --> 00:05:22,390
 - Đi căng-tin không?
-- Thôi, hôm nay tao mang cơm rồi.
+- Thôi, hôm nay tớ mang cơm rồi.
 
 65
 00:05:23,150 --> 00:05:24,910
-Lại ăn đồ thừa nữa à?
+Lại ăn đồ còn lại từ hôm trước nữa à?
 
 66
 00:05:25,020 --> 00:05:26,520
-Không, tao tự làm cơm nắm mà.
+Tớ tự làm cơm nắm mà.
 
 67
 00:05:28,490 --> 00:05:30,150
-Hikari dạo này khỏe không?
+Hikari-chan dạo này khỏe không?
 
 68
 00:05:30,690 --> 00:05:33,400
@@ -291,8 +290,8 @@ Hikari dạo này khỏe không?
 
 69
 00:05:33,870 --> 00:05:36,690
-Nó đang háo hức chuyến dã ngoại
-của trường tuần sau.
+Nó đang háo hức cho chuyến dã ngoại
+của trường tuần sau lắm.
 
 70
 00:05:37,390 --> 00:05:39,490
@@ -300,16 +299,16 @@ Tốt quá, nghe vậy là mừng rồi.
 
 71
 00:05:43,070 --> 00:05:44,330
-Mikoto kìa!
+Mikoto-sama kìa!
 
 72
 00:05:44,770 --> 00:05:47,500
 - Ai cơ?
-- Đồ ngốc! Thần tượng đấy!
+- Ngáo này! Là idol đấy!
 
 73
 00:05:47,670 --> 00:05:51,670
-Dạo này ngày nào cô ấy cũng đến trường
+Dạo này ngày nào ẻm cũng đến trường
 để tập trung việc học hơn.
 
 74
@@ -318,7 +317,7 @@ Không thể nào! Dễ thương quá đi!
 
 75
 00:05:55,050 --> 00:05:56,630
-Gặp lại sau nhé, Mikoto.
+Gặp lại sau nhé, Mikoto-chan.
 
 76
 00:05:56,710 --> 00:05:57,970
@@ -334,27 +333,27 @@ Gặp lại sau nhé, Mikoto.
 
 79
 00:06:08,730 --> 00:06:09,810
-Cậu không sao chứ?
+Em không sao chứ?
 
 80
 00:06:10,330 --> 00:06:12,650
-Ối, t-tớ không sao!
+Ối, E-em không sao ạ!
 
 81
 00:06:13,090 --> 00:06:15,230
-X-Xin lỗi nhé!
+X-Xin lỗi nhiều ạ!
 
 82
 00:06:16,070 --> 00:06:19,190
-Mê cái kiểu hậu đậu dễ thương ấy quá!
+Mê cái kiểu hậu đậu dễ thương ấy quá đi!
 
 83
 00:06:21,490 --> 00:06:22,870
-Tao đi mua bánh mì đây.
+Tớ đi mua bánh mì đây.
 
 84
 00:06:23,310 --> 00:06:25,030
-Ừ, tao giữ chỗ cho.
+Ừ, tớ giữ chỗ cho.
 
 85
 00:06:27,210 --> 00:06:29,040
@@ -362,7 +361,7 @@ Mày muốn gây sự với tao à?!
 
 86
 00:06:30,930 --> 00:06:32,620
-Biến khỏi đây!
+Biến khỏi đây ngay!
 
 87
 00:06:32,730 --> 00:06:34,790
@@ -371,7 +370,7 @@ Biến khỏi đây!
 88
 00:06:35,830 --> 00:06:38,550
 Mày điếc à?
-Mau cút đi!
+Cút cmm đi ko!
 
 89
 00:06:40,070 --> 00:06:40,800
@@ -396,48 +395,48 @@ Thằng này bị làm sao vậy?
 94
 00:06:53,470 --> 00:06:55,310
 - Chết tiệt!
-- Em xin lỗi thay cho cậu ấy!
+- Em xin lỗi các tiền bối!
 
 95
 00:06:56,890 --> 00:07:00,240
 Em biếu các anh cơm nắm của em,
-nên tha cho cậu ấy nhé!
+nên hãy tha cho cậu ấy nhé!
 
 96
 00:07:01,210 --> 00:07:04,910
-À, với lại, anh Hiromichi
+À, với lại tiền bối này, tiền bối Hiromichi
 đang tìm các anh ở căng-tin đấy.
 
 97
 00:07:04,990 --> 00:07:06,950
-Các anh nên đến gặp anh ấy ngay đi.
+Em nghĩ các anh nên xuống luôn đi ạ.
 
 98
 00:07:08,310 --> 00:07:12,460
 Trời ạ, nhớ dạy nó
-cách nói chuyện với đàn anh đấy nhé.
+cách nói chuyện với đàn anh đấy nhé Akina.
 
 99
 00:07:20,830 --> 00:07:23,090
-Tha cho tớ đi, Suo.
+Tha cho tớ đi, Yobitsugi.
 
 100
 00:07:23,370 --> 00:07:28,680
-Thôi chết, phải nhờ anh Hiromichi
-nói theo là đang tìm mấy người đó mới được.
+Thôi chết, phải mau nhờ tiền bối Hiromichi
+diễn theo là đang tìm mấy người đó mới được.
 
 101
 00:07:30,050 --> 00:07:33,940
-Mất cơm nắm của tớ rồi!
-Giờ chẳng còn gì ăn trưa!
+Cơm nắm của tớ mất rồi!
+Giờ chẳng còn gì ăn trưa nữa!
 
 102
 00:07:34,050 --> 00:07:35,330
-Sao cậu lại đem cho?
+Vậy sao nãy cậu lại đem cho?
 
 103
 00:07:35,390 --> 00:07:36,360
-Cậu bị sao vậy hả?!
+Chính vì cái kiểu đó đấy!
 
 104
 00:07:36,770 --> 00:07:39,050
@@ -445,16 +444,16 @@ Tớ nói với tư cách bạn cùng lớp nhé,
 
 105
 00:07:39,130 --> 00:07:41,610
-nhưng cậu phải biết nhìn sắc mặt người khác hơn!
+Có thể hơi khó nghe, nhưng cậu nên học cách hiểu ý người khác hơn một chút đi.
 
 106
 00:07:41,930 --> 00:07:44,860
 - Tôi không cần.
-- Tớ nói vì cậu cần đấy!
+- Cậu cần vler ra tớ mới nói đấy!
 
 107
 00:07:49,570 --> 00:07:51,120
-Cậu có bánh mì thừa không?
+Cậu còn cái bánh mì nào nữa không?
 
 108
 00:07:51,430 --> 00:07:52,160
@@ -462,19 +461,19 @@ Không.
 
 109
 00:07:52,530 --> 00:07:54,040
-Cậu...
+Cậu đấy nhé...
 
 110
 00:08:01,070 --> 00:08:02,420
-Đợi lâu rồi hả?
+Đợi lâu không hả?
 
 111
 00:08:02,890 --> 00:08:04,430
-Ăn bánh mì dưa lưới không?
+Làm miếng bánh mì dưa lưới không?
 
 112
 00:08:04,630 --> 00:08:06,140
-Yêu mày quá, thiên tài!
+Cậu đúng là đấng, thiên tài!
 
 113
 00:08:07,730 --> 00:08:09,350
@@ -482,62 +481,61 @@ Yêu mày quá, thiên tài!
 
 114
 00:08:09,430 --> 00:08:12,190
-Mày tốt bụng quá mức,
-hay nên nói là "nhiều chuyện" nhỉ?
+Cậu đúng là tốt bụng đến quá mức,
+hay tớ nên nói là "nhiều chuyện" nhỉ?
 
 115
 00:08:12,710 --> 00:08:15,590
-Mày gần như là người duy nhất
-đứng về phía Suo Yobitsugi đấy.
+Người duy nhất quan tâm đến Yobitsugi Suo chỉ có mỗi mình cậu thôi đấy.
 
 116
 00:08:17,710 --> 00:08:20,950
-Kiểu như, tao không thể
+Kiểu như, tớ không thể
 bỏ mặc cậu ta như thế được.
 
 117
 00:08:21,570 --> 00:08:23,440
-Mà mày với ai cũng vậy còn gì.
+Mà cậu thì với ai cũng vậy còn gì.
 
 118
 00:08:23,890 --> 00:08:26,240
-- Thật à?
-- Mày không biết thật hả?
+- Thế à?
+- Cậu không biết thật hả?
 
 119
 00:08:26,390 --> 00:08:29,320
 À mà, lát nữa rảnh không?
-Đi karaoke sau giờ học không?
+Làm tí karaoke sau giờ học đi?
 
 120
 00:08:29,710 --> 00:08:31,200
-Xin lỗi, hôm nay tao phải đi làm.
+Xin kiếu, hôm nay tớ đi làm thêm rồi.
 
 121
 00:08:31,430 --> 00:08:32,580
-Ừ, cố lên.
+Ừ, cố lên nhé.
 
 122
 00:08:35,830 --> 00:08:39,130
 Có lẽ nước đi ở lượt thứ ba
-đã phải trả giá quá đắt...
+mình đã tính sai Cost rồi ha...
 
 123
 00:08:39,810 --> 00:08:44,340
-Không, đáng lẽ mình phải đổi lối chơi
-ngay khi nhận ra mình tính sai.
+Mà đáng lẽ mình phải đổi lối chơi
+ngay khi nhận ra mình tính sai lượng Damage mới đúng.
 
 124
 00:08:44,730 --> 00:08:46,590
-Lẽ ra không nên chọn phòng thủ.
+Có khi pha đấy không nên Guard chăng.
 
 125
 00:08:46,730 --> 00:08:48,050
-Ừm, chị Nao?
+Ừm, Nao-senpai?
 
 126
 00:08:48,730 --> 00:08:49,760
-Chị lại đang tái hiện trận đấu à?
+Chị lại làm thế nữa à?
 
 127
 00:08:50,150 --> 00:08:52,600
@@ -546,17 +544,17 @@ Chị lại đang tái hiện trận đấu à?
 
 128
 00:08:52,790 --> 00:08:54,640
-Chị đang tái hiện lại từ đầu.
+Chị đang tái hiện lại nó từ đầu.
 
 129
 00:08:54,790 --> 00:08:58,440
-Giỏi thật đấy.
+Quả nhiên chị giỏi thật đấy.
 Sao chị nhớ được hết các nước đi vậy?
 
 130
 00:08:58,870 --> 00:09:01,690
 Thì chị đang muốn
-trở thành dân chuyên mà.
+trở thành dân chuyên trong Vanguard mà.
 
 131
 00:09:01,970 --> 00:09:04,280
@@ -565,15 +563,15 @@ cũng chẳng có gì nhiều để làm.
 
 132
 00:09:04,490 --> 00:09:06,820
-Hôm nay vắng khách hơn mọi khi đó, Aki.
+Hôm nay vắng khách hơn mọi khi đó, Akii.
 
 133
 00:09:07,010 --> 00:09:09,530
-Vậy tuần này chị gọi em là Aki à?
+Vậy tuần này chị gọi em là Akii à?
 
 134
 00:09:09,970 --> 00:09:12,030
-Hả? Tuần trước chị gọi em là gì?
+Vậy á? Tuần trước chị gọi em là gì ấy nhỉ?
 
 135
 00:09:12,190 --> 00:09:13,540
@@ -585,28 +583,28 @@ Kinako? Như bột đậu nành ấy hả?
 
 137
 00:09:15,970 --> 00:09:18,210
-Vậy chắc gu của chị tuần trước tốt hơn.
+Vậy chắc là gu của chị tuần trước tốt hơn ha.
 
 138
 00:09:19,290 --> 00:09:21,590
-Đây là ngày làm thứ tư liên tiếp của chị rồi.
+Senpai, hình như đây là ngày làm thứ tư liên tiếp của chị rồi nhỉ.
 
 139
 00:09:22,010 --> 00:09:24,090
-Chị sắp có giải đấu rồi mà?
+Không phải chị sắp phải tham gia giải đấu rồi sao?
 
 140
 00:09:24,370 --> 00:09:25,670
-Thôi xong! Em nói đúng!
+Thôi xong! Tệ thật!
 
 141
 00:09:25,810 --> 00:09:28,810
-Lần tới mà không đánh tốt,
-có khi chị chẳng bao giờ thành dân chuyên được!
+Lần tới mà không đạt được kết quả tốt,
+có khi chị chẳng bao giờ thành pro được!
 
 142
 00:09:28,910 --> 00:09:30,680
-Không được! Nghiêm trọng thật đấy!
+Ể! Vậy chẳng phải là rất nguy sao!
 
 143
 00:09:31,090 --> 00:09:35,910
@@ -619,7 +617,7 @@ Làm sao để thoát khỏi vụ này đây?
 
 145
 00:09:39,570 --> 00:09:41,440
-Thôi, quay lại làm việc nào.
+Nào, quay lại làm việc thôi.
 
 146
 00:09:41,990 --> 00:09:43,270
@@ -627,19 +625,19 @@ Xin chào quý khách.
 
 147
 00:09:43,930 --> 00:09:45,860
-Cảm ơn đã ghé Cook Million!
+Chào mừng đến với Cook Million!
 
 148
 00:09:45,950 --> 00:09:47,440
-Chị ấy lấy lại tinh thần nhanh thật.
+Lấy lại tinh thần nhanh thật.
 
 149
 00:10:05,630 --> 00:10:07,090
-Ối, tôi xin lỗi.
+Ối, em xin lỗi.
 
 150
 00:10:07,170 --> 00:10:10,260
-Không sao đâu. Chắc hẳn là định mệnh đấy.
+Không sao đâu. Có vẻ tôi với cậu có duyên đấy.
 
 151
 00:10:12,030 --> 00:10:14,010
@@ -647,7 +645,7 @@ C-Cảm ơn...?
 
 152
 00:10:15,810 --> 00:10:17,980
-Cầu nguyện thần linh dễ quá nhỉ?
+Cầu nguyện thần linh đúng dễ thật nhỉ?
 
 153
 00:10:18,530 --> 00:10:21,100
@@ -655,32 +653,32 @@ Chỉ cần chắp hai tay lại là xong.
 
 154
 00:10:21,650 --> 00:10:24,900
-Con người nên tự làm bẩn tay mình
+Đã là con người thì nên vùng vấy dù cho tay có dính bùn hôi
 thay vì chỉ biết cầu nguyện.
 
 155
 00:10:27,830 --> 00:10:29,610
-Đeo kính râm vào ban đêm à?
+Đeo kính râm vào ban đêm ?
 
 156
 00:10:30,990 --> 00:10:33,160
-Tốt nhất là đừng đến đây buổi tối nữa.
+Chắc từ nay mình không đến đây buổi tối nữa.
 
 157
 00:10:40,030 --> 00:10:41,630
-Anh về rồi.
+Em về rồi.
 
 158
 00:10:44,930 --> 00:10:46,550
-Đói quá đi.
+Đói quá đi à.
 
 159
 00:10:47,630 --> 00:10:50,010
-Oa, món hầm hôm qua!
+Ô, món hầm hôm qua!
 
 160
 00:10:51,650 --> 00:10:52,720
-Hả?
+Ơ kìa?
 
 161
 00:10:53,370 --> 00:10:54,300
@@ -720,7 +718,7 @@ Anh gọi xe cấp cứu cho em à?
 
 170
 00:11:23,070 --> 00:11:25,130
-Ừ, để anh đi gọi y tá.
+Ừ, để anh đi gọi y tá nhé.
 
 171
 00:11:25,650 --> 00:11:27,880
@@ -733,7 +731,7 @@ chuyến dã ngoại đó.
 
 173
 00:11:31,110 --> 00:11:32,330
-Biết đâu được mà.
+Vẫn chưa biết được mà.
 
 174
 00:11:32,380 --> 00:11:33,760
@@ -746,15 +744,15 @@ Chắc là đành chịu thôi,
 
 176
 00:11:39,550 --> 00:11:40,430
-Đừng nói thế!
+Đừng nói thế chứ!
 
 177
 00:11:40,710 --> 00:11:43,100
-Em thấy trong người thế nào rồi, Myodo?
+Em thấy trong người thế nào rồi, Myodo-san?
 
 178
 00:11:43,510 --> 00:11:45,650
-Em nghĩ đỡ hơn rồi ạ.
+Em nghĩ mình đỡ hơn rồi ạ.
 
 179
 00:11:48,610 --> 00:11:50,320
@@ -791,11 +789,11 @@ Mình chẳng bao giờ làm được gì cho con bé.
 
 187
 00:12:29,230 --> 00:12:31,690
-Giá như có việc gì mình làm được!
+Giá như có việc gì mình có thể làm được!
 
 188
 00:12:41,630 --> 00:12:44,040
-Khoan... Nơi này...
+Ơ kìa... Nơi này...
 
 189
 00:12:45,070 --> 00:12:46,290
@@ -803,7 +801,7 @@ Mình đã thấy trong giấc mơ.
 
 190
 00:12:53,610 --> 00:12:56,380
-Ai... Ai vậy?
+Cậu... rốt cuộc là ai vậy?
 
 191
 00:13:16,750 --> 00:13:17,610
@@ -823,7 +821,7 @@ Hả? Nhưng tại sao?!
 
 195
 00:13:25,230 --> 00:13:27,040
-Đó là lá bài Người Định Mệnh.
+Đó là lá bài Vận Mệnh Giả.
 
 196
 00:13:29,150 --> 00:13:29,880
@@ -831,12 +829,12 @@ Hả?
 
 197
 00:13:30,330 --> 00:13:35,510
-Akina Myodo, ngươi đã được chọn
-tham gia cuộc chiến thay đổi số phận.
+Myodo Akina, cậu đã được chọn
+tham gia cuộc chiến thay đổi Vận Mệnh này.
 
 198
 00:13:35,830 --> 00:13:36,650
-Nó được gọi là-
+Tên của nó là-
 
 199
 00:13:39,610 --> 00:13:42,050
@@ -844,11 +842,11 @@ Ma!
 
 200
 00:13:45,490 --> 00:13:46,310
-Ồ.
+Ớ.
 
 201
 00:14:59,350 --> 00:15:02,040
-Trời ạ, cái quái gì vậy chứ?
+Trời ạ, vừa nãy là cái quái gì vậy chứ?
 
 202
 00:15:02,570 --> 00:15:04,570
@@ -873,16 +871,16 @@ Thú bông à?
 
 207
 00:15:19,750 --> 00:15:22,180
-- Thú bông hà mã!
+- Một con thú bông hà mã!
 - Ta là Rồng, đồ ngốc!
 
 208
 00:15:22,690 --> 00:15:25,270
-Khoan, thú bông biết nói à?
+À mà, thú bông biết nói á?
 
 209
 00:15:25,830 --> 00:15:28,570
-Mà khoan, thú bông biết bay à?
+Mà khoan, thú bông cũng biết bay luôn à?
 
 210
 00:15:29,130 --> 00:15:30,570
@@ -899,16 +897,16 @@ Ta là Gabwelius.
 
 213
 00:15:36,470 --> 00:15:38,830
-Linh hồn ta chỉ mượn cái vỏ này
+Linh thể của ta chỉ mượn cái vỏ này
 để nói chuyện với ngươi thôi.
 
 214
 00:15:39,310 --> 00:15:40,910
-Gab? Linh hồn?
+Gab? Linh thể?
 
 215
 00:15:41,230 --> 00:15:42,700
-Đúng là ma thật rồi.
+Thê đúng là ma thật rồi còn gì.
 
 216
 00:15:42,990 --> 00:15:45,460
@@ -916,75 +914,74 @@ Nghe cho kỹ, ta có lời nhắn cho ngươi.
 
 217
 00:15:46,170 --> 00:15:48,590
-Ngươi đã giành được cơ hội thay đổi số phận.
+Ngươi đã giành được cơ hội thay đổi vận mệnh.
 
 218
 00:15:50,430 --> 00:15:53,220
-Sáu người được chọn đã được trao
-những lá bài Người Định Mệnh
+Sáu người các ngươi đã được chọn bởi
+những lá Vận Mệnh Giả
 
 219
 00:15:53,250 --> 00:15:58,470
-để tranh tài trong các trận Vanguard,
-giành lấy sức mạnh thay đổi số phận.
+để tranh tài giành lấy sức mạnh thay đổi Vận Mệnh
+qua những trận đấu Vanguard.
 
 220
 00:15:58,830 --> 00:16:01,640
 Cuộc chiến này được gọi là
-Trận Chiến Định Mệnh.
+Vận Mệnh Đại Chiến.
 
 221
 00:16:02,910 --> 00:16:06,480
-Chỉ người chiến thắng duy nhất
-còn lại sau cùng
+Chỉ duy nhất kẻ chiến thắng và con trụ lại sau cùng
 
 222
 00:16:06,710 --> 00:16:10,070
-mới được phép thay đổi số phận
-và biến điều ước thành sự thật.
+mới được phép thay đổi vận mệnh
+và biến ước nguyện thành sự thật.
 
 223
 00:16:10,970 --> 00:16:14,320
-Thứ ngươi đang giữ là lá bài
-Người Định Mệnh của Phép Màu.
+Lá bài trên ngươi đang giữ trên tay là
+Vận Mệnh Giả của Kỳ Tích.
 
 224
 00:16:14,830 --> 00:16:19,160
-Là chủ nhân lá bài, ngươi có quyền
-tham gia Trận Chiến Định Mệnh.
+Là chủ sở hữa của lá bài, ngươi có tư cách
+tham gia Vận Mệnh Đại Chiến.
 
 225
 00:16:19,270 --> 00:16:23,410
-Vậy nếu tôi thắng được
-tất cả trong Trận Chiến Định Mệnh,
+Vậy nếu tôi trở thành người chiến thắng cuối cùng
+của cái Vận Mệnh Đại Chiến đó,
 
 226
 00:16:23,650 --> 00:16:25,660
-ông sẽ biến bất kỳ điều ước nào thành sự thật à?
+ông sẽ biến bất kỳ ước nguyện nào thành sự thật à?
 
 227
 00:16:25,990 --> 00:16:29,040
-Nói chính xác thì
-không phải điều ước nào cũng được.
+Nói một cách chính xác thì
+không phải ước nguyện nào có thể thực hiện được.
 
 228
 00:16:29,510 --> 00:16:33,210
-Tuy nhiên, ước nguyện tha thiết đã đưa ngươi
-đến với Người Định Mệnh của Phép Màu.
+Tuy nhiên, chính ước nguyện của ngươi đã thu hút
+Vận Mệnh Giả của Kỳ Tích.
 
 229
 00:16:33,650 --> 00:16:37,340
-Bản thân điều đó đã là một phép màu
-và là điều ngươi mong ước.
+Nếu là như vậy, chính bản thân cái Kỳ Tích đó
+đã là điều ngươi luôn ước nguyện đúng chứ.
 
 230
 00:16:37,710 --> 00:16:38,640
-Tôi đã ước sao?
+Ước nguyện sao?
 
 231
 00:16:38,830 --> 00:16:42,010
-Người Định Mệnh của Phép Màu
-sở hữu sức mạnh chữa lành.
+Sức mạnh mà Vận Mệnh Giả của Kỳ Tích
+sở hữu là sức mạnh chữa lành.
 
 232
 00:16:42,050 --> 00:16:42,930
@@ -992,12 +989,12 @@ Chữa lành?
 
 233
 00:16:43,370 --> 00:16:47,190
-Tôi không tin ông đâu! Làm sao
-một lá bài biến điều ước thành thật được?
+Nhưng làm thế quái nào tôi tin đươc! 
+Làm sao một lá bài biến ước nguyện thành thật được?
 
 234
 00:16:47,630 --> 00:16:51,360
-Thú bông biết bay đang nói chuyện với ngươi
+Một con thú bông biết bay đang nói chuyện với ngươi
 mà ngươi vẫn thấy khó tin à?
 
 235
@@ -1006,15 +1003,15 @@ mà ngươi vẫn thấy khó tin à?
 
 236
 00:16:53,510 --> 00:16:55,860
-Với lại, ngươi đã gặp nó rồi.
+Với lại, ngươi đã gặp nó rồi mà.
 
 237
 00:17:01,330 --> 00:17:02,830
-Ngươi hẳn có một điều ước, phải không?
+Ngươi hẳn phải có mà phải không?
 
 238
 00:17:03,210 --> 00:17:05,290
-Một số phận mà ngươi muốn thay đổi.
+Một vận mệnh mà ngươi muốn thay đổi.
 
 239
 00:17:07,330 --> 00:17:08,250
@@ -1027,8 +1024,8 @@ nghe câu trả lời của ngươi.
 
 241
 00:17:12,270 --> 00:17:16,550
-Nhưng hãy cẩn thận!
-Trận Chiến Định Mệnh sắp đến rồi.
+Nhưng hãy chuẩn bị tinh thần đi!
+ngày Vận Mệnh Đại Chiến bắt đầu sẽ đến sớm thôi.
 
 242
 00:17:23,750 --> 00:17:24,600
@@ -1036,7 +1033,7 @@ Hả?
 
 243
 00:17:28,390 --> 00:17:31,230
-Một số phận mà mình muốn thay đổi...
+Một Vận Mệnh mà mình muốn thay đổi bằng mọi giá...
 
 244
 00:17:35,950 --> 00:17:38,030
@@ -1048,16 +1045,16 @@ Cảm ơn anh!
 
 246
 00:17:39,570 --> 00:17:42,870
-Giờ rảnh rỗi rồi,
-em sẽ sắp xếp lại bộ bài!
+Giờ có nhiều thời gian rảnh rỗi rồi,
+thì thoải mái sắp xếp lại bộ bài thôi!
 
 247
 00:17:43,190 --> 00:17:44,870
-Em mê Vanguard thật đấy.
+Em mê Vanguard thật đấy nhỉ.
 
 248
 00:17:45,130 --> 00:17:48,620
-Vâng! Anh hai cũng nên chơi đi.
+Vâng! Anh hai cũng nên chơi thử đi.
 
 249
 00:17:49,210 --> 00:17:50,120
@@ -1070,7 +1067,7 @@ Vậy em thấy trong người thế nào?
 251
 00:17:54,190 --> 00:17:58,920
 Giờ thì em ổn, nhưng họ bảo
-em phải nằm nghỉ một thời gian.
+em phải nằm viện một thời gian.
 
 252
 00:18:01,250 --> 00:18:03,970
@@ -1080,7 +1077,7 @@ Này, sao anh lại
 253
 00:18:04,350 --> 00:18:06,770
 - Xin lỗi.
-- Không xin lỗi nữa!
+- Xin lỗi là cấm kỵ!
 
 254
 00:18:06,810 --> 00:18:10,140
@@ -1093,7 +1090,7 @@ Em đang tận hưởng cuộc sống lắm đấy!
 
 256
 00:18:13,630 --> 00:18:16,320
-Lần tới mà anh còn mặt buồn
+Lần tới mà anh còn làm mặt buồn
 là em đánh đấy!
 
 257
@@ -1110,7 +1107,7 @@ Hiểu vậy là được.
 
 260
 00:18:22,150 --> 00:18:23,660
-Em mạnh mẽ thật đấy, Hikari.
+Hikari mạnh mẽ thật đấy.
 
 261
 00:18:24,110 --> 00:18:25,660
@@ -1119,7 +1116,7 @@ Hả? Gì cơ?
 262
 00:18:25,930 --> 00:18:29,120
 Không có gì.
-Anh phải đi làm sớm thôi.
+Anh phải đi làm thêm rồi.
 
 263
 00:18:29,430 --> 00:18:30,830
@@ -1127,29 +1124,29 @@ Vâng, anh cố lên nhé.
 
 264
 00:18:35,350 --> 00:18:37,500
-Mình không nhớ đã nghe từ ai,
+Dù không nhớ mình từng nghe từ ai,
 
 265
 00:18:37,930 --> 00:18:41,420
-nhưng có một câu nói đã theo mình
-từ khi mình còn nhớ được.
+nhưng có một câu nói đã luôn đọng lại trong tim mình
+từ khi mình còn nhỏ.
 
 266
 00:18:42,370 --> 00:18:47,680
-"Dù chỉ là một tia hy vọng mong manh, phép màu
-sẽ đến với những ai dám vươn tay ra"
+"Dẫu chỉ là một tia sáng mong manh, thì Kỳ Tích
+sẽ chỉ giáng xuống (Vũ Giáng) với những ai dám vươn tay mình ra"
 
 267
 00:18:49,010 --> 00:18:51,020
-Nếu mình muốn điều ước thành sự thật,
+Nếu mình muốn ước nguyện trở thành sự thật,
 
 268
 00:18:51,730 --> 00:18:54,900
-muốn số phận thay đổi, thì mình sẽ...
+muốn vận mệnh được thay đổi, thì mình sẽ...
 
 269
 00:18:58,330 --> 00:19:00,490
-Em xin chị đấy, chị Nao!
+Em xin chị đấy, Nao-senpai!
 
 270
 00:19:01,890 --> 00:19:03,450
@@ -1161,21 +1158,21 @@ Xin chị hãy dạy em chơi Vanguard!
 
 272
 00:19:07,510 --> 00:19:10,450
-Có một trận đấu
-mà em nhất định phải thắng.
+Em, có một trận đấu
+mà mình nhất định phải thắng.
 
 273
 00:19:10,950 --> 00:19:13,960
-Nhưng em chỉ biết chút xíu về Vanguard thôi.
+Nhưng em chỉ biết đôi tí về Vanguard thôi.
 
 274
 00:19:15,130 --> 00:19:17,790
-Em muốn trở nên mạnh...
+Em muốn trở nên mạnh mẽ...
 Mạnh hơn bất kỳ ai!
 
 275
 00:19:19,670 --> 00:19:20,570
-Ồ thế à?
+Ồ?
 
 276
 00:19:20,790 --> 00:19:23,090
@@ -1191,7 +1188,7 @@ Chị đùa thôi!
 
 279
 00:19:27,970 --> 00:19:29,720
-Nghe có vẻ chuyện này quan trọng lắm.
+Nghe có vẻ là chuyện rất quan trọng ha.
 
 280
 00:19:30,310 --> 00:19:31,310
@@ -1199,12 +1196,12 @@ Vâng.
 
 281
 00:19:31,650 --> 00:19:36,230
-Nghĩ lại thì, chẳng phải chị là người
-đã dạy em làm bít tết hamburg sao?
+Nghĩ lại thì, chẳng phải người
+đã dạy Aki-kun làm bít tết hamburg cũng là chị sao?
 
 282
 00:19:36,390 --> 00:19:37,980
-Hả? Vâng.
+Hả? Vâng ạ.
 
 283
 00:19:38,530 --> 00:19:42,240
@@ -1213,15 +1210,15 @@ và hâm bibimbap bao lâu là vừa.
 
 284
 00:19:42,690 --> 00:19:44,650
-Ở đây thiếu đầu bếp lắm.
+Quán mình thiếu nhân viên thệt ha.
 
 285
 00:19:44,970 --> 00:19:46,070
-Ừm, chị Nao?
+À nô, Senpai?
 
 286
 00:19:47,390 --> 00:19:48,830
-Được rồi, quyết vậy đi!
+Được, chị hiểu rồi!
 
 287
 00:19:49,210 --> 00:19:52,120
@@ -1234,7 +1231,7 @@ Em cảm ơn chị nhiều lắm.
 289
 00:19:54,910 --> 00:19:58,880
 Còn bộ bài thì sao?
-Chắc em chưa có đâu nhỉ?
+Giờ mới bắt đầu tập chơi thì chắc em chưa có đâu nhỉ?
 
 290
 00:19:59,350 --> 00:20:00,960
@@ -1242,7 +1239,7 @@ Vâng, em chưa có.
 
 291
 00:20:01,110 --> 00:20:02,590
-Được rồi, hiểu rồi.
+Ừm, nếu thế thì.
 
 292
 00:20:03,360 --> 00:20:06,510
@@ -1250,70 +1247,71 @@ Vâng, em chưa có.
 
 293
 00:20:04,730 --> 00:20:06,350
-Chào Meg. Yoo-hoo.
+Megu-chan. Yaa-hoo.
 
 294
 00:20:06,910 --> 00:20:09,140
-A, chị Nao! Chào mừng chị!
+A, Nao-san! Mời chị vào!
 
 295
 00:20:09,650 --> 00:20:10,560
-Xin chào.
+Xin chào ạ.
 
 296
 00:20:10,630 --> 00:20:13,220
-Bọn chị dùng khu đấu phía trong được không?
+Bọn chị dùng khu đấu bài phía trong được không?
 
 297
 00:20:13,530 --> 00:20:15,640
-Chị cũng muốn mượn một bộ bài tập chơi.
+À chị cũng muốn mượn một bộ bài tập chơi nữa.
 
 298
 00:20:15,750 --> 00:20:18,520
-Tất nhiên rồi. Chị muốn nation nào?
+Tất nhiên rồi. Chị muốn Quốc Gia (nation) nào?
 
 299
 00:20:18,710 --> 00:20:20,150
-Hả? Nation?
+Hả? Quốc gia?
 
 300
 00:20:21,510 --> 00:20:24,400
-Thế giới Vanguard có sáu nation.
+Thế giới Vanguard có sáu Quốc Gia.
 
 301
 00:20:24,450 --> 00:20:27,610
 Em chỉ được dùng thẻ bài
-của nation mà em đã chọn.
+của Quốc Gia mà em đã chọn.
 
 302
 00:20:28,530 --> 00:20:31,660
-Dragon Empire,
-một đại quốc nơi những con Rồng bay lượn.
+Đại quốc nơi những con Rồng bay lượn trên bầu trời,
+Dragon Empire.
 
 303
 00:20:32,190 --> 00:20:35,660
-Dark States, một quốc gia phép thuật
-bị bao phủ bởi bóng tối vĩnh hằng.
+Quốc gia phép thuật bị bao phủ bởi bóng tối vĩnh hằng.
+Dark States.
 
 304
 00:20:36,410 --> 00:20:40,670
-Stoicheia, một miền đất lý tưởng được
-bầu trời, biển cả và thiên nhiên bao quanh.
+Miền đất lý tưởng được
+bầu trời, biển cả và thiên nhiên bao quanh, 
+Stoicheia.
 
 305
 00:20:41,390 --> 00:20:45,170
-Lyrical Monasterio, một học viện
-nằm trên lưng một chú cá voi khổng lồ.
+Học viện đô thị nằm trên lưng một chú cá voi khổng lồ, 
+Lyrical Monasterio.
 
 306
 00:20:46,070 --> 00:20:49,140
-Brandt Gate, một quốc gia nổi tiếng
-với công nghệ khoa học tiên tiến.
+Quốc gia nổi tiếng
+với công nghệ khoa học tiên tiến, Brandt Gate.
 
 307
 00:20:49,810 --> 00:20:53,140
-Keter Sanctuary,
-một vương quốc thiêng liêng trên bầu trời.
+Vương đô thần thánh ngự trị trên bầu trời, 
+Keter Sanctuary.
 
 308
 00:20:54,910 --> 00:20:56,600
@@ -1325,7 +1323,7 @@ Keter Sanctuary...
 
 310
 00:21:01,190 --> 00:21:03,690
-Cái tên đó làm em thấy hứng thú à?
+Có lẽ nào, nó làm em thấy hứng thú à?
 
 311
 00:21:04,010 --> 00:21:06,110
@@ -1341,28 +1339,28 @@ Của chị đây.
 
 314
 00:21:13,430 --> 00:21:15,290
-Cảm ơn em đã giúp.
+Cảm ơn đã giúp chuẩn bị cho bọn em.
 
 315
 00:21:15,530 --> 00:21:17,130
-Meg là một cô bé tốt lắm.
+Megu-chan là một cô bé rất ngoan đó .
 
 316
 00:21:17,390 --> 00:21:19,110
-Con bé thật ra khá giàu có,
+Mặc dù thực ra là một tiểu thư đài các,
 
 317
 00:21:19,170 --> 00:21:23,370
-nhưng vẫn làm ở đây vì muốn mua thẻ bài
+nhưng ẻm vẫn làm thêm ở đây vì muốn mua bài
 bằng chính tiền mình kiếm được.
 
 318
 00:21:23,460 --> 00:21:24,550
-Chị hâm mộ con bé lắm.
+Chị ngưỡng mộ lắm nha.
 
 319
 00:21:24,630 --> 00:21:27,880
-Ơ... V-Vâng, em phải trông quầy đây.
+V-Vậy, em phải trông quầy đây.
 
 320
 00:21:27,950 --> 00:21:29,570
@@ -1382,7 +1380,7 @@ Vâng ạ.
 
 324
 00:21:37,750 --> 00:21:40,650
-Thứ em cần là một bộ bài và một ride deck.
+Thứ em cần là một bộ bài (deck) và một ride deck.
 
 325
 00:21:41,090 --> 00:21:43,770
@@ -1406,8 +1404,8 @@ Tưởng tượng ạ?
 
 330
 00:21:53,290 --> 00:21:59,000
-Nơi chúng ta sẽ chiến đấu
-là Cray, một hành tinh giống Trái Đất.
+Nơi chúng ta đang đứng, vũ đài nơi ta sẽ chiến đấu
+là một hành tinh giống Trái Đất, tên là Cray.
 
 331
 00:21:59,670 --> 00:22:05,170
@@ -1424,21 +1422,21 @@ Trên hành tinh Cray, chúng ta chỉ là ảo ảnh.
 
 334
 00:22:12,850 --> 00:22:14,640
-Chỉ là những thực thể tinh thần yếu ớt.
+Chỉ là những linh thể yếu ớt.
 
 335
 00:22:15,110 --> 00:22:19,350
-Nhưng chính vì là thực thể tinh thần,
-ta có thể nhập hồn vào các unit.
+Nhưng chính vì là linh thể,
+ta có thể nhập thể (Bằng Y) vào các unit.
 
 336
 00:22:19,510 --> 00:22:22,440
-Nghĩa là ta có thể chiến đấu
-bằng cách ride các unit.
+Nói cách khác là ta có thể chiến đấu
+bằng cách Ride các unit.
 
 337
 00:22:22,670 --> 00:22:25,270
-Và khi ta ride một unit,
+Và khi ta Ride một unit,
 
 338
 00:22:25,890 --> 00:22:27,400
@@ -1446,7 +1444,7 @@ ta trở thành Vanguard.
 
 339
 00:22:27,930 --> 00:22:33,410
-Vậy "ride" nghĩa là hòa linh hồn mình
+Vậy "Ride" nghĩa là hòa linh hồn mình
 vào một sinh vật ở hành tinh xa xôi ạ?
 
 340
@@ -1469,7 +1467,7 @@ bằng chính bản thân trong tưởng tượng.
 
 344
 00:22:44,190 --> 00:22:46,920
-Oa, nghe hào hứng quá!
+Tuyệt quá, nghe rất hào hứng luôn ạ!
 
 345
 00:22:47,050 --> 00:22:48,050
@@ -1478,12 +1476,12 @@ Oa, nghe hào hứng quá!
 346
 00:22:48,590 --> 00:22:51,670
 Rồi, rút năm lá từ bộ bài
-là em đã sẵn sàng.
+là em đã xong bước chuẩn bị.
 
 347
 00:22:52,350 --> 00:22:58,310
-Thật ra mỗi lá bài đều có kỹ năng riêng
-mà em có thể dùng khi chiến đấu,
+Thật ra mỗi lá bài đều có kỹ năng riêng,
+vận dụng thành thạo chúng chiến đấu chính là cái hay của Vanguard,
 
 348
 00:22:58,870 --> 00:23:02,020
@@ -1496,7 +1494,7 @@ Vâng.
 
 350
 00:23:03,570 --> 00:23:05,360
-Lần này để chị đi trước.
+Lần này để chị đi trước nhé.
 
 351
 00:23:05,770 --> 00:23:07,940
@@ -1509,16 +1507,16 @@ Trận đấu bắt đầu khi ta hô
 
 353
 00:23:14,130 --> 00:23:18,740
-Từ lúc đó, ta nhập hồn
+Từ lúc đó, ta nhập thể
 vào unit và trở thành Vanguard.
 
 354
 00:23:19,610 --> 00:23:20,660
-Em sẵn sàng chưa?
+Chuẩn bị sẵn sàng chưa?
 
 355
 00:23:20,770 --> 00:23:23,120
-Lúc nào cũng được. Em đang hừng hực đây!
+Xong xuôi rồi ạ. So về khí thế thì em không thua đâu!
 
 356
 00:23:23,390 --> 00:23:24,960
@@ -1526,7 +1524,7 @@ Chị cũng vậy.
 
 357
 00:23:25,650 --> 00:23:26,960
-Được rồi, bắt đầu nào.
+Vậy thì, bắt đầu nào.
 
 358
 00:23:27,330 --> 00:23:28,090
@@ -1538,11 +1536,11 @@ Stand up, Vanguard!
 
 360
 00:23:45,770 --> 00:23:47,940
-Mình sẽ thay đổi nó...
+Mình nhất định sẽ thay đổi nó...
 
 361
 00:23:49,310 --> 00:23:50,480
-số phận này.
+vận mệnh này.
 
 362
 00:25:54,720 --> 00:25:55,810
@@ -1559,7 +1557,7 @@ hay nhân viên của quán này đâu.
 
 365
 00:26:03,890 --> 00:26:07,630
-Tuy nhiên, nhờ bí thuật của ta,
+Tuy nhiên, nhờ bí thuật của mình,
 ta sẽ mượn chỗ này một thời gian.
 
 366
@@ -1573,7 +1571,7 @@ Là giới thiệu các lá bài mới đến các bạn!
 368
 00:26:16,010 --> 00:26:21,850
 Vậy nên từ tập sau, ta sẽ triệu hồi
-một unit xứng đáng và giới thiệu với các bạn.
+một unit xứng đáng và giới thiệu lá bài với các bạn.
 
 369
 00:26:22,050 --> 00:26:23,440
@@ -1581,5 +1579,5 @@ Hẹn gặp lại lần sau!
 
 370
 00:26:36,350 --> 00:26:39,700
-{\an8}Trận Chiến Định Mệnh
+{\an8}Vận Mệnh Đại Chiến
 
