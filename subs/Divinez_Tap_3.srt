@@ -711,7 +711,8 @@ và đổi chúng thành bài rút lên.
 165
 00:09:44,970 --> 00:09:48,700
 Đúng vậy.
-Người chịu thiệt chỉ có mình Aki-kun mà thôi.
+Vậy nên người chịu thiệt chỉ bởi kỹ năng này
+chỉ có mình Aki-kun mà thôi.
 
 166
 00:09:50,370 --> 00:09:52,530
@@ -744,7 +745,7 @@ Draw trigger.
 Khi đánh trúng, chị retire Guargaon.
 
 173
-00:10:07,130 --> 00:10:08,470
+00:10:07,130 --> 00:10:09,470
 Trảm Xả Ngự Miễn!
 (đặc quyền của samurai thời edo, trảm dân đen khi bị xúc phạm mà ko chịu phạt)
 
@@ -776,7 +777,7 @@ Varga Dragres tấn công!
 
 180
 00:10:28,070 --> 00:10:29,360
-Không chịu thêm được nữa. Guard!
+Đòn này thì đành..., Guard!
 
 181
 00:10:31,790 --> 00:10:32,950
@@ -800,11 +801,11 @@ Lượt của em!
 
 186
 00:10:40,770 --> 00:10:43,210
-Đôi cánh cứu rỗi, giáng xuống từ thiên giới!
+Đôi cánh của sự cứu thế, hãy đến đây từ trời cao!
 
 187
 00:10:43,530 --> 00:10:46,500
-Ride 'Vận Mệnh Giả của Kỳ Tích, Rezael'!
+Em ride 'Vận Mệnh Giả của Kỳ Tích, Rezael'!
 
 188
 00:12:00,210 --> 00:12:01,980
@@ -836,7 +837,7 @@ Em sẽ dùng nó ngay bây giờ!
 194
 00:12:18,370 --> 00:12:21,840
 Kỳ Tích Giáng Lâm!
-Kích hoạt Divine Skill!
+Divine Skill phát động!
 
 195
 00:12:24,190 --> 00:12:27,010
@@ -845,19 +846,19 @@ trong Drop Zone trở lại bộ bài.
 
 196
 00:12:27,210 --> 00:12:29,340
-Rezael được thêm một drive.
+Rezael được +1 drive.
 
 197
 00:12:29,870 --> 00:12:31,890
-Em đưa trở lại bốn critical trigger.
+Em đưa trở lại 4 critical trigger.
 
 198
 00:12:32,290 --> 00:12:33,970
-Sức mạnh thu hút trigger.
+Sức mạnh triệu gọi trigger sao.
 
 199
 00:12:34,350 --> 00:12:36,350
-Đây là Divine Skill của Rezael.
+Vậy ra đây là Divine Skill của Rezael.
 
 200
 00:12:36,890 --> 00:12:38,150
@@ -888,11 +889,10 @@ không vượt quá số sát thương của em.
 206
 00:12:53,490 --> 00:12:56,120
 Em chọn call
-'Prosperous Dragon' Grade 2
-
+Grade 2 'Prosperous Dragon'
 207
 00:12:56,270 --> 00:12:57,910
-và 'Painkiller' Grade 1.
+và Grade 1 'Painkiller'.
 
 208
 00:12:58,650 --> 00:13:01,500
@@ -901,7 +901,7 @@ unit đã tấn công xong.
 
 209
 00:13:01,770 --> 00:13:04,090
-Không mắc lại lỗi cũ.
+Vậy là không mắc lại lỗi lần trước à.
 
 210
 00:13:04,270 --> 00:13:06,170
@@ -933,7 +933,7 @@ Second check!
 
 217
 00:13:18,470 --> 00:13:19,450
-No trigger!
+No trigger! (tf đen thì ...)
 
 218
 00:13:20,890 --> 00:13:22,230
@@ -993,7 +993,8 @@ Nhưng... trên tay chị ấy chỉ còn một lá.
 
 231
 00:13:56,750 --> 00:13:59,230
-Em nghĩ em đã dồn chị vào đường cùng à?
+'Mình dồn được chị ấy vào đường cùng rồi',
+ Em đang nghĩ vậy đúng chứ?
 
 232
 00:14:00,390 --> 00:14:01,390
@@ -1099,17 +1100,17 @@ với +10.000 sức mạnh!
 
 255
 00:15:03,850 --> 00:15:07,170
-Cái gì?! Vậy là chị ấy lại
-tăng thêm số lần tấn công.
+Cái gì?! Vậy chẳng phải ngược lại 
+còn tăng thêm số lần tấn công sao.
 
 256
 00:15:07,550 --> 00:15:12,050
-Những kỹ năng tưởng như bất lợi
-cũng có thể thành có lợi, tùy cách dùng.
+Những kỹ năng tưởng như bất lợi,
+tùy cách dùng cũng có thể thành có lợi.
 
 257
 00:15:12,550 --> 00:15:14,930
-Đó chính là kết hợp các lá bài.
+Đó chính là ý nghĩa của việc kết hợp các lá bài đó.
 
 258
 00:15:16,510 --> 00:15:17,470
@@ -1131,7 +1132,7 @@ Hồi 1 sát thương.
 262
 00:15:26,470 --> 00:15:29,230
 Khi kết thúc trận chiến,
-Varga Dragres stand.
+Varga Dragres được stand.
 
 263
 00:15:29,470 --> 00:15:30,780
@@ -1152,12 +1153,12 @@ Chị sẽ thắng.
 
 267
 00:15:38,270 --> 00:15:40,220
-Để biến điều ước của chị thành sự thật!
+Để biến ước nguyện của bản thân chị thành sự thật!
 
 268
 00:15:40,490 --> 00:15:43,620
-Vô Song Khai Nhãn!
-Kích hoạt Divine Skill!
+Vô Song Khai Nhãn! ( ghost gemmu damashi =)) )
+Divine Skill phát động!
 
 269
 00:15:45,510 --> 00:15:46,960
@@ -1170,12 +1171,12 @@ từ 4 trở lên,
 
 271
 00:15:49,310 --> 00:15:52,230
-Varga Dragres stand,
-và được thêm hai drive.
+Varga Dragres được stand,
+và được +2drive.
 
 272
 00:15:52,450 --> 00:15:54,090
-Đòn tấn công thứ ba rồi.
+Đòn tấn công thứ ba sao.
 
 273
 00:15:54,390 --> 00:15:56,470
@@ -1183,7 +1184,7 @@ Em đã nằm trong tầm kiếm của chị.
 
 274
 00:15:56,970 --> 00:16:00,600
-Lên đây!
+Tiếp chiêu!
 Varga Dragres tấn công Vanguard!
 
 275
@@ -1212,21 +1213,21 @@ Kết thúc rồi.
 
 281
 00:16:20,450 --> 00:16:21,370
-Chưa đâu.
+Vẫn chưa đâu.
 
 282
 00:16:22,850 --> 00:16:24,700
-Chính Nao-senpai đã dạy em.
+Chính Nao-senpai đã dạy em còn gì.
 
 283
 00:16:25,370 --> 00:16:29,250
-Trong Vanguard, không được ngừng tin tưởng
-cho đến giây phút cuối cùng.
+Trong Vanguard, ta phải tin tưởng đến cuối cùng
+và không được bỏ cuộc.
 
 284
 00:16:33,010 --> 00:16:36,050
-Em chưa thua,
-chừng nào chưa lật lá bài này!
+Chừng nào chưa lật lá bài này
+thì em vẫn chưa thua!
 
 285
 00:16:36,830 --> 00:16:39,470
@@ -1234,7 +1235,7 @@ Aki-kun, em không sợ sao?
 
 286
 00:16:40,110 --> 00:16:42,390
-Sợ điều ước của mình không thành hiện thực.
+Sợ ước nguyện của mình không thể thành hiện thực.
 
 287
 00:16:43,670 --> 00:16:44,560
@@ -1242,12 +1243,12 @@ Em sợ chứ.
 
 288
 00:16:45,630 --> 00:16:48,480
-Nhưng... thế thì đã sao!
+Nhưng... mấy cái đó thì đã sao chứ!
 
 289
 00:16:49,290 --> 00:16:53,070
-Chừng nào còn sống,
-em không có ý định bỏ cuộc.
+Em, chừng nào còn sống
+thì không có ý định bỏ cuộc đâu ạ.
 
 290
 00:16:53,310 --> 00:16:56,440
@@ -1260,15 +1261,15 @@ chừng nào em còn vươn tay ra,
 
 292
 00:17:00,390 --> 00:17:02,080
-em tin rằng vẫn còn hy vọng.
+thì em tin rằng vẫn còn hy vọng.
 
 293
 00:17:02,470 --> 00:17:04,540
-Điều ước của em sẽ không kết thúc ở đó!
+Ước nguyện của em sẽ không kết thúc ở đó!
 
 294
 00:17:05,630 --> 00:17:07,910
-Điều ước sẽ không kết thúc, à?
+Ước nguyện sẽ không kết thúc, à?
 
 295
 00:17:08,350 --> 00:17:10,130
@@ -1330,12 +1331,12 @@ Chuyện gì đang xảy ra vậy?
 
 309
 00:18:05,710 --> 00:18:07,770
-Kỳ Tích... đã trở lại!
+Kỳ Tích... Tái Lâm (trở lại)!
 
 310
 00:18:10,610 --> 00:18:13,980
 Divine Skill của Rezael
-vẫn còn hiệu lực!
+vẫn còn hiệu lực đấy ạ!
 
 311
 00:18:14,630 --> 00:18:17,400
@@ -1352,8 +1353,8 @@ em được hồi 1 sát thương!
 
 314
 00:18:23,390 --> 00:18:27,450
-Vâng, đó là Kỳ Tích
-chỉ Rezael mới làm được!
+Vâng, đó là Kỳ Tích của Rezael,
+và cũng chỉ có Rezael mới thực hiện được được!
 
 315
 00:18:28,810 --> 00:18:31,750
@@ -1392,15 +1393,15 @@ Chị kết thúc lượt.
 
 323
 00:18:47,510 --> 00:18:49,640
-Yes, trụ được rồi!
+Yos, trụ được rồi!
 
 324
 00:18:49,890 --> 00:18:52,410
-Divine Skill thành công rồi!
+Divine Skill thành công suôn sẻ rồi!
 
 325
 00:18:52,590 --> 00:18:53,650
-Yeah!
+Yos!
 
 326
 00:18:55,730 --> 00:18:56,440
@@ -1417,7 +1418,7 @@ Vui vẻ và thích thú biết bao.
 
 329
 00:19:08,610 --> 00:19:11,960
-Đâu phải vì muốn trở thành dân chuyên.
+Mấy vụ trở thành dân chuyên thực ra cũng chả liên quan gì cả.
 
 330
 00:19:13,490 --> 00:19:16,290
@@ -1434,8 +1435,8 @@ lượt sau chị sẽ băm em ra từng mảnh!
 
 333
 00:19:26,030 --> 00:19:28,470
-Ui...
-Nhưng em cũng không nương tay đâu!
+Sợ quá...
+Nhưng không có chuyện đó đâu!
 
 334
 00:19:28,870 --> 00:19:29,720
@@ -1447,24 +1448,24 @@ Persona Ride... Rezael!
 
 336
 00:19:33,630 --> 00:19:34,980
-Em sẽ dồn hết sức!
+Em sẽ dốc toàn lực!
 
 337
 00:19:35,610 --> 00:19:36,730
-Call 'Cairbre'.
+E call 'Cairbre'.
 
 338
 00:19:36,890 --> 00:19:38,610
-Nhờ kỹ năng, call 'Aerial'.
+Nhờ kỹ năng, call thêm 'Aerial'.
 
 339
 00:19:38,880 --> 00:19:40,480
-Call 'Palladium Zeal'!
+tiếp tục call 'Palladium Zeal'!
 
 340
 00:19:40,990 --> 00:19:43,490
 Phải thế chứ!
-Chị chấp hết!
+Chị đây chấp hết!
 
 341
 00:19:43,850 --> 00:19:45,160
@@ -1484,7 +1485,7 @@ Kích hoạt kỹ năng!
 
 345
 00:19:51,730 --> 00:19:54,580
-Call 'Gigantech Crusher' và
+E call 'Gigantech Crusher' và
 'Guargaon' từ Drop Zone.
 
 346
@@ -1507,15 +1508,15 @@ Em tới đây, Nao-senpai!
 
 350
 00:20:06,130 --> 00:20:07,510
-Lên đi, kouhai!
+Lên đi, Akina-kouhai!
 
 351
 00:20:07,910 --> 00:20:08,970
-Đàng hoàng...
+Nào đã đến lúc...
 
 352
 00:20:09,230 --> 00:20:09,890
-Quyết đấu!
+quyết đấu rồi!
 
 353
 00:20:10,390 --> 00:20:11,640
@@ -1543,11 +1544,11 @@ Sát thương thứ hai.
 
 359
 00:20:35,750 --> 00:20:36,870
-Cảm ơn vì trận đấu.
+Cậu vất vả rồi ha,
 
 360
 00:20:37,850 --> 00:20:38,960
-Cảm ơn chị.
+Cảm ơn nhé.
 
 361
 00:20:41,770 --> 00:20:44,920
@@ -1556,11 +1557,11 @@ Vận Mệnh Giả của Kỳ Tích!
 
 362
 00:20:45,890 --> 00:20:49,050
-E-Em thắng rồi!
+T-thắng rồi!
 
 363
 00:20:50,650 --> 00:20:51,510
-Hửm?
+Hể?
 
 364
 00:20:52,590 --> 00:20:55,640
@@ -1568,15 +1569,15 @@ Hay đấy... cái Vận Mệnh Đại Chiến này.
 
 365
 00:20:56,710 --> 00:20:59,310
-Thắng thật rồi à, cậu nhóc Kỳ Tích.
+Thắng thật rồi ha, Kỳ Tích-kun.
 
 366
 00:21:10,390 --> 00:21:12,280
-Ừm, Nao-senpai?
+Ano, Nao-senpai?
 
 367
 00:21:12,690 --> 00:21:14,160
-Chà, chị...
+Eto, chị...
 
 368
 00:21:14,210 --> 00:21:15,610
@@ -1590,7 +1591,7 @@ còn mặt mũi nào nữa!
 370
 00:21:20,270 --> 00:21:22,710
 Nhưng mà...
-Đó là một trận đấu hay.
+Đó là một trận đấu tốt đấy.
 
 371
 00:21:25,770 --> 00:21:28,760
@@ -1598,18 +1599,18 @@ Sao bấy lâu nay mình lại hèn nhát như vậy chứ?
 
 372
 00:21:29,370 --> 00:21:33,720
-Mình cứ tự cho rằng không trở thành dân chuyên
+Cứ tự cho rằng không trở thành dân chuyên
 thì không thể gắn bó với Vanguard được.
 
 373
 00:21:34,530 --> 00:21:37,180
 Nhưng có là dân chuyên hay không
-cũng chẳng quan trọng.
+cũng đâu có quan trọng.
 
 374
 00:21:37,870 --> 00:21:41,600
-Chừng nào mình còn là chính mình,
-mình sẽ luôn có Vanguard.
+Chừng nào chị còn là chính mình,
+chị sẽ luôn có Vanguard bên cạnh.
 
 375
 00:21:41,730 --> 00:21:43,610
@@ -1652,7 +1653,7 @@ Chị cũng biết câu đó đấy.
 
 384
 00:22:09,530 --> 00:22:11,840
-Nghe lại lần nữa, chị học được nhiều điều.
+Nghe lại thêm lần nữa học được thêm một điều ha.
 
 385
 00:22:12,650 --> 00:22:13,850
@@ -1664,7 +1665,7 @@ Chị nghe câu đó ở đâu vậy?
 
 387
 00:22:20,570 --> 00:22:22,190
-Trận đấu vui lắm.
+Trận đấu vui lắm đấy.
 
 388
 00:22:22,750 --> 00:22:24,170
@@ -1681,7 +1682,7 @@ Giờ em thấy khỏe ơi là khỏe!
 
 391
 00:22:39,630 --> 00:22:42,330
-Này, đừng cố quá sức!
+Này, đừng cố quá sức như thế!
 
 392
 00:22:42,390 --> 00:22:43,750
@@ -1689,7 +1690,7 @@ Em có cố quá sức đâu.
 
 393
 00:22:44,110 --> 00:22:47,550
-Bác sĩ bảo
+Bác sĩ đã bảo
 em đang khá lên nhiều đấy!
 
 394
@@ -1698,7 +1699,7 @@ Vậy à?
 
 395
 00:22:50,690 --> 00:22:53,300
-Em đang khỏe lên thật rồi.
+Em đang khỏe lên thật rồi nhỉ.
 
 396
 00:22:54,370 --> 00:22:55,970
@@ -1706,7 +1707,7 @@ Thì em vừa nói vậy còn gì.
 
 397
 00:22:56,750 --> 00:23:00,430
-Giờ cardfight đi anh.
+Giờ chơi bài đi anh.
 Em sẽ cho anh thua tơi bời!
 
 398
@@ -1729,12 +1730,12 @@ Nói lạ thật đấy.
 
 402
 00:23:16,490 --> 00:23:20,450
-Điều ước cậu muốn thực hiện
+Ước nguyện cậu muốn thực hiện
 ở Vận Mệnh Đại Chiến là gì?
 
 403
 00:23:21,350 --> 00:23:24,210
-Tôi chẳng có điều ước nào cả...
+Tôi chẳng có ước nguyện nào cả...
 
 404
 00:23:31,470 --> 00:23:33,050
@@ -1742,23 +1743,23 @@ Myodo Akina.
 
 405
 00:23:37,210 --> 00:23:38,760
-Sao ông biết tên tôi?
+Sao cậu biết tên tôi?
 
 406
 00:23:38,970 --> 00:23:40,060
-Ông là ai?
+Cậu là ai?
 
 407
 00:23:40,730 --> 00:23:42,680
-Ta đến để cảnh cáo cậu.
+Tôi đến để cảnh báo cậu.
 
 408
 00:23:42,950 --> 00:23:44,020
-Cảnh cáo?
+Cảnh báo?
 
 409
 00:23:44,550 --> 00:23:46,980
-Điều ước của cậu sẽ không bao giờ thành hiện thực.
+Ước nguyện của cậu sẽ không bao giờ thành hiện thực.
 
 410
 00:23:47,250 --> 00:23:49,770
@@ -1767,8 +1768,8 @@ Vận Mệnh Giả của Kỳ Tích,
 
 411
 00:23:50,290 --> 00:23:53,280
-thì cái chết chắc chắn
-đang chờ cậu ở phía trước.
+thì chắc chắn thứ đang chờ cậu ở phía trước,
+chỉ có cái chết mà thôi.
 
 412
 00:25:54,770 --> 00:25:55,850
