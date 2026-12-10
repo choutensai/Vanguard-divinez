@@ -1529,7 +1529,7 @@ một điều quan trọng.
 
 354
 00:20:56,710 --> 00:21:00,190
-Cậu có vận mệnh nào muốn thay đổi
+Cậu có một vận mệnh muốn thay đổi
 bằng bất cứ giá nào không không?
 
 355
