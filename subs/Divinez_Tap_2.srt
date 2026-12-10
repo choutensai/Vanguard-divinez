@@ -1675,7 +1675,7 @@ em mạnh cực kỳ đấy!
 
 388
 00:22:44,770 --> 00:22:47,960
-Cả Deluxe em cũng tự tin mình tuyệt đối sẽ có kết quả tốt đó ...!
+Nếu được đánh Deluxe em cũng tự tin mình tuyệt đối sẽ có kết quả tốt đó ...!
 
 389
 00:22:49,770 --> 00:22:52,510
@@ -1723,7 +1723,7 @@ Chưa gì đã lên thớt rồi sao?
 
 399
 00:23:44,290 --> 00:23:48,020
-{\an8}Vận Mệnh Đại Chiến – Vòng 1
+{\an8}Vận Mệnh Đại Chiến – Trận 1
 Vận Mệnh Giả của Kỳ Tích
 vs.
 Vận Mệnh Giả của Vô Song
