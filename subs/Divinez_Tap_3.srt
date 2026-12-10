@@ -17,16 +17,16 @@ nhân vật chính trong một thế giới mới.
 
 5
 00:00:34,450 --> 00:00:37,650
-Mình chỉ chơi vì thích Vanguard thôi.
+Mình từng chỉ chơi vì thích Vanguard thôi.
 
 6
 00:00:38,010 --> 00:00:41,650
-Mọi người đặt nhiều kỳ vọng vào mình,
-còn gọi mình là thần đồng,
+Du nhiều người đặt nhiều kỳ vọng vào mình,
+còn gọi mình là thần đồng gì đó,
 
 7
 00:00:42,710 --> 00:00:44,530
-nhưng mình chỉ đơn thuần yêu thích chiến đấu.
+nhưng mình chỉ đơn thuần yêu thích đấu bài.
 
 8
 00:00:45,950 --> 00:00:47,450
@@ -64,7 +64,7 @@ và vượt qua các kỳ thi thôi.
 15
 00:01:10,470 --> 00:01:13,480
 Lần đầu tiên, mình có
-một mục tiêu để cardfight.
+một mục tiêu để chơi bài.
 
 16
 00:01:14,730 --> 00:01:16,230
@@ -100,7 +100,7 @@ cũng đều như vậy.
 
 23
 00:02:23,670 --> 00:02:26,530
-Akina, hôm nay cậu không đi làm đúng không?
+Akina, hôm nay cậu không đi làm thêm đúng không?
 
 24
 00:02:26,770 --> 00:02:28,380
@@ -114,11 +114,11 @@ việc quan trọng phải làm.
 26
 00:02:31,710 --> 00:02:34,140
 Việc quan trọng?
-Gì chứ, đi tỏ tình à?
+Gì chứ, rủ gái đi chơi à?
 
 27
 00:02:34,710 --> 00:02:37,680
-Là canh bạc lớn nhất
+Là trận đấu lớn nhất
 trong đời tớ từ trước đến giờ.
 
 28
@@ -132,7 +132,7 @@ Trận đấu diễn ra ở Hakusan...
 
 30
 00:02:46,910 --> 00:02:48,780
-Tận trên núi luôn!
+Này chẳng phải là tận trên núi luôn sao!
 
 31
 00:02:50,570 --> 00:02:51,900
@@ -141,21 +141,22 @@ Vận Mệnh Đại Chiến?
 32
 00:02:52,730 --> 00:02:55,370
 Nếu thắng đến cuối cùng,
-điều ước của cậu sẽ thành sự thật.
+ước nguyện của cô sẽ thành sự thật.
 
 33
 00:02:56,250 --> 00:02:58,830
-Nếu cậu đã được chọn làm
+Vì cô đã được chọn bởi
 Vận Mệnh Giả của Vô Song,
 
 34
 00:02:59,070 --> 00:03:01,910
-thì có lẽ cậu sẽ có được sức mạnh.
+nên có lẽ cô sẽ đạt được
+sức mạnh chăng.
 
 35
 00:03:02,510 --> 00:03:05,960
-Lá bài sẽ giúp mình đạt được
-tương lai mà mình muốn tự tay mở lối...
+Vậy là lá bài này sẽ mở ra
+con đường đến tương lai mình muốn sao?
 
 36
 00:03:06,350 --> 00:03:08,630
@@ -172,15 +173,15 @@ Vanguard là tất cả của tôi.
 
 39
 00:03:14,610 --> 00:03:17,430
-Vì nó... tôi sẵn sàng làm bất cứ điều gì...
+Nếu là vì nó thì tôi ...
 
 40
 00:03:24,930 --> 00:03:27,570
-Ừ, có cậu bên cạnh,
+Đúng rồi ha, miễn là có cậu bên cạnh,
 
 41
 00:03:31,330 --> 00:03:33,780
-tôi có thể trở thành fighter vô song.
+tôi có thể trở thành fighter Vô Song.
 
 42
 00:03:43,050 --> 00:03:45,370
@@ -229,7 +230,7 @@ Nao-senpai?
 
 52
 00:04:37,850 --> 00:04:39,850
-Aki-kun? Sao em lại ở đây?
+Aki-kun? Sao em lại ...?
 
 53
 00:04:41,590 --> 00:04:43,390
@@ -245,16 +246,16 @@ Sao lại sắp đặt một vận mệnh như thế này chứ?
 
 56
 00:04:51,130 --> 00:04:53,280
-Đối thủ của em là Nao-senpai sao?
+Đối thủ của em trong đại chiến là Senpai sao?
 
 57
 00:04:56,150 --> 00:04:58,820
-Điều ước của Nao-senpai là
+Uớc nguyện của Nao-senpai là
 trở thành dân chuyên, đúng không?
 
 58
 00:05:01,710 --> 00:05:03,200
-Còn Aki-kun thì sao?
+Vậy ước nguyện Aki-kun là ...?
 
 59
 00:05:04,690 --> 00:05:06,710
@@ -262,8 +263,8 @@ Em nhất định sẽ không thua đâu!
 
 60
 00:05:08,050 --> 00:05:12,250
-Chúng ta hãy đấu một trận đàng hoàng!
-Để biến điều ước thành sự thật!
+Chúng ta hãy đấu một trận đường đường chính chính!
+Vì ước nguyện mà bản thân muốn thành sự thật!
 
 61
 00:05:15,410 --> 00:05:17,340
@@ -280,7 +281,7 @@ Giờ hãy giơ cao lá bài Vận Mệnh Giả!
 
 64
 00:05:24,950 --> 00:05:27,940
-Và hô vang lời tuyên chiến!
+Và hãy hô vang lên, hiệu lệnh khai chiến!
 
 65
 00:05:28,650 --> 00:05:30,650
@@ -343,7 +344,7 @@ Chị kết thúc lượt.
 79
 00:06:03,610 --> 00:06:06,850
 Trong trận trước,
-em cũng cảm nhận được điều này trong thoáng chốc.
+mình cũng cảm nhận được điều này trong thoáng chốc.
 
 80
 00:06:08,030 --> 00:06:09,980
@@ -355,7 +356,7 @@ Lượt của em!
 
 82
 00:06:11,630 --> 00:06:14,320
-Ride 'Tật Phong Xích Hậu, Ventesta'!
+Ride 'Phong Quyển Xích Hậu, Ventesta'!
 
 83
 00:06:14,510 --> 00:06:16,230
@@ -419,7 +420,7 @@ Call 'Boulder Axe'!
 
 98
 00:06:43,250 --> 00:06:44,550
-Chị ấy tấn công ngay từ đầu!
+Chưa gì đã tấn công tổng lực à!
 
 99
 00:06:44,850 --> 00:06:46,350
@@ -456,7 +457,7 @@ Chị kết thúc lượt.
 
 107
 00:07:04,790 --> 00:07:09,290
-Vì sức mạnh Vanguard của em tăng lên
+Vì sức mạnh Vanguard tăng lên
 nên chị ấy đổi mục tiêu sang rear-guard sao?
 
 108
@@ -586,7 +587,7 @@ Lượt của chị.
 
 137
 00:08:21,130 --> 00:08:23,240
-Bạch quang nhất thiểm, hắc âm vang vọng!
+Bạch sắc nhất thiểm, hắc sắc trảm hưởng (dư âm của nhát chém)!
 
 138
 00:08:23,510 --> 00:08:26,730
