@@ -591,8 +591,8 @@ Bạch sắc nhất thiểm, hắc sắc trảm hưởng (dư âm của nhát ch
 
 138
 00:08:23,510 --> 00:08:26,730
-Song đao thiên hạ vô địch,
-rút kiếm!
+Thiên hạ vô địch nhị đao lưu,
+bạt đao thôi nào!
 
 139
 00:08:27,170 --> 00:08:27,910
@@ -618,7 +618,7 @@ Call 'Pursueptera' và 'Koufu'.
 
 144
 00:08:47,610 --> 00:08:48,640
-Lấp đầy hết các ô luôn!
+Call hết toàn bộ luôn!
 
 145
 00:08:48,990 --> 00:08:50,720
@@ -643,12 +643,12 @@ No guard.
 
 150
 00:09:00,010 --> 00:09:02,980
-Khi kết thúc trận chiến,
+Khi kết thúc battle,
 kích hoạt kỹ năng của Boulder Axe.
 
 151
 00:09:03,510 --> 00:09:05,990
-Retire chính nó,
+Retire (Thoái Khước) chính nó,
 và rút một lá.
 
 152
@@ -661,7 +661,7 @@ No guard.
 
 154
 00:09:10,750 --> 00:09:13,660
-Khi kết thúc trận chiến,
+Khi kết thúc battle,
 retire nó và rút một lá.
 
 155
@@ -674,8 +674,8 @@ Varga Dragres tấn công Vanguard.
 
 157
 00:09:19,430 --> 00:09:22,540
-Lưỡi kiếm của nó chém đứt
-mọi thứ trong tầm với.
+Lưỡi kiếm của nó sẽ chém đứt
+mọi thứ trong tầm đánh.
 
 158
 00:09:24,850 --> 00:09:25,880
@@ -684,7 +684,7 @@ Kích hoạt kỹ năng.
 159
 00:09:26,230 --> 00:09:29,090
 Retire toàn bộ rear-guard
-hàng trước của cả hai bên.
+hàng trước của cả hai bên. (Vô cmn Song =)) )
 
 160
 00:09:29,210 --> 00:09:31,760
@@ -711,7 +711,7 @@ và đổi chúng thành bài rút lên.
 165
 00:09:44,970 --> 00:09:48,700
 Đúng vậy.
-Người chịu thiệt chỉ có mình em thôi.
+Người chịu thiệt chỉ có mình Aki-kun mà thôi.
 
 166
 00:09:50,370 --> 00:09:52,530
@@ -741,11 +741,12 @@ Second check.
 172
 00:10:03,330 --> 00:10:06,460
 Draw trigger.
-Khi đòn trúng, chị retire Guargaon.
+Khi đánh trúng, chị retire Guargaon.
 
 173
 00:10:07,130 --> 00:10:08,470
-Xin thứ lỗi, chém!
+Trảm Xả Ngự Miễn!
+(đặc quyền của samurai thời edo, trảm dân đen khi bị xúc phạm mà ko chịu phạt)
 
 174
 00:10:10,210 --> 00:10:12,890
