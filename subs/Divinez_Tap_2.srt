@@ -4,28 +4,28 @@ Stand up, Vanguard!
 
 2
 00:00:19,990 --> 00:00:22,130
-Heated Blade, Ardart.
+Nhiệt Khí Chi Nhận, Ardart.
 
 3
 00:00:26,130 --> 00:00:28,310
-Wings of Aspiration, Soel.
+Đại Vọng Chi Dực – Soel.
 
 4
 00:00:33,670 --> 00:00:35,940
-Vậy là giờ em đã trở thành Vanguard rồi ạ?
+Vậy là giờ em đã trở thành Vanguard rồi nhỉ?
 
 5
 00:00:36,290 --> 00:00:37,570
-Chính xác.
+Chính là vậy đấy.
 
 6
 00:00:38,670 --> 00:00:42,110
 Trong trò chơi này, hai bên
-lần lượt thay phiên nhau đi lượt,
+lần lượt thay phiên nhau đi theo lượt
 
 7
 00:00:42,190 --> 00:00:45,160
-tìm cách gây 6 sát thương
+và tìm cách gây 6 sát thương (Damage) 
 lên Vanguard của đối thủ.
 
 8
@@ -48,7 +48,7 @@ là rút một lá bài.
 12
 00:02:59,290 --> 00:03:02,620
 Vì vừa mới đặt chân xuống Cray,
-chúng ta vẫn còn yếu lắm.
+sức mạnh của chúng ta vẫn còn yếu lắm.
 
 13
 00:03:02,750 --> 00:03:05,710
@@ -67,44 +67,44 @@ lên các unit Grade cao hơn.
 
 16
 00:03:12,710 --> 00:03:15,260
-Vậy là được Ride lại
+Vậy là được Ride
 lên một unit mạnh hơn ạ?
 
 17
 00:03:15,690 --> 00:03:16,640
-Nhìn chị này.
+Nhìn chị nhé.
 
 18
 00:03:16,850 --> 00:03:19,560
-Bỏ một lá trên tay
-vào Drop Zone,
+Bằng bỏ một lá trên tay
+xuống Drop Zone,
 
 19
 00:03:19,710 --> 00:03:23,270
-chị có thể đổi từ Ardart Grade 0
+chị có thể ride từ Ardart Grade 0
 sang một unit Grade 1 trong ride deck.
 
 20
 00:03:23,370 --> 00:03:25,730
-Ride Roaring Flame Beast, Karaleor!
+Ride 'Oanh Viêm Thú, Karaleor'!
 
 21
 00:03:27,570 --> 00:03:30,150
-Không chỉ Vanguard mới được chiến đấu đâu.
+Không chỉ các Vanguard của chúng ta mới tham gia chiến đấu đâu.
 
 22
 00:03:30,770 --> 00:03:35,660
-Em có thể "call" các unit trên tay
-để chúng chiến đấu cùng mình.
+Em có thể "call" các unit trên tay,
+nói cách khác là gọi thêm đồng minh để chiến đấu cùng mình.
 
 23
 00:03:36,130 --> 00:03:37,740
-Call Kudenmusubi!
+Chị Call 'Kudenmusubi'!
 
 24
 00:03:38,450 --> 00:03:42,580
-Những unit chiến đấu cùng em
-được gọi là "rear-guard".
+Những unit chiến đấu cùng em như thế này
+sẽ được gọi là "rear-guard".
 
 25
 00:03:43,170 --> 00:03:44,250
@@ -112,22 +112,22 @@ Rear-guard?
 
 26
 00:03:44,730 --> 00:03:46,210
-Cuối cùng cũng đến lúc chiến đấu rồi!
+Bây giờ đến lúc chiến đấu rồi!
 
 27
 00:03:46,570 --> 00:03:50,300
-Chị sẽ cho Vanguard Grade 0
-của Aki-kun ăn hành luôn!
+Chị sẽ cho Aki-kun đang ở Grade 0  
+ăn hành ngập mồm luôn!
 
 28
 00:03:50,650 --> 00:03:52,920
-- Hả? Ngay bây giờ á?!
-- Đùa thôi.
+- Hả? Chưa gì đã đánh vậy?!
+- Đùa chút thôi.
 
 29
 00:03:53,530 --> 00:03:58,720
 Người đi trước không được tấn công
-ở lượt đầu tiên, nên lượt chị kết thúc.
+ở lượt đầu tiên, nên lượt chị đến đây kết thúc rồi.
 
 30
 00:03:59,150 --> 00:04:00,930
@@ -149,12 +149,12 @@ rồi bỏ một lá trên tay.
 
 34
 00:04:10,750 --> 00:04:13,030
-Ride Caring Sage!
+Ride 'Caring Sage'!
 
 35
 00:04:13,510 --> 00:04:17,160
-Giờ chọn đồng đội...
-Call Medical Shot Angel!
+Giờ gọi đồng đội...
+Call 'Medical Shot Angel'!
 
 36
 00:04:17,390 --> 00:04:18,950
@@ -162,8 +162,8 @@ Call Medical Shot Angel!
 
 37
 00:04:19,490 --> 00:04:23,580
-Khi tấn công, em phải "rest",
-tức là xoay ngang unit đi.
+Khi tấn công, em phải xoay ngang lá bài,
+cái này được gọi là "Rest" đó.
 
 38
 00:04:24,010 --> 00:04:25,580
@@ -172,12 +172,12 @@ tức là xoay ngang unit đi.
 
 39
 00:04:26,250 --> 00:04:28,420
-Em có thể chọn hạ rear-guard,
+Em có thể chọn công kích và hạ gục rear-guard,
 
 40
 00:04:28,530 --> 00:04:31,250
-hoặc gây sát thương
-lên Vanguard của đối thủ.
+hoặc tấn công Vanguard 
+để gây sát thương lên đối thủ.
 
 41
 00:04:31,730 --> 00:04:35,340
@@ -200,7 +200,7 @@ Drive check?
 45
 00:04:43,870 --> 00:04:48,150
 em mới có cơ hội kích hoạt trigger,
-đánh thức sức mạnh của unit trong bộ bài.
+đánh thức sức mạnh của những đồng đội trong bộ bài.
 
 46
 00:04:48,510 --> 00:04:50,190
@@ -212,7 +212,7 @@ Vâng... Drive check!
 
 48
 00:04:53,310 --> 00:04:55,280
-Tiếc quá, unit đó không có trigger.
+Tiếc quá, vậy là no trigger.
 
 49
 00:04:55,790 --> 00:04:57,910
@@ -220,12 +220,12 @@ Lá đó em được đưa lên tay.
 
 50
 00:04:58,450 --> 00:05:00,570
-Giờ thì đến phần chiến đấu!
+Giờ thì đến phần chiến đấu thôi nhỉ!
 
 51
 00:05:00,990 --> 00:05:04,870
 Nếu unit tấn công có sức mạnh bằng hoặc hơn
-unit của đối thủ, đòn đánh sẽ trúng.
+của đối thủ, đòn đánh sẽ trúng.
 
 52
 00:05:05,530 --> 00:05:08,040
@@ -266,7 +266,7 @@ là người thắng.
 
 60
 00:05:31,310 --> 00:05:32,980
-Vậy em không dừng ở đây đâu!
+Vậy thì em tiếp tục đây!
 
 61
 00:05:33,390 --> 00:05:35,030
@@ -296,7 +296,7 @@ Bùm! Guard bằng Elecblow Dragon!
 
 67
 00:05:49,510 --> 00:05:50,870
-Có gì đó vừa xuất hiện!
+Có gì đó vừa xuất hiện kìa!
 
 68
 00:05:51,290 --> 00:05:54,210
@@ -323,7 +323,7 @@ Giờ chị có tổng cộng 13.000 sức mạnh.
 73
 00:06:07,770 --> 00:06:10,770
 Ride unit Grade 2
-Roaring Thunder Beast, Kitenraiz!
+'Oanh Lôi Thú, Kitenraiz'!
 
 74
 00:06:11,150 --> 00:06:12,350
@@ -340,7 +340,7 @@ vậy hàng sau dùng để làm gì?
 
 77
 00:06:18,150 --> 00:06:19,860
-Đố em luôn rồi á?!
+Chưa gì đã bắt em làm quiz luôn rồi á?!
 
 78
 00:06:20,210 --> 00:06:25,370
@@ -353,13 +353,13 @@ Hừm, em đúng được một nửa.
 
 80
 00:06:28,110 --> 00:06:30,710
-Đặt unit Grade 0 hoặc 1
+Nếu có unit Grade 0 hoặc 1
 ở hàng sau,
 
 81
 00:06:30,830 --> 00:06:34,000
 em có thể hỗ trợ unit hàng trước
-bằng cách cộng thêm sức mạnh.
+bằng cách cộng thêm sức mạnh cho chúng.
 
 82
 00:06:34,230 --> 00:06:35,790
@@ -367,7 +367,7 @@ Cái này gọi là "boost".
 
 83
 00:06:36,090 --> 00:06:38,420
-À, vậy là đánh được đòn mạnh hơn.
+À, vậy là đánh được đòn mạnh hơn nhỉ.
 
 84
 00:06:38,810 --> 00:06:41,430
@@ -441,7 +441,7 @@ Thật luôn á?! Damage check.
 
 100
 00:07:29,370 --> 00:07:30,470
-Không có trigger.
+NO có trigger.
 
 101
 00:07:30,950 --> 00:07:32,350
@@ -449,7 +449,7 @@ Không có trigger.
 
 102
 00:07:32,750 --> 00:07:35,770
-Ô yeah! Ra critical trigger rồi!
+Ô ra rồi! Critical trigger!
 
 103
 00:07:36,110 --> 00:07:37,940
@@ -478,7 +478,7 @@ Em học nhanh thật đấy.
 
 109
 00:07:54,190 --> 00:07:55,750
-Càng chơi càng thấy vui.
+Cảm giác càng chơi càng thấy vui ạ.
 
 110
 00:07:56,210 --> 00:08:00,050
@@ -507,7 +507,7 @@ Và draw!
 
 116
 00:08:13,670 --> 00:08:16,310
-Ride Knight of Calming Silence, Swithelm!
+Ride 'Tĩnh Mặc Kỵ Sĩ, Swithelm'!
 
 117
 00:08:16,870 --> 00:08:20,480
@@ -550,7 +550,7 @@ Tolerance tấn công!
 
 126
 00:08:40,550 --> 00:08:41,840
-Chị không guard.
+Chị no guard.
 
 127
 00:08:43,090 --> 00:08:43,960
@@ -571,12 +571,12 @@ Tốt, đến lượt chị.
 131
 00:08:49,490 --> 00:08:53,560
 Giờ là lá cuối cùng trong ride deck,
-nhân vật chính xuất hiện đây!
+nói cách khác nhân vật chính chào sân đây!
 
 132
 00:08:53,970 --> 00:08:58,310
 Ride Grade 3
-Roaring Thunder Dragon, Triumph Dragon!
+'Oanh Lôi Long, Triumph Dragon'!
 
 133
 00:08:58,950 --> 00:09:00,730
@@ -588,7 +588,7 @@ Triumph Dragon tấn công Vanguard.
 
 135
 00:09:04,790 --> 00:09:07,860
-Unit Grade 3 sở hữu sức mạnh đặc biệt.
+Các Unit Grade 3 là những tồn tại sở hữu sức mạnh đặc biệt.
 
 136
 00:09:08,370 --> 00:09:10,740
@@ -601,7 +601,7 @@ Twin drive!
 
 138
 00:09:12,710 --> 00:09:14,620
-Drive check hai lần á?
+Drive check tận hai lần á?
 
 139
 00:09:14,730 --> 00:09:16,120
@@ -613,7 +613,7 @@ First check.
 
 141
 00:09:18,650 --> 00:09:19,710
-Không có trigger.
+No trigger.
 
 142
 00:09:19,990 --> 00:09:21,210
@@ -634,11 +634,11 @@ Trigger hồi máu á?
 
 146
 00:09:30,530 --> 00:09:32,030
-Giờ chị tràn trề sức lực rồi!
+Giờ chị tràn trề sinh lực rồi!
 
 147
 00:09:32,130 --> 00:09:32,890
-Chị mạnh quá!
+Mạnh thế!
 
 148
 00:09:34,210 --> 00:09:35,020
@@ -646,7 +646,7 @@ Tấn công!
 
 149
 00:09:35,370 --> 00:09:36,140
-Không guard.
+No guard.
 
 150
 00:09:37,490 --> 00:09:38,270
@@ -662,7 +662,7 @@ Chị kết thúc lượt.
 
 153
 00:09:42,650 --> 00:09:44,570
-Sao? Em quen tay chút nào chưa?
+Sao? Em quen tay hơn chút nào chưa?
 
 154
 00:09:44,850 --> 00:09:45,530
@@ -670,11 +670,11 @@ Rồi ạ!
 
 155
 00:09:46,010 --> 00:09:48,110
-Mà em còn thấy hồi hộp cực luôn!
+Mà hơn nữa, em còn thấy cực kỳ hồi hộp luôn!
 
 156
 00:09:48,550 --> 00:09:50,700
-Vậy à. Thế thì tốt quá.
+Vậy à vậy à. Thế thì tốt quá.
 
 157
 00:09:50,890 --> 00:09:52,410
@@ -683,7 +683,7 @@ Em bắt đầu hiểu rồi.
 158
 00:09:52,950 --> 00:09:57,370
 Điều quan trọng trong cardfight là
-nắm rõ lực lượng của mình và đối thủ.
+nắm rõ chiến lực của mình và đối thủ.
 
 159
 00:09:57,610 --> 00:09:58,870
@@ -692,11 +692,11 @@ Chính xác!
 160
 00:09:58,950 --> 00:10:03,290
 "Biết người biết ta,
-trăm trận không nguy" – Tôn Tử.
+trăm trận không nguy" – by Tôn Tử.
 
 161
 00:10:03,870 --> 00:10:04,840
-Nao-senpai.
+Senpai.
 
 162
 00:10:05,950 --> 00:10:08,380
@@ -713,29 +713,29 @@ buổi làm quen, nhưng...
 
 165
 00:10:13,550 --> 00:10:15,260
-Em muốn dùng kỹ năng!
+Em muốn dùng thử kỹ năng!
 
 166
 00:10:15,690 --> 00:10:17,810
-Chà, em vội ghê ha.
+Chà, em vội vàng ghê.
 
 167
 00:10:18,730 --> 00:10:21,440
-Em không biết khi nào
-Vận Mệnh Đại Chiến bắt đầu.
+Mình không biết khi nào
+Vận Mệnh Đại Chiên sẽ bắt đầu.
 
 168
 00:10:22,730 --> 00:10:25,820
-Nên em phải giỏi lên
-càng sớm càng tốt.
+Nên mình phải nhanh chóng làm quen
+cách chơi càng sớm càng tốt.
 
 169
 00:10:26,590 --> 00:10:29,070
-Không chỉ giỏi, em phải mạnh lên.
+Không, mình phải mạnh lên nữa.
 
 170
 00:10:30,310 --> 00:10:32,700
-Em muốn biết thêm về trò chơi này!
+Em muốn biết nhiều hơn nữa!
 
 171
 00:10:33,230 --> 00:10:34,270
@@ -751,7 +751,7 @@ Cái gì vậy ạ?
 
 174
 00:10:38,550 --> 00:10:41,670
-Là năng lượng, và Energy Generator
+Là năng lượng (Energy), và Energy Generator
 để tạo ra nó.
 
 175
@@ -803,7 +803,7 @@ Nên Nao-senpai cũng chơi hết sức đi!
 
 186
 00:11:10,830 --> 00:11:12,990
-Không thì chị thua người mới đấy!
+Không thì chị sẽ thua cả người mới đấy!
 
 187
 00:11:13,390 --> 00:11:15,120
@@ -831,11 +831,11 @@ Em cũng lên Grade 3 luôn.
 
 193
 00:11:27,470 --> 00:11:30,510
-Ride Salvation Wing Angel, Sarevsael!
+Ride 'Cứu Dực Thiên Sứ, Sarevsael'!
 
 194
 00:11:30,890 --> 00:11:33,760
-Nào, xem kỹ năng của Sarevsael đi!
+Nào nào, xem thử kỹ năng của Sarevsael nào!
 
 195
 00:11:33,990 --> 00:11:37,890
@@ -844,16 +844,16 @@ Nó được +10.000 sức mạnh!
 
 196
 00:11:38,330 --> 00:11:41,980
-Có kỹ năng, diễn biến trận đấu
-sẽ càng nóng bỏng và kịch liệt!
+Với việc sử dụng kỹ năng, diễn biến trận đấu
+sẽ càng nóng bỏng và kịch liệt đấy!
 
 197
 00:11:42,210 --> 00:11:43,520
-Em chơi hết sức đây.
+Em dốc toàn lực đây.
 
 198
 00:11:43,870 --> 00:11:46,940
-Call Ample Bomber. Boost!
+Call Ample Bomber, rồi sau đó là Boost!
 
 199
 00:11:47,290 --> 00:11:49,780
@@ -870,17 +870,17 @@ Resurgent Dragon từ Drop Zone!
 
 202
 00:11:56,370 --> 00:11:58,110
-Nó được thêm +20.000 sức mạnh.
+Tiếp theo đó nó được thêm +20.000 sức mạnh.
 
 203
 00:11:58,230 --> 00:12:00,910
-Tolerance bị thay thế
-đưa vào Drop Zone!
+Tolerance bị thay thế thì
+đưa vào Drop!
 
 204
 00:12:01,230 --> 00:12:04,040
-Giỏi lắm!
-Nhưng em bỏ sót một điều đấy.
+Giỏi lắm giỏi lắm!
+Nhưng mà đáng tiếng thật ha.
 
 205
 00:12:04,910 --> 00:12:07,970
@@ -902,7 +902,7 @@ Ra vậy. Thứ tự cũng quan trọng.
 209
 00:12:14,870 --> 00:12:18,470
 Em làm hỏng rồi, nhưng phát hiện
-ra điều mới thấy sướng thật đấy.
+ra điều mới thấy vui thật đấy.
 
 210
 00:12:18,550 --> 00:12:19,300
@@ -934,19 +934,20 @@ như sôi cả người lên!
 216
 00:12:35,210 --> 00:12:37,200
 Thất bại rồi thành công,
-cứ thế lặp lại mãi!
+cứ thế lặp đi lặp lại!
 
 217
 00:12:37,750 --> 00:12:40,160
-Vì thế nên chị không bỏ cardfight được!
+Vì thế nên chị không bỏ card game được!
 
 218
 00:12:41,670 --> 00:12:44,200
-Úi, chị hơi say sưa quá rồi.
+Úi, xin lỗi xin lỗi,
+chị hơi say sưa quá rồi.
 
 219
 00:12:44,430 --> 00:12:46,040
-Không, em thích lắm.
+Nghe tuyệt thật nhỉ.
 
 220
 00:12:46,710 --> 00:12:50,420
@@ -959,11 +960,11 @@ tình yêu Vanguard giống như chị!
 
 222
 00:12:54,250 --> 00:12:56,340
-Được rồi, chị không guard.
+Được rồi, chị no guard.
 
 223
 00:12:56,690 --> 00:12:59,050
-Vâng, twin drive đây!
+Vâng, twin drive đến đây!
 
 224
 00:12:59,510 --> 00:13:00,680
@@ -971,7 +972,7 @@ First check.
 
 225
 00:13:01,070 --> 00:13:02,010
-Không có trigger.
+No trigger.
 
 226
 00:13:02,410 --> 00:13:03,470
@@ -979,7 +980,7 @@ Second check.
 
 227
 00:13:03,770 --> 00:13:05,980
-Yay! Ra critical trigger rồi!
+Ngon ăn! Ra critical trigger rồi!
 
 228
 00:13:06,110 --> 00:13:07,100
@@ -999,7 +1000,7 @@ Tolerance tấn công.
 
 232
 00:13:15,370 --> 00:13:16,110
-Không guard.
+No guard.
 
 233
 00:13:17,030 --> 00:13:17,990
@@ -1012,12 +1013,12 @@ Resurgent tấn công!
 235
 00:13:20,910 --> 00:13:23,910
 Thấy sao ạ?
-Nó có 48.000 sức mạnh đấy!
+Nó có 48.000 power đấy!
 
 236
 00:13:25,350 --> 00:13:29,830
-Xin lỗi đã phá đám, nhưng em bảo
-được dùng kỹ năng mà, Aki-kun.
+Mah, dù thấy hơi có lỗi, 
+nhưng chính Aki-kun bảo được dùng kỹ năng đấy nhé.
 
 237
 00:13:30,150 --> 00:13:30,830
@@ -1038,11 +1039,11 @@ dù sức mạnh của đối thủ cao đến đâu.
 
 241
 00:13:40,450 --> 00:13:41,890
-T-Thật á?
+Đ-Đùa nhau à?
 
 242
 00:13:43,030 --> 00:13:44,140
-Đừng buồn mà.
+Don't mind don't mind.
 
 243
 00:13:45,310 --> 00:13:48,020
@@ -1072,7 +1073,7 @@ Aki-kun, thử tưởng tượng xem.
 249
 00:14:01,350 --> 00:14:05,910
 Em đang ride Sarevsael,
-một Đại thiên thần cầm cây cung thiêng.
+một Đại Thiên Sứ cầm cây cung thiêng.
 
 250
 00:14:05,990 --> 00:14:11,540
@@ -1081,18 +1082,18 @@ một Siêu Long điều khiển sấm sét.
 
 251
 00:14:12,290 --> 00:14:15,750
-Trận đấu là một câu chuyện,
-và Vanguard là nhân vật chính.
+Mỗi trận đấu là một câu chuyện,
+và các Vanguard là nhân vật chính.
 
 252
 00:14:16,230 --> 00:14:20,010
 Họ gặp gỡ đồng đội, cùng nhau chiến đấu,
-và đôi khi được cứu mạng.
+và đôi khi được bảo vệ.
 
 253
 00:14:21,030 --> 00:14:24,760
 Mỗi lần chiến đấu, ta lại được
-trở thành nhân vật chính của cuộc phiêu lưu.
+trở thành nhân vật chính của một cuộc phiêu lưu.
 
 254
 00:14:25,630 --> 00:14:29,850
@@ -1101,7 +1102,7 @@ trải nghiệm điều đó hết lần này đến lần khác.
 
 255
 00:14:30,370 --> 00:14:32,560
-Nào, đấu một trận đàng hoàng thôi.
+Nào, cùng nhau quyết đấu nào.
 
 256
 00:14:33,190 --> 00:14:35,770
@@ -1114,11 +1115,11 @@ Kích hoạt kỹ năng.
 258
 00:14:37,650 --> 00:14:40,530
 Energy Blast 4,
-retire Tolerance.
+tiêu diệt (thoái khước) Tolerance.
 
 259
 00:14:40,670 --> 00:14:44,470
-Nó còn được +5.000 sức mạnh
+Sau đó bản thân nó còn được +5.000 sức mạnh
 và thêm một critical.
 
 260
@@ -1128,15 +1129,15 @@ Cả critical luôn?!
 261
 00:14:46,590 --> 00:14:48,700
 Đây là sức mạnh thật sự
-của Roaring Thunder Dragon.
+của Oanh Lôi Long.
 
 262
 00:14:51,210 --> 00:14:52,870
-Đòn tấn công 2 critical...
+Đòn tấn công với tận 2 critical...
 
 263
 00:14:53,210 --> 00:14:54,670
-Trúng đòn này là em thua!
+Trúng đòn này là thua chắc!
 
 264
 00:14:54,990 --> 00:14:55,830
@@ -1153,7 +1154,7 @@ Chị mà ra trigger là xuyên qua đấy.
 
 267
 00:15:01,710 --> 00:15:04,720
-Không sao!
+Không sao ạ!
 Em chỉ còn cách cược là chị không ra thôi!
 
 268
@@ -1174,7 +1175,7 @@ Second check.
 
 272
 00:15:12,730 --> 00:15:14,980
-Ối! Không có trigger.
+Ối! No trigger.
 
 273
 00:15:15,330 --> 00:15:17,190
@@ -1195,7 +1196,7 @@ Spinoassaulter tấn công.
 
 277
 00:15:24,350 --> 00:15:25,240
-Không guard.
+No guard.
 
 278
 00:15:26,610 --> 00:15:29,620
@@ -1203,19 +1204,19 @@ Spinoassaulter còn lại tấn công.
 
 279
 00:15:30,550 --> 00:15:31,750
-Không guard.
+No guard.
 
 280
 00:15:32,210 --> 00:15:33,830
-Có vẻ em thua rồi.
+Vậy là em thua mất rồi nhỉ.
 
 281
 00:15:34,050 --> 00:15:35,290
-Nếu cứ thế này thì đúng vậy.
+Những lúc như này ấy nhé,
 
 282
 00:15:35,570 --> 00:15:37,250
-Bỏ cuộc bây giờ thì còn sớm lắm.
+bỏ cuộc vẫn còn sớm quá đấy.
 
 283
 00:15:37,570 --> 00:15:39,590
@@ -1249,7 +1250,7 @@ Kỳ Tích...
 
 290
 00:15:54,690 --> 00:15:57,020
-Vâng ạ, damage check.
+Em hiểu rồi ạ, damage check.
 
 291
 00:15:58,730 --> 00:16:00,280
@@ -1257,12 +1258,11 @@ Critical trigger.
 
 292
 00:16:00,590 --> 00:16:03,530
-Nói thì nói vậy,
-chứ Kỳ Tích đâu dễ xảy ra.
+Mà, Kỳ Tích đâu có dễ xảy ra vậy ha.
 
 293
 00:16:06,490 --> 00:16:07,700
-Tiếc quá.
+Vẫn không được à.
 
 294
 00:16:09,170 --> 00:16:12,370
@@ -1296,17 +1296,17 @@ Nao-senpai cũng cố lên
 
 301
 00:17:37,430 --> 00:17:39,970
-Chị phải đánh tốt
-mới thành dân chuyên được, đúng không?
+Nó là giải đấu quan trọng trong việc
+trở thành dân chuyên của chị mà, đúng không?
 
 302
 00:17:40,030 --> 00:17:43,200
-Đúng vậy!
-Giải này cực kỳ quan trọng!
+Đúng vậy đấy!
+Quan trọng lắm đấy!
 
 303
 00:17:43,330 --> 00:17:44,330
-Em ủng hộ chị!
+Em sẽ cổ vũ chị!
 
 304
 00:17:44,490 --> 00:17:45,450
@@ -1340,7 +1340,7 @@ Vâng, nếu không đạt được kết quả
 
 311
 00:18:04,210 --> 00:18:05,510
-tôi sẽ từ bỏ việc thành dân chuyên.
+thì việc thành dân chuyên ...
 
 312
 00:18:06,210 --> 00:18:08,220
@@ -1348,16 +1348,16 @@ Vâng ạ... Tôi xin phép.
 
 313
 00:18:15,210 --> 00:18:16,940
-Giải đấu cuối cùng của mình à?
+Cuối cùng à?
 
 314
 00:18:22,610 --> 00:18:24,490
-Mình sẽ mạnh lên.
+Mình phải mạnh lên.
 
 315
 00:18:25,170 --> 00:18:29,250
 Nên em phải tin vào Kỳ Tích
-cho đến giây phút cuối cùng.
+cho đến giây phút cuối cùng và không được bỏ cuộc.
 
 316
 00:18:31,210 --> 00:18:32,330
@@ -1399,22 +1399,22 @@ Nghe cho kỹ đây!
 
 325
 00:19:22,430 --> 00:19:24,180
-Vận mệnh cuối cùng đã chuyển động!
+Vận mệnh cuối cùng đã bắt đầu chuyển động!
 
 326
 00:19:24,530 --> 00:19:27,130
-Ta sẽ nói cho cậu luật của
+Ta sẽ giải thích cho cậu về luật của
 Vận Mệnh Đại Chiến.
 
 327
 00:19:27,790 --> 00:19:33,560
-Hai người tham gia sẽ được chọn để đấu,
-và kẻ thua sẽ bị loại.
+Trong Vận Mệnh Đại Chiến,
+mỗi trận sẽ chọn ra 2 người để đấu, và kẻ thua sẽ bị loại.
 
 328
 00:19:34,010 --> 00:19:39,090
-Rồi lại chọn hai trong năm người còn lại
-để đấu với nhau.
+Rồi các trận tiếp theo lại chọn hai số những người còn lại
+để tiếp tục đấu với nhau.
 
 329
 00:19:39,210 --> 00:19:41,550
@@ -1428,11 +1428,11 @@ Cặp đấu được chọn thế nào?
 331
 00:19:45,050 --> 00:19:49,660
 Ai đấu với ai đều do
-chính bàn tay vận mệnh quyết định.
+chính chỉ dẫn của vận mệnh .
 
 332
 00:19:50,090 --> 00:19:53,910
-Khoan đã.
+Này đợi một chút nào.
 Ý ông là hoàn toàn ngẫu nhiên à?
 
 333
@@ -1442,11 +1442,11 @@ phải đấu tận năm trận à?
 
 334
 00:19:57,850 --> 00:19:59,460
-Hoàn toàn có thể.
+Đúng, hoàn toàn có thể.
 
 335
 00:20:01,090 --> 00:20:02,760
-Vận mệnh vốn tàn nhẫn.
+Vận mệnh vốn rất tàn khốc.
 
 336
 00:20:03,050 --> 00:20:05,760
@@ -1455,12 +1455,12 @@ tự mình nắm lấy nó.
 
 337
 00:20:06,570 --> 00:20:09,640
-Hãy thay đổi cả
-vận mệnh tàn nhẫn ấy đi!
+Vậy là phải thay đổi cả cái
+vận mệnh đấy hả!
 
 338
 00:20:10,610 --> 00:20:12,410
-Mà đấu ở đâu và lúc nào?
+Thời gian và địa điểm của trận đấu thì sao?
 
 339
 00:20:13,070 --> 00:20:15,100
@@ -1468,7 +1468,7 @@ Khi thời điểm đến, cậu sẽ biết.
 
 340
 00:20:15,710 --> 00:20:19,020
-Nghe tùy hứng quá đi.
+Nghe tùy hứng quá nhỉ.
 
 341
 00:20:19,650 --> 00:20:21,400
@@ -1481,24 +1481,24 @@ Chuyện gì?
 343
 00:20:23,970 --> 00:20:27,700
 Được trao cơ hội thay đổi vận mệnh,
-chắc phải có cái giá nào đó chứ?
+vậy chắc cũng phải có cái đó chứ?
 
 344
 00:20:28,130 --> 00:20:31,700
-Kiểu như, người thua
+Kiểu như, người thua sẽ
 phải trả giá gì đó?
 
 345
 00:20:31,970 --> 00:20:34,000
-Hả? Làm gì có.
+Hả? Làm quái có cái nào như vậy.
 
 346
 00:20:34,770 --> 00:20:35,750
-Thật không?!
+Thật vậy sao?!
 
 347
 00:20:35,910 --> 00:20:37,270
-Ta đã bảo là không.
+Ừ, không.
 
 348
 00:20:37,410 --> 00:20:38,610
@@ -1511,11 +1511,11 @@ Ta đã nói rồi mà.
 350
 00:20:40,070 --> 00:20:43,510
 Nếu phải nói có cái giá gì, thì đó là
-hy vọng điều ước có thể thành sự thật.
+cái hy vọng ước nguyện có thể thành sự thật.
 
 351
 00:20:43,670 --> 00:20:45,800
-Đó là thứ cậu mất đi khi thua.
+Thua thì chỉ mất mỗi cái đó thôi.
 
 352
 00:20:47,570 --> 00:20:50,550
@@ -1524,13 +1524,13 @@ là tùy ở các cậu.
 
 353
 00:20:53,070 --> 00:20:56,090
-Ta cũng muốn hỏi rõ
+Ta cũng muốn làm rõ
 một điều quan trọng.
 
 354
 00:20:56,710 --> 00:21:00,190
-Cậu có vận mệnh nào
-tha thiết muốn thay đổi không?
+Cậu có vận mệnh nào muốn thay đổi
+bằng bất cứ giá nào không không?
 
 355
 00:21:01,730 --> 00:21:06,320
@@ -1540,7 +1540,7 @@ vẫn sẽ giáng xuống với những ai dám vươn tay mình ra"
 356
 00:21:08,070 --> 00:21:11,490
 Có một vận mệnh
-mà tôi muốn thay đổi.
+mà tôi muốn thay đổi bằng mọi giá.
 
 357
 00:21:12,070 --> 00:21:14,830
@@ -1548,20 +1548,20 @@ Vì thế... tôi sẽ tham gia Vận Mệnh Đại Chiến.
 
 358
 00:21:15,970 --> 00:21:19,040
-Tôi sẽ tự tay nắm lấy Kỳ Tích!
+Tôi nhất định sẽ dùng đôi tay này để nắm lấy Kỳ Tích!
 
 359
 00:21:22,510 --> 00:21:24,670
-Lá bài đã đáp lại ước nguyện của cậu!
+Lá bài đã đáp lại trái tim của cậu!
 
 360
 00:21:25,150 --> 00:21:28,010
-Đó là bằng chứng cậu xứng đáng
+Đó là minh chứng cậu xứng đáng
 bước vào Vận Mệnh Đại Chiến.
 
 361
 00:21:28,590 --> 00:21:30,180
-Tất cả chiến binh đã sẵn sàng.
+Như vậy là tất cả ứng viên đã sẵn sàng.
 
 362
 00:21:31,030 --> 00:21:33,050
@@ -1581,7 +1581,7 @@ Gì nữa?
 
 366
 00:21:40,970 --> 00:21:43,060
-Có muốn ta dạy cách ăn chuối không?
+Có muốn tôi chỉ cách ăn chuối cho không?
 
 367
 00:21:43,410 --> 00:21:44,110
@@ -1601,12 +1601,12 @@ Tớ mới bắt đầu thôi.
 
 371
 00:21:55,890 --> 00:21:59,000
-À, chắc là vì Hikari
+À, chắc là vì Hikari-chan
 mê Vanguard đúng không!
 
 372
 00:21:59,310 --> 00:22:01,420
-Cậu lúc nào cũng là anh trai tốt ghê!
+Vẫn là một ông anh tuyệt vời như mọi khi nhỉ!
 
 373
 00:22:01,490 --> 00:22:02,670
@@ -1615,7 +1615,7 @@ Cậu lúc nào cũng là anh trai tốt ghê!
 374
 00:22:02,750 --> 00:22:05,130
 Ồn quá đi!
-Làm tớ mất tập trung!
+Đừng tớ mất tập trung!
 
 375
 00:22:05,410 --> 00:22:08,130
@@ -1657,7 +1657,7 @@ Vậy ạ?
 
 384
 00:22:35,370 --> 00:22:38,410
-Khoan, hả?
+Khoan, thật á?
 Anh định chơi thật á?
 
 385
@@ -1675,16 +1675,16 @@ em mạnh cực kỳ đấy!
 
 388
 00:22:44,770 --> 00:22:47,960
-Thật ra em cá là
-vào Deluxe em cũng đi xa được!
+
+Cả Deluxe em cũng tự tin mình tuyệt đối sẽ có kết quả tốt đó ...!
 
 389
 00:22:49,770 --> 00:22:52,510
-Này, đừng phấn khích quá!
+Này, đừng phấn khích quá như thế!
 
 390
 00:22:55,530 --> 00:22:57,640
-Mình nhất định sẽ biến điều ước thành sự thật...
+Mình nhất định sẽ biến ước nguyện thành sự thật...
 
 391
 00:22:58,950 --> 00:23:01,270
@@ -1705,7 +1705,7 @@ Em muốn mua mấy lá bài.
 
 395
 00:23:12,990 --> 00:23:15,240
-Được rồi, xây bộ bài thôi.
+Được rồi, xây dựng bộ bài thôi.
 
 396
 00:23:23,470 --> 00:23:25,880
@@ -1720,7 +1720,7 @@ Vận Mệnh Giả của Vô Song
 
 398
 00:23:38,130 --> 00:23:39,640
-Đến lượt mình rồi sao?
+Chưa gì đã lên thớt rồi sao?
 
 399
 00:23:44,290 --> 00:23:48,020
@@ -1731,12 +1731,12 @@ Vận Mệnh Giả của Vô Song
 
 400
 00:23:46,050 --> 00:23:47,480
-Đến lượt mình rồi à?
+Chưa gì đã đến lượt?
 
 401
 00:23:48,870 --> 00:23:52,530
-Đối thủ là ai đi nữa,
-tôi cũng sẽ hạ gục hết.
+Dù đối thủ là ai đi nữa,
+mình cũng sẽ hạ gục hết.
 
 402
 00:25:54,770 --> 00:25:55,850
@@ -1774,17 +1774,17 @@ dùng năng lượng, nên đừng quên nhé!
 
 410
 00:26:14,450 --> 00:26:17,770
-Em cũng có thể dùng 7 năng lượng
-để rút một lá bài nữa.
+Bạn cũng có thể dùng 7 năng lượng
+để rút một lá bài nữa đó.
 
 411
 00:26:18,250 --> 00:26:20,560
-À đúng rồi, nghe này, Gab ơi.
+À đúng rồi, nghe này, Gabu-chi ơi.
 
 412
 00:26:20,730 --> 00:26:24,090
 - Hôm trước ở giải đấu của cửa hàng...
-- Đừng có tự dưng tán gẫu.
+- Đừng có tự dưng nói chuyện phiếm.
 
 413
 00:26:36,390 --> 00:26:39,670
