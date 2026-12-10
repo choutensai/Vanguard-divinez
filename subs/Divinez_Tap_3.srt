@@ -890,6 +890,7 @@ không vượt quá số sát thương của em.
 00:12:53,490 --> 00:12:56,120
 Em chọn call
 Grade 2 'Prosperous Dragon'
+
 207
 00:12:56,270 --> 00:12:57,910
 và Grade 1 'Painkiller'.
