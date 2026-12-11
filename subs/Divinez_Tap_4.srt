@@ -129,12 +129,12 @@ Yes!
 
 32
 00:01:51,060 --> 00:01:53,140
-{\an8}"Trời ạ, cứ bám lấy quá khứ."
+{\an8}"Lại nữa rồi, cái tên chỉ biết ăn mày quá khứ"
 
 33
 00:01:53,330 --> 00:01:56,000
 {\an8}"Tuần trước cậu còn bảo
-hiện tại mới là quan trọng."
+hiện tại mới là quan trọng cơ mà."
 
 34
 00:01:56,330 --> 00:01:58,520
@@ -170,7 +170,7 @@ Lắc mông ăn mừng nè!
 
 42
 00:02:24,130 --> 00:02:25,920
-Mình đỉnh quá đi!
+Quả đúng là mình mà!
 
 43
 00:04:27,330 --> 00:04:30,820
@@ -178,7 +178,7 @@ Mình đỉnh quá đi!
 
 44
 00:04:31,010 --> 00:04:33,780
-Mikoto, dậy đi con.
+Mikoto, dậy đi kìa.
 
 45
 00:04:38,470 --> 00:04:39,870
@@ -244,11 +244,11 @@ Vừa thanh lịch, vừa xinh đẹp.
 
 60
 00:05:37,310 --> 00:05:39,640
-Này Yobitsugi, ăn trưa cùng không?
+Này Yobitsugi, đi ăn trưa cùng không?
 
 61
 00:05:40,490 --> 00:05:43,140
-Tớ cho cậu một món trong hộp cơm.
+Tớ sẽ cho cậu một món trong hộp cơm trưa.
 
 62
 00:05:43,590 --> 00:05:45,720
@@ -260,7 +260,7 @@ Không cần.
 
 64
 00:05:49,770 --> 00:05:51,690
-Cậu đúng là không biết bỏ cuộc nhỉ.
+Cậu đúng là một tên không biết bỏ cuộc nhỉ.
 
 65
 00:05:51,810 --> 00:05:54,360
@@ -276,7 +276,7 @@ Không có gì.
 
 68
 00:06:03,050 --> 00:06:04,160
-Ý ông là sao?
+Ý cậu là sao?
 
 69
 00:06:04,710 --> 00:06:06,660
@@ -301,8 +301,7 @@ Mi-tan!
 
 74
 00:06:23,970 --> 00:06:26,930
-Akina, cậu không hiểu cô ấy
-quý giá với tớ thế nào đâu!
+Akina, đúng là cảm động quá đi mà!
 
 75
 00:06:27,190 --> 00:06:30,020
@@ -338,7 +337,7 @@ Vì sao mình thích Vanguard online?
 
 83
 00:07:02,650 --> 00:07:06,640
-Mình có thể là một người khác,
+Là bởi mình có thể là một người khác,
 nói thật lòng với mọi người,
 
 84
@@ -386,7 +385,7 @@ Ta hỏi cô!
 94
 00:07:46,590 --> 00:07:49,680
 Cô có vận mệnh nào
-tha thiết muốn thay đổi không?
+muốn thay đổi bằng mọi giá không?
 
 95
 00:07:50,990 --> 00:07:52,640
@@ -399,8 +398,8 @@ người có thể dũng cảm.
 
 97
 00:07:56,830 --> 00:08:00,280
-Dù thay đổi thế nào,
-tôi vẫn luôn có thể tự hào về bản thân.
+có thể Thiên Biến Vạn Hóa,
+để dù thế nào cũng luôn ưỡn cao ngực.
 
 98
 00:08:00,590 --> 00:08:02,360
@@ -412,17 +411,17 @@ Tôi muốn trở thành người như thế!
 
 100
 00:08:13,350 --> 00:08:17,080
-{\an8}"Xin lỗi, em có việc đột xuất
-nên không thể đến gặp chị được."
+{\an8}"Xin lỗi, tớ có việc đột xuất
+nên không thể đến gặp cậu được."
 
 101
 00:08:17,910 --> 00:08:21,130
-{\an8}"Em nhờ anh trai đi thay rồi,
-chúc chị chọn bài vui vẻ..."
+{\an8}"Đổi lại tớ nhờ anh trai đi thay rồi,
+chúc cậu chọn bài vui vẻ..."
 
 102
 00:08:21,330 --> 00:08:22,050
-Hả?!
+Hể?!
 
 103
 00:08:22,940 --> 00:08:26,260
@@ -435,20 +434,20 @@ Mình chưa từng mua bài thật bao giờ...
 
 105
 00:08:32,230 --> 00:08:34,480
-Ừm, chị có phải là Bunny Berry không?
+Ano, có phải Usa Berry không?
 
 106
 00:08:34,910 --> 00:08:36,560
-Tôi là anh trai của Chiến Binh Ánh Sáng.
+Tôi là anh trai của 'Chiến Sĩ Ánh Sáng'.
 
 107
 00:08:37,110 --> 00:08:39,980
-Nói ra miệng
+Nói ra miệng mấy cái này
 nghe hơi ngượng nhỉ.
 
 108
 00:08:40,750 --> 00:08:42,480
-Khoan, chẳng phải là Saito Mikoto sao?
+Ơ kìa, Saito Mikoto?
 
 109
 00:08:52,710 --> 00:08:53,700
@@ -456,7 +455,7 @@ Em xin lỗi!
 
 110
 00:08:54,510 --> 00:08:57,460
-Ư-Ừm... Anh dùng cái này đi!
+E-eto... Anh dùng cái này đi!
 
 111
 00:09:04,410 --> 00:09:06,470
@@ -464,11 +463,11 @@ Em xin lỗi!
 
 112
 00:09:06,970 --> 00:09:09,090
-Bị phát hiện ngay rồi!
+Chưa gì bị lộ luôn rồi!
 
 113
 00:09:09,170 --> 00:09:12,100
-Khoan, em cũng tham gia Vận Mệnh Đại Chiến à?
+Không lẽ nào, em cũng tham gia Vận Mệnh Đại Chiến à?
 
 114
 00:09:12,530 --> 00:09:15,980
@@ -481,25 +480,25 @@ Anh là Myodo Akina.
 
 116
 00:09:19,150 --> 00:09:23,030
-Em muốn xây bộ bài đúng không?
+Saito-san, e muốn xây bộ bài đúng không?
 Vậy cùng đi chọn bài nào!
 
 117
 00:09:27,430 --> 00:09:28,910
-Đây là chị Megumi.
+Người này Megumi-san.
 
 118
 00:09:29,290 --> 00:09:32,370
 Chị ấy rành thẻ bài lắm,
-nên sẽ giúp em được.
+nên sẽ giúp em được đó.
 
 119
 00:09:32,610 --> 00:09:34,870
-Ừ, đúng vậy. Cứ để chị lo!
+Ừ, đến đây đi. Cứ để chị lo!
 
 120
 00:09:35,370 --> 00:09:36,910
-Ư-Ừm...
+A-Ano...
 
 121
 00:09:37,230 --> 00:09:38,540
@@ -508,7 +507,7 @@ Chuyện gì thế này?
 122
 00:09:38,590 --> 00:09:42,040
 Đã cùng tham gia Vận Mệnh Đại Chiến
-thì là kẻ thù của nhau chứ.
+thì phải là đối thủ của nhau chứ.
 
 123
 00:09:42,170 --> 00:09:43,380
@@ -524,7 +523,7 @@ Nhờ chị lo cho em ấy.
 
 126
 00:09:50,210 --> 00:09:53,390
-À, ừm... Mong chị giúp đỡ ạ.
+Eto, ano... Mong chị giúp đỡ ạ.
 
 127
 00:09:53,830 --> 00:09:55,770
@@ -532,12 +531,12 @@ Nhờ chị lo cho em ấy.
 
 128
 00:09:55,850 --> 00:09:58,640
-Trước tiên, em muốn
-xây bộ bài kiểu gì?
+Cho chị hỏi cái nhé, em đang muốn
+xây bộ bài như nào ?
 
 129
 00:09:59,150 --> 00:10:02,400
-Ư-Ừm, em đã nghĩ sẵn
+Eto eto, em đã nghĩ sẵn
 công thức bộ bài rồi ạ.
 
 130
@@ -546,7 +545,7 @@ Thật ra em chơi Vanguard online.
 
 131
 00:10:09,130 --> 00:10:11,740
-Bunny Berry là Mi-tan á?!
+Usa Berry là Mi-tan á?!
 
 132
 00:10:12,650 --> 00:10:15,160
@@ -554,8 +553,8 @@ Anh hai ăn gian quá đi!
 
 133
 00:10:15,470 --> 00:10:19,000
-Nói chị ấy là lần sau
-em nhất định muốn gặp trực tiếp nhé!
+Nói chị ấy là lần sau cho
+em gặp trực tiếp nhé, nhất định phải nói đấy!
 
 134
 00:10:19,150 --> 00:10:21,710
@@ -564,8 +563,8 @@ Anh cúp máy đây.
 
 135
 00:10:24,210 --> 00:10:27,340
-Em không muốn thử
-bộ bài vừa xây sao?
+ây dựng xong bộ bài rồi bây giờ 
+em có muốn test thử không?
 
 136
 00:10:27,450 --> 00:10:29,050
@@ -647,7 +646,7 @@ Lượt của em. Draw.
 
 155
 00:12:26,130 --> 00:12:28,320
-Ride 'Lively Navy, Tiphaine'.
+Em ride 'Lively Navy, Tiphaine'.
 
 156
 00:12:28,590 --> 00:12:31,730
@@ -702,7 +701,7 @@ Energy charge.
 
 168
 00:12:59,030 --> 00:13:01,230
-Ride 'Confident Aqua, Musette'.
+Em Ride 'Confident Aqua, Musette'.
 
 169
 00:13:01,670 --> 00:13:05,110
@@ -735,16 +734,16 @@ Em kết thúc lượt.
 
 176
 00:13:15,830 --> 00:13:17,910
-Đấu bài ngoài đời thấy thế nào?
+Sao, thấy đấu bài ngoài đời thế nào?
 
 177
 00:13:18,590 --> 00:13:23,300
-Lẽ ra cũng giống mọi khi thôi,
-mà sao thấy mới mẻ và hơi lạ lạ.
+Nói sao nhỉ, đáng ra nó phải không khác mọi khi lắm,
+nhưng nó lại vô cùng mới mẻ và còn có cảm giá hơi là lạ.
 
 178
 00:13:23,670 --> 00:13:26,920
-Lúc rút bài, lúc di chuyển, lúc lật bài...
+Lúc rút bài, lúc di chuyển bài, lúc lật bài...
 
 179
 00:13:27,250 --> 00:13:31,180
@@ -758,7 +757,7 @@ nhưng giống như có gì đó nóng lên trong lòng.
 
 181
 00:13:37,830 --> 00:13:39,850
-Ride 'Thụ Giác Thú Nhân Từ, Lattice'.
+Chị ride 'Nhân Từ Thụ Giác Thú, Lattice'.
 
 182
 00:13:40,370 --> 00:13:41,860
@@ -799,7 +798,7 @@ Tại sao nhỉ?
 
 191
 00:13:56,450 --> 00:13:58,290
-lại thấy ấm áp lạ.
+lại thấy ấm áp đến lạ.
 
 192
 00:13:58,470 --> 00:13:59,210
@@ -807,8 +806,8 @@ Sao thế?
 
 193
 00:13:59,850 --> 00:14:03,500
-Đấu ngoài đời, em cứ tò mò
-về đối thủ của mình.
+Không hiểu sao em cứ muốn hiểu
+hơn về đối thủ của mình ạ.
 
 194
 00:14:03,770 --> 00:14:05,500
@@ -816,8 +815,8 @@ về đối thủ của mình.
 
 195
 00:14:05,730 --> 00:14:09,090
-Đấu bài để thấu hiểu nhau...
-Đó chính là phong cách Blackout!
+Đấu bài để thấu hiểu lẫn nhau...
+Đó chính là phong cách của Blackout!
 
 196
 00:14:09,470 --> 00:14:10,720
@@ -825,25 +824,26 @@ Blackout?
 
 197
 00:14:11,250 --> 00:14:14,680
-À, thật ra chị là trưởng nhóm
+À, thật ra chị là Leader
 của một đội tên là Blackout.
 
 198
 00:14:15,150 --> 00:14:18,890
 Blackout đó á?!
-Một trong những đội mạnh nhất luôn mà!
+Chẳng phải là một trong những đội mạnh nhất sao ạ!
 
 199
 00:14:18,950 --> 00:14:21,350
-Em quá khen rồi.
+Cái đó thì em nói hơi quá rồi.
 
 200
 00:14:21,710 --> 00:14:24,610
-Khoan đã, vậy là gặp trùm cuối luôn rồi!
+Khoan đã, khoan đã, khoan đã,
+vậy là chưa gì đã gặp trùm cuối luôn rồi sao!
 
 201
 00:14:24,890 --> 00:14:27,190
-Trời ơi, phấn khích quá!
+Trời ơi, cái gì vậy nè, phấn khích quá!
 
 202
 00:14:27,270 --> 00:14:29,360
@@ -855,16 +855,16 @@ Lượt của em!
 
 204
 00:14:31,310 --> 00:14:34,240
-Hãy tỏa sáng!
-Kính vạn hoa thiên biến vạn hóa!
+Tỏa sáng đi nào!
+Tỏa sáng đi, Vạn Hoa Kính phản chiếu sự Thiên Biến!
 
 205
 00:14:34,530 --> 00:14:37,620
-Ride 'Vận Mệnh Giả của Vạn Hóa, Krysrain'!
+Em ride 'Vận Mệnh Giả của Vạn Hóa, Krysrain'!
 
 206
 00:14:42,150 --> 00:14:43,880
-Lá bài Vận Mệnh Giả đây rồi!
+Đến rồi, lá bài Vận Mệnh Giả!
 
 207
 00:14:44,410 --> 00:14:47,710
@@ -904,18 +904,18 @@ Ba. Được thêm một critical!
 
 215
 00:15:13,590 --> 00:15:16,830
-Càng nhiều loại bài khác nhau,
-kỹ năng càng mạnh...
+Một kỹ năng mà càng nhiều có lá bài 
+khác nhau thì càng mạnh sao.
 
 216
 00:15:17,510 --> 00:15:21,200
-Lúc nhìn danh sách bài,
-chị cứ thấy bộ bài này lạ lạ,
+Lúc nhìn danh sách,
+mình cứ thấy bộ bài này là lạ,
 
 217
 00:15:21,890 --> 00:15:25,130
-nhưng hóa ra em chọn nhiều loại unit
-để tăng tỉ lệ thắng.
+nhưng hóa ra là em chọn nhiều unit khác nhau
+để tăng tỉ lệ thắng sao.
 
 218
 00:15:25,590 --> 00:15:27,500
@@ -944,11 +944,11 @@ và thêm một critical!
 
 224
 00:15:39,030 --> 00:15:41,060
-Có vẻ em đang lên sóng đẹp đấy.
+Ái chà chà, có vẻ em cưỡi được một cơn sóng tốt đấy.
 
 225
 00:15:41,190 --> 00:15:43,270
-Vâng, và em sẽ cưỡi con sóng này!
+Vâng, và em sẽ lướt trên ngọn sóng này!
 
 226
 00:15:43,670 --> 00:15:44,940
@@ -977,16 +977,16 @@ Em kết thúc lượt.
 
 232
 00:15:56,550 --> 00:16:00,830
-Chỗ nào chặn được thì chặn chắc,
-giữ sát thương ở mức thấp nhất.
+Đòn nào chặn được thì nhất định sẽ chặn,
+luôn giữ cho sát thương ở mức thấp nhất.
 
 233
 00:16:01,250 --> 00:16:03,250
-Rõ ràng là dân lão luyện.
+Đúng là một cách chiến đấu áp đảo.
 
 234
 00:16:03,770 --> 00:16:04,950
-Mạnh khủng khiếp luôn.
+Chị ấy mạnh khủng khiếp luôn.
 
 235
 00:16:05,030 --> 00:16:06,040
@@ -1025,7 +1025,7 @@ từ trên tay.
 
 243
 00:16:31,510 --> 00:16:32,960
-Lên Grade 4 luôn rồi á?!
+Chưa gì đã lên Grade 4 luôn?!
 
 244
 00:16:33,110 --> 00:16:34,490
@@ -1033,7 +1033,7 @@ Có cả Grade cao hơn 3 sao?!
 
 245
 00:16:34,930 --> 00:16:36,700
-Có chứ sao không!
+Có đây chứ sao không!
 
 246
 00:16:36,930 --> 00:16:39,870
@@ -1063,13 +1063,13 @@ Magnolia Elder...
 
 252
 00:16:51,850 --> 00:16:54,260
-Cho phép rear-guard hàng sau
-cũng tấn công được,
+Là là bài vô cùng mạnh cho phép
+rear-guard hàng sau cũng tấn công được,
 
 253
 00:16:54,410 --> 00:16:57,630
 nên có thể tấn công
-sáu lần liên tiếp, đúng không?
+sáu lần liên tiếp đúng không chị?
 
 254
 00:16:58,710 --> 00:16:59,760
@@ -1089,12 +1089,12 @@ Nếu guard thì trụ lại bằng cách nào?
 
 258
 00:17:15,050 --> 00:17:17,320
-Hả? À, quên mất đây là ngoài đời.
+À rế? À, quên mất đây là ngoài đời.
 
 259
 00:17:17,470 --> 00:17:21,280
-Khoan đã, em vừa định
-bấm chuột à?
+Khoan đã, lẽ nào em 
+vừa định bấm chuột à?
 
 260
 00:17:22,450 --> 00:17:24,080
@@ -1107,7 +1107,7 @@ các lá bài ở khu vực công khai.
 
 262
 00:17:28,510 --> 00:17:30,170
-Ra là vậy!
+Ra là vậy à!
 
 263
 00:17:30,330 --> 00:17:32,540
@@ -1116,7 +1116,7 @@ Ra là vậy!
 264
 00:17:32,650 --> 00:17:35,050
 Gặp tình huống như thế
-cứ hỏi chị là được.
+thì em cứ hỏi là được thôi.
 
 265
 00:17:35,370 --> 00:17:36,130
@@ -1124,7 +1124,7 @@ Vâng ạ!
 
 266
 00:17:36,290 --> 00:17:40,390
-Ừm, vậy chị cho em biết
+Ano, vậy chị cho em biết
 số trigger đang lộ ra được không?
 
 267
@@ -1228,16 +1228,16 @@ Chị kết thúc lượt.
 
 291
 00:18:31,650 --> 00:18:33,190
-Mạnh quá, mạnh quá!
+Mạnh quá, mạnh quá, mạnh quá!
 
 292
 00:18:33,310 --> 00:18:35,480
-Đúng là trùm cuối thật mà!
+Cái người này quả đúng là trùm cuối thật mà!
 
 293
 00:18:36,070 --> 00:18:39,400
 Chỉ còn 4 sát thương nữa.
-Khá là căng đây...
+Khá là căng đấy...
 
 294
 00:18:39,710 --> 00:18:40,950
@@ -1245,7 +1245,7 @@ Nhưng phải làm thôi!
 
 295
 00:18:46,150 --> 00:18:48,160
-Mình làm được.
+Nếu là mình thì nhất định làm được.
 
 296
 00:18:49,590 --> 00:18:50,870
@@ -1253,12 +1253,12 @@ Khí chất của em ấy thay đổi rồi!
 
 297
 00:18:52,870 --> 00:18:55,500
-Hãy nhìn toàn cục,
+Hãy nhìn bao quát nào,
 khả năng chiến thắng...
 
 298
 00:18:55,670 --> 00:18:57,710
-dù chỉ một giọt, cũng phải nắm lấy.
+dù chỉ là một giọt, cũng phải nắm lấy.
 
 299
 00:19:00,670 --> 00:19:02,630
@@ -1275,7 +1275,7 @@ Em xem năm lá trên cùng của bộ bài...
 
 302
 00:19:09,550 --> 00:19:10,890
-Đúng là mình!
+Quả không hổ là mình mà!
 
 303
 00:19:11,330 --> 00:19:12,600
@@ -1310,7 +1310,7 @@ Call 'Tanmuz'!
 
 310
 00:19:29,630 --> 00:19:30,790
-Tới đi!
+Nào ,tới đi!
 
 311
 00:19:30,870 --> 00:19:33,790
@@ -1328,7 +1328,7 @@ bằng rear-guard trước sao?
 
 314
 00:19:38,150 --> 00:19:40,670
-Có mùi kỹ năng tấn công thêm đây.
+Vậy là có mùi sẽ có kỹ năng tấn công thêm sao.
 
 315
 00:19:41,070 --> 00:19:44,430
@@ -1357,7 +1357,7 @@ Second check.
 
 321
 00:20:03,550 --> 00:20:06,030
-Bốc đỉnh quá! Critical trigger!
+Bốc bài như thần luôn! Critical trigger!
 
 322
 00:20:06,110 --> 00:20:09,950
@@ -1375,11 +1375,11 @@ Hiện tại thì đúng vậy.
 
 325
 00:20:15,150 --> 00:20:18,210
-Dù thế nào đi nữa, em vẫn sẽ tỏa sáng!
+Dù thế đi nữa, em sẽ cho chị thấy e vẫn có thể tỏa sáng!
 
 326
 00:20:19,730 --> 00:20:23,300
-Vạn Hóa Liêu Loạn!
+Vạn Hóa Huyến Lạn!
 Kích hoạt Divine Skill!
 
 327
@@ -1388,8 +1388,8 @@ Divine Skill?!
 
 328
 00:20:26,890 --> 00:20:29,390
-Divine Skill chỉ dùng được
-một lần trong trận.
+Là skil chỉ dùng được
+một lần trong trận đấy ạ.
 
 329
 00:20:30,070 --> 00:20:32,640
@@ -1406,7 +1406,7 @@ trở nên bằng với Krysrain!
 
 332
 00:20:39,430 --> 00:20:40,900
-Khoan, vậy là...
+Khoan, vậy có nghĩa là...
 
 333
 00:20:40,970 --> 00:20:43,740
@@ -1414,7 +1414,7 @@ Khoan, vậy là...
 
 334
 00:20:43,790 --> 00:20:45,730
-Ra đây là con bài tẩy của em à?
+Ra đây là mục đích của em sao?
 
 335
 00:20:45,820 --> 00:20:47,360
@@ -1442,13 +1442,13 @@ No trigger.
 
 341
 00:21:02,090 --> 00:21:06,090
-Em thắng rồi!
-Em cứ tưởng toi thật rồi chứ!
+Thắng rồi!
+Cứ tưởng nãy toi thật rồi chứ!
 
 342
 00:21:06,630 --> 00:21:10,390
 Chị thua rồi!
-Lúc cuối em hăng máu ghê luôn.
+Nãy pha cuối cùng khí thế của em cao ngút trời luôn.
 
 343
 00:21:10,710 --> 00:21:12,680
@@ -1461,7 +1461,7 @@ Em quen giọng như lúc chơi online...
 
 345
 00:21:16,970 --> 00:21:19,150
-Em đã cố chú ý rồi, vậy mà vẫn quên!
+Em đã cố chú ý rồi, làm sao đây!
 
 346
 00:21:19,210 --> 00:21:21,150
@@ -1473,22 +1473,22 @@ Vui lắm luôn!
 
 348
 00:21:24,030 --> 00:21:26,440
-Chị thích cái cách em cưỡi sóng lắm!
+Cái cảm giác cưỡi trên ngọn sóng ban nãy tuyệt vời lắm đó!
 
 349
 00:21:27,830 --> 00:21:30,650
-Chẳng trách em ấy là
+Mạnh quá, vậy đây là
 Vận Mệnh Giả của Vạn Hóa.
 
 350
 00:21:31,290 --> 00:21:35,620
-Biết là vậy rồi, nhưng mọi đối thủ
-mình sắp gặp đều sẽ rất mạnh.
+Dù cũng đoán trước rồi, nhưng những đối thủ
+mình sắp gặp toàn là mấy kẻ rất mạnh một cách vô lý.
 
 351
 00:21:36,650 --> 00:21:40,790
-Dù thế nào đi nữa,
-mình cũng phải trụ lại đến cuối cùng.
+Kể cả là như vậy đi,
+mình cũng phải là người trụ lại đến cuối cùng.
 
 352
 00:21:45,510 --> 00:21:47,800
@@ -1496,7 +1496,7 @@ Hôm nay em cảm ơn mọi người nhiều lắm ạ.
 
 353
 00:21:48,410 --> 00:21:51,300
-Hẹn gặp anh ở trường nhé, Myodo-senpai.
+Vậy hẹn gặp anh ở trường nhé, Akina-senpai.
 
 354
 00:21:52,610 --> 00:21:53,850
@@ -1539,7 +1539,7 @@ thì hãy rút khỏi Vận Mệnh Đại Chiến.
 
 363
 00:22:19,310 --> 00:22:24,040
-Cậu có lý do để tham gia Vận Mệnh Đại Chiến
+Cậu có lý do nào để tham gia Vận Mệnh Đại Chiến
 dù phải đánh đổi cả mạng sống không?
 
 364
@@ -1626,14 +1626,14 @@ Câu trả lời đã có rồi.
 {\an8}Vận Mệnh Đại Chiến – Vòng 2
 Vận Mệnh Giả của Vạn Hóa
 vs.
-Vận Mệnh Giả của Dẫn Lối
+Vận Mệnh Giả của Đạo Tiêu
 
 383
 00:23:42,140 --> 00:23:45,120
 {\an8}Vận Mệnh Đại Chiến – Vòng 2
 Vận Mệnh Giả của Vạn Hóa
 vs.
-Vận Mệnh Giả của Dẫn Lối
+Vận Mệnh Giả của Đạo Tiêu
 
 384
 00:23:46,070 --> 00:23:47,840
@@ -1649,7 +1649,7 @@ Chào mừng đến với Cook Million.
 
 387
 00:25:53,040 --> 00:25:54,900
-Ơ, lại là con khủng long dị hợm.
+Oa, đến rồi ha, con khủng long dị hợm.
 
 388
 00:25:55,000 --> 00:25:57,530
@@ -1662,7 +1662,7 @@ Chào mừng đến với Cook Million.
 
 390
 00:25:58,840 --> 00:26:02,540
-Lần này em xin giới thiệu
+Lần này minh xin phép được giới thiệu
 'Vận Mệnh Giả của Vạn Hóa, Krysrain'.
 
 391
@@ -1681,11 +1681,11 @@ trở nên bằng với Krysrain.
 
 394
 00:26:11,980 --> 00:26:14,050
-Đó là Divine Skill của bé này.
+Đó là Divine Skill của bé này đấy.
 
 395
 00:26:14,420 --> 00:26:16,430
-Đúng là một unit thiên biến vạn hóa.
+Đúng là một sự thay đổi thiên biến vạn hóa.
 
 396
 00:26:16,480 --> 00:26:17,300
@@ -1693,9 +1693,9 @@ Im đi.
 
 397
 00:26:17,340 --> 00:26:19,010
-Cô cũng biến đổi nhanh thật đấy...
+Cô cũng thay đổi nhanh thật đấy...
 
 398
 00:26:31,540 --> 00:26:34,860
-{\an8}Ngôi Sao Dẫn Lối của Vạn Hóa
+{\an8}Ngôi Sao dẫn lối soi sáng Vạn Hóa
 
