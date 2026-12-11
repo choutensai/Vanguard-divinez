@@ -21,38 +21,29 @@ Mi-tan dễ thương quá!
 6
 00:00:32,410 --> 00:00:35,100
 Anh học cùng trường với cô ấy đúng không,
-ghen tị thật đấy.
+ghen tị quá.
 
 7
 00:00:35,790 --> 00:00:38,730
 Nhưng mà bọn anh khác khối,
 nên gần như chẳng quen biết gì cả.
 
-8
-00:00:38,310 --> 00:00:40,770
-{\an8}The Comeback Man
-"Lần sau tôi sẽ thắng"
-
 9
 00:00:39,150 --> 00:00:42,070
-Khoan, biệt danh của Saito Mikoto là Mi-tan à?
-
-10
-00:00:40,570 --> 00:00:42,000
-{\an8}Cảm ơn vì chiến thắng nhé!
+Mà khoan, biệt danh của Saito Mikoto là Mi-tan à?
 
 11
 00:00:42,510 --> 00:00:45,200
-Thế thần tượng ngoài đời
-dễ thương thật hả?
+Nè nè, quả nhiên là idol ngoài đời
+cũng rất dễ thương nhỉ?
 
 12
 00:00:45,710 --> 00:00:48,240
-Thì, ừ, dễ thương...
+Thì, ừ, dễ thương thật...
 
 13
 00:00:48,510 --> 00:00:50,190
-Đúng là tuổi dậy thì ghê.
+Đúng là tuổi dậy thì.
 
 14
 00:00:50,270 --> 00:00:52,080
@@ -64,21 +55,22 @@ Bạn có muốn yêu một lần không?
 
 16
 00:00:57,110 --> 00:00:58,610
-Chơi luôn.
+yattarō yanke.
+(tiếng Kansai = Chơi thì chơi sợ gì)
 
 17
 00:00:58,650 --> 00:01:00,630
-{\an8}Bunny Berry vs.
-The Comeback Man
+{\an8}Usa(thỏ) Berry vs.
+Lật Kèo Man
 
 18
 00:01:01,650 --> 00:01:04,630
-Đừng có nói là có lá đó nhé.
-Có là tôi tức điên luôn đấy!
+Đừng có có lá đó nhé.
+Có là bà đây không tha cho đâu!
 
 19
 00:01:10,070 --> 00:01:12,140
-Đồ quỷ sứ!
+Tên đáng ghét này!
 
 20
 00:01:12,530 --> 00:01:14,560
@@ -86,19 +78,19 @@ Nhưng vẫn còn drive check mà.
 
 21
 00:01:14,750 --> 00:01:16,230
-Làm ơn, làm ơn!
+Làm ơn mà, làm ơn mà!
 
 22
 00:01:18,550 --> 00:01:20,230
-Yeah, critical!
+Ngon, critical!
 
 23
 00:01:20,320 --> 00:01:22,030
-Vậy thì tấn công thôi!
+Vậy thì thử tấn công xem!
 
 24
 00:01:24,390 --> 00:01:27,010
-Đòn này phải trúng!
+Trúng đi, Trúng đi, Trúng đi, Trúng đi, Trúng đi,!
 
 25
 00:01:27,050 --> 00:01:28,030
@@ -111,6 +103,13 @@ Yes!
 27
 00:01:34,190 --> 00:01:37,580
 Được rồi! Được rồi! Được rồi!
+
+00:00:38,310 --> 00:00:40,770
+{\an8}Lật kèo Man
+"Lần này tôi thua, nhưng lần sau cứ đợi đấy!"
+
+00:00:40,570 --> 00:00:42,000
+{\an8}Cảm ơn vì chiến thắng nhé!
 
 28
 00:01:44,570 --> 00:01:46,430
