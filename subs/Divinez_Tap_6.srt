@@ -215,6 +215,7 @@ Xin chị đấy! Hãy đi chơi với em!
 00:05:00,260 --> 00:05:02,700
 Vâng, chính là gạo Hitomebore đó!
 (chơi chữ, Hitomebore cũng là tên giống gạo nổi tiếng)
+
 50
 00:05:02,840 --> 00:05:04,110
 Mà ý em không phải !
