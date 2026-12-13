@@ -5,7 +5,7 @@
 2
 00:00:19,400 --> 00:00:23,680
 Học sinh nào còn ở trong trường
-hãy nhanh chóng ra về.
+xin hãy nhanh chóng ra về.
 
 3
 00:00:25,600 --> 00:00:27,680
@@ -34,12 +34,12 @@ Nhà cậu ở đâu?
 
 9
 00:02:49,760 --> 00:02:53,480
-Cậu đúng là từ đầu đến cuối
+Ông đúng là từ đầu đến cuối
 chẳng có gì giống thực tế cả nhỉ.
 
 10
 00:02:53,830 --> 00:02:55,530
-Nói thẳng ra thì, rốt cuộc cậu là ai vậy?
+Nói thẳng ra thì, rốt cuộc ông là ai vậy?
 
 11
 00:02:56,700 --> 00:02:59,820
@@ -53,11 +53,11 @@ chứ có phải làm từ thiện đâu, đúng không?
 
 13
 00:03:04,160 --> 00:03:07,040
-Đáng ngờ lắm nhé. Có mùi mờ ám đấy.
+Đáng ngờ lắm nhé. Có mùi mờ ám lắm nhé.
 
 14
 00:03:07,830 --> 00:03:10,120
-Vậy sao cậu còn tham gia?
+Đã là vậy sao cậu còn tham gia?
 
 15
 00:03:10,660 --> 00:03:14,780
@@ -71,7 +71,7 @@ cũng chiếu cố tôi lắm.
 
 17
 00:03:18,830 --> 00:03:22,140
-Lại chọn trúng một kẻ
+Sao lại chọn trúng một kẻ
 phiền phức thế này cơ chứ.
 
 18
@@ -80,7 +80,7 @@ Nhưng ta hứa với cậu một điều.
 
 19
 00:03:24,330 --> 00:03:27,890
-Ta sẽ không làm hại bất kỳ ai
+Ta không hề có ý làm hại bất kỳ ai
 tham gia Vận Mệnh Đại Chiến.
 
 20
@@ -111,7 +111,7 @@ Hửm?
 
 26
 00:03:48,360 --> 00:03:51,170
-Cậu muốn Vận Mệnh Đại Chiến
+Ông muốn Vận Mệnh Đại Chiến
 kết thúc êm đẹp, đúng không?
 
 27
@@ -138,13 +138,13 @@ về một sức mạnh kỳ bí.
 
 32
 00:04:06,000 --> 00:04:09,480
-Design Force,
-sức mạnh hiện thực hóa vận mệnh.
+Sức mạnh có hiện thực hóa vận mệnh,
+Design Force.
 
 33
 00:04:10,260 --> 00:04:14,190
 Nó bẻ cong mọi quy luật
-và biến mọi điều thành có thể.
+và biến những điều phi lý thành khả thi .
 
 34
 00:04:14,230 --> 00:04:17,520
@@ -158,7 +158,7 @@ tràn đầy Design Force hơn cả.
 
 36
 00:04:23,660 --> 00:04:26,660
-Để tôi đoán... Hành tinh Cray?
+Để tôi đoán nhé... Hành tinh Cray?
 
 37
 00:04:27,630 --> 00:04:28,370
@@ -197,7 +197,7 @@ của cả sáu lá lại làm một,
 44
 00:04:55,030 --> 00:04:58,560
 sức mạnh của Vận Mệnh Giả sẽ vượt qua
-không gian và thời gian, đến được Trái Đất,
+cả thời không để chạm đến Trái Đất này,
 
 45
 00:04:58,660 --> 00:05:01,900
@@ -254,7 +254,7 @@ Tôi đến để cho ông một trận đây.
 
 57
 00:05:38,760 --> 00:05:41,320
-Thế mà lại cất công đến
+Chỉ thế mà lại cất công đến
 giữa trời bão thế này à?
 
 58
@@ -323,7 +323,7 @@ C-Cậu nói gì vậy?
 
 73
 00:06:37,800 --> 00:06:40,290
-Tất cả chỉ là hư vô. Số Không.
+Tất cả chỉ là hư vô. Chỉ là Số Không.
 
 74
 00:06:46,150 --> 00:06:48,130
@@ -357,11 +357,11 @@ Nào nào, đi đi!
 
 81
 00:07:10,760 --> 00:07:12,530
-Haa... Vụ này phải dọn ra trò đây.
+Haa... Đống này phải dọn nhiều đây.
 
 82
 00:07:14,730 --> 00:07:15,620
-Làm thôi.
+Làm thôi nào.
 
 83
 00:07:27,060 --> 00:07:30,760
@@ -414,7 +414,8 @@ Stand up, Vanguard!
 
 94
 00:08:13,000 --> 00:08:14,260
-'Disastrous Slurper'.
+'Họa Xuyết'.
+(Họa: tai ương, Xuyết: húp)
 
 95
 00:08:14,700 --> 00:08:17,260
@@ -427,7 +428,8 @@ Tôi kết thúc lượt.
 
 97
 00:08:22,060 --> 00:08:24,060
-Anh ride 'Abyss Fishing'.
+Anh ride 'Thâm Đàm Ngư'.
+(Kẻ săn tìm dưới vực sâu)
 
 98
 00:08:24,430 --> 00:08:27,570
@@ -440,7 +442,7 @@ Call hai 'Philander'.
 
 100
 00:08:30,100 --> 00:08:31,820
-Abyss Fishing tấn công.
+Thâm Đàm Ngư tấn công.
 
 101
 00:08:32,460 --> 00:08:33,200
@@ -473,7 +475,7 @@ mà ăn nhiều damage quá rồi nhỉ?
 
 108
 00:08:50,030 --> 00:08:52,090
-Cứ ra vẻ thong thả trong lúc còn có thể đi!
+Cứ ra vẻ khi còn có thể đi!
 
 109
 00:08:52,600 --> 00:08:53,590
@@ -513,7 +515,7 @@ Araakre tấn công Philander!
 
 118
 00:09:12,400 --> 00:09:15,410
-Ồ? Tấn công rear-guard à?
+Hể? Tấn công rear-guard à?
 
 119
 00:09:15,530 --> 00:09:16,370
@@ -538,7 +540,7 @@ Nhưng đó chẳng phải nước đi tồi sao?
 
 124
 00:09:27,360 --> 00:09:29,130
-Thôi thôi, cứ xem đi.
+Nào nào, cứ chờ mà xem.
 
 125
 00:09:29,230 --> 00:09:32,010
@@ -547,7 +549,7 @@ thì sẽ biết ngay thôi!
 
 126
 00:09:32,330 --> 00:09:34,420
-Ái chà, giờ còn biết ăn nói to tát cơ đấy.
+Ái chà, gáy khét đấy.
 
 127
 00:09:34,700 --> 00:09:36,510
@@ -555,11 +557,12 @@ Hay lắm. Lượt của anh.
 
 128
 00:09:37,000 --> 00:09:38,510
-Anh ride 'Split the Preordained'.
+Anh ride 'Túc Duyên Liệt'.
+(Xé toạc mối nhân duyên đã được định sẵn)
 
 129
 00:09:38,830 --> 00:09:40,470
-Kỹ năng của Abyss Fishing,
+Kỹ năng của Thâm Đàm Ngư,
 
 130
 00:09:40,900 --> 00:09:44,380
@@ -572,20 +575,20 @@ và bỏ một lá.
 
 132
 00:09:46,300 --> 00:09:49,360
-Sử dụng Order card 'Ye Wandering Souls'.
+Sử dụng Order card 'Hỡi những linh hồn vô định!'.
 
 133
 00:09:49,460 --> 00:09:51,780
-Split the Preordained được +1 drive.
+Túc Duyên Liệt được +1 drive.
 
 134
 00:09:51,930 --> 00:09:54,320
-Ui, lại Order card!
+Ui, đến rồi mấy cái Order card!
 
 135
 00:09:54,430 --> 00:09:58,870
-Sao lại nhét đầy vào bộ bài mấy lá
-dùng một lần rồi mới có tác dụng vậy?
+Sao anh toàn nhét mấy lá
+phải bỏ đi thì mới có tác dụng vào bộ bài vậy?
 
 136
 00:09:59,400 --> 00:10:01,280
@@ -593,7 +596,7 @@ Vì đã sử dụng Order card,
 
 137
 00:10:01,460 --> 00:10:03,910
-anh call 'Roaming Prison Dragon'
+anh call 'Lưu Lạc Ngục Long'
 từ Drop Zone.
 
 138
@@ -602,8 +605,8 @@ từ Drop Zone.
 
 139
 00:10:06,430 --> 00:10:09,330
-Call 'Abomination of Impending Karma'
-và 'Sea Breeze Abduction'.
+Call 'Nghiệp Lâm Quái Ma'
+và 'Triều Phong Đoạt Giả'.
 
 140
 00:10:10,000 --> 00:10:11,920
@@ -611,7 +614,7 @@ Lại nữa à!
 
 141
 00:10:12,260 --> 00:10:13,800
-Split the Preordained tấn công.
+Túc Duyên Liệt tấn công.
 
 142
 00:10:14,230 --> 00:10:15,050
@@ -627,21 +630,21 @@ Second check.
 
 145
 00:10:18,700 --> 00:10:22,260
-Heal trigger. Abomination of Impending Karma
+Heal trigger. Nghiệp Lâm Quái Ma
 +10.000 sức mạnh.
 
 146
 00:10:23,300 --> 00:10:25,680
-Tiếp đó, kỹ năng của Sea Breeze Abduction,
+Tiếp đó, kỹ năng của Triều Phong Đoạt Giả,
 
 147
 00:10:25,900 --> 00:10:29,860
 bind một lá Order trong Drop Zone
-và thêm 'O' Brand of Corpses' lên tay.
+và thêm 'Thi Chú Ấn' lên tay.
 
 148
 00:10:30,960 --> 00:10:32,820
-Roaming Prison Dragon tấn công.
+Lưu Lạc Ngục Long tấn công.
 
 149
 00:10:33,100 --> 00:10:34,110
@@ -649,7 +652,7 @@ No guard!
 
 150
 00:10:34,830 --> 00:10:36,530
-Abomination of Impending Karma tấn công!
+Nghiệp Lâm Quái Ma tấn công!
 
 151
 00:10:37,060 --> 00:10:37,820
@@ -666,7 +669,7 @@ Damage 5-0 rồi.
 154
 00:10:41,730 --> 00:10:45,410
 Tình thế khá căng nhỉ,
-nhóc định lật ngược thế nào đây?
+nhóc định lật kèo thế nào đây?
 
 155
 00:10:45,530 --> 00:10:48,330
@@ -691,7 +694,7 @@ Greedon của tôi phải đến damage 7 mới chết!
 
 160
 00:11:01,460 --> 00:11:03,100
-Đúng là sinh vật mạnh nhất!
+Nó là sinh mệnh thể mạnh nhất!
 
 161
 00:11:03,560 --> 00:11:06,850
@@ -700,11 +703,11 @@ tép riu và tép riu!
 
 162
 00:11:07,560 --> 00:11:09,230
-Tép riu tép riu, nói nhiều quá rồi đấy?
+Tép riu tép riu, hơi bị nhiều quá rồi đấy?
 
 163
 00:11:09,330 --> 00:11:12,360
-Có bao nhiêu thì Greedon ăn hết
+Có bao nhiêu thì Greedon cũng ăn hết
 để mạnh lên bấy nhiêu!
 
 164
@@ -754,7 +757,7 @@ Nhưng chưa hết đâu...
 174
 00:11:45,700 --> 00:11:49,020
 Kỹ năng của ba 'Bubetsuu',
-call thêm một suất từ trên tay!
+ mỗi con call thêm một suất ăn từ trên tay!
 
 175
 00:11:49,360 --> 00:11:52,730
@@ -823,7 +826,7 @@ Lũ tép riu chẳng qua là mồi
 190
 00:12:28,530 --> 00:12:31,890
 Đứa nào đứa nấy
-cũng chỉ là mồi, mồi, mồi!
+cũng chỉ là mồi, là mồi, là mồi, là mồi mà thôi!
 
 191
 00:12:32,260 --> 00:12:34,270
@@ -861,7 +864,7 @@ Bravo, bravo. Giỏi lắm.
 
 199
 00:13:03,760 --> 00:13:06,760
-Thôi thì,
+Giờ thì,
 đến lượt anh thử nghiệm nhé.
 
 200
@@ -908,7 +911,7 @@ Cái này... là Suo làm sao?
 
 210
 00:14:59,600 --> 00:15:00,390
-Ai đấy?!
+Cậu là ai?!
 
 211
 00:15:00,730 --> 00:15:01,970
@@ -917,24 +920,24 @@ A, cháu xin lỗi!
 212
 00:15:02,530 --> 00:15:04,500
 Cháu chào chú,
-cháu là... của Yobitsugi-kun...
+cháu với Yobitsugi-kun là...
 
 213
 00:15:04,550 --> 00:15:05,560
-Của Suo?
+Suo ư?
 
 214
 00:15:07,100 --> 00:15:08,060
-Bạn ạ!
+Hai đứa là bạn ư!
 
 215
 00:15:08,430 --> 00:15:11,070
-Bạn à? Ra vậy...
+Bạn à? Chắc vậy ạ...
 
 216
 00:15:12,830 --> 00:15:16,360
 Thì ra là vậy! Cảm ơn cháu nhiều lắm
-vì đã làm nhiều thứ cho Suo như thế!
+vì đã làm đến vậy cho Suo!
 
 217
 00:15:16,830 --> 00:15:19,870
@@ -966,7 +969,7 @@ có lẽ an toàn hơn.
 
 223
 00:15:36,000 --> 00:15:38,840
-Ừ, vậy thì tối nay cháu cứ ngủ lại đây.
+Ừ, vậy thì tối nay cháu cứ ngủ lại đây nhé.
 
 224
 00:15:39,300 --> 00:15:40,680
@@ -974,7 +977,7 @@ có lẽ an toàn hơn.
 
 225
 00:15:57,930 --> 00:15:59,530
-Ở đây... chẳng có gì cả.
+Ở đây... cũng chẳng có gì cả.
 
 226
 00:16:06,260 --> 00:16:07,160
@@ -986,11 +989,11 @@ Yobitsugi, tớ vào nhé!
 
 228
 00:16:14,000 --> 00:16:16,050
-Bố cậu bảo xuống ăn tối kìa.
+Bố cậu gọi xuống ăn tối kìa.
 
 229
 00:16:16,630 --> 00:16:19,180
-Còn bảo tối nay tớ ngủ ở phòng cậu.
+Còn bảo tối nay tớ có thể ngủ ở phòng cậu nữa.
 
 230
 00:16:20,230 --> 00:16:22,300
@@ -1002,7 +1005,7 @@ Không phải bố tôi.
 
 232
 00:16:25,760 --> 00:16:28,350
-Bố mẹ tôi... chết rồi.
+Bố mẹ tôi... đã mất rồi.
 
 233
 00:16:29,330 --> 00:16:32,060
@@ -1011,7 +1014,7 @@ Cấm Kỵ? Nghĩa là sao vậy?
 234
 00:16:32,760 --> 00:16:37,860
 Một lãnh địa con người tuyệt đối không được bước qua.
-Một điều cấm kỵ không được vi phạm.
+Một 'Taboo' không được vi phạm.
 
 235
 00:16:38,160 --> 00:16:42,280
@@ -1036,8 +1039,8 @@ Lượt của anh!
 
 240
 00:16:54,100 --> 00:16:57,920
-Trên vũ đài mang tên hỗn độn...
-hỡi địa ngục, hãy nhảy múa!
+Trên vũ đài mang tên hỗn độn này...
+hãy nhảy múa đi hỡi địa ngục!
 
 241
 00:16:58,130 --> 00:17:01,970
@@ -1049,7 +1052,7 @@ Nào... Hãy thức tỉnh khỏi giấc ngủ sâu.
 
 243
 00:17:16,800 --> 00:17:19,780
-Và giáng xuống hiện thế
+Và giáng xuống thế giới đang
 ngập tràn bi thương và tuyệt vọng này!
 
 244
@@ -1076,12 +1079,13 @@ Thêm nữa, kỹ năng khác của Zorga Nadir,
 
 249
 00:17:36,500 --> 00:17:41,090
-dùng 'O' Brand of Corpses' trên tay
-và 'Ye Wandering Souls' trong Bind Zone...
+dùng 'Thi Chú Ân' trên tay
+và 'Hỡi những linh hồn vô định' trong Bind Zone...
 
 250
 00:17:41,330 --> 00:17:42,550
-...để Alchemagic!
+...để 'Ma Hợp Thành'!
+(Dung hợp ma pháp)
 
 251
 00:17:46,000 --> 00:17:47,140
@@ -1089,8 +1093,8 @@ Gay rồi...
 
 252
 00:17:47,530 --> 00:17:51,980
-Nhờ Alchemagic, kỹ năng của hai Order
-phát động liên tiếp.
+Nhờ 'Ma Hợp Thành', kỹ năng của hai Order
+có thể được phát động liên tiếp.
 
 253
 00:17:52,030 --> 00:17:55,140
@@ -1103,7 +1107,7 @@ Zorga được +1 drive.
 
 255
 00:17:57,700 --> 00:18:00,320
-Call 'Roaming Prison Dragon' từ Drop Zone.
+Call Lưu Lạc Ngục Long từ Drop Zone.
 
 256
 00:18:00,400 --> 00:18:03,200
@@ -1111,7 +1115,7 @@ Call 'Roaming Prison Dragon' từ Drop Zone.
 
 257
 00:18:03,400 --> 00:18:07,050
-Chưa hết đâu! Call 'Abomination of Impending Karma'
+Chưa hết đâu! Call 'Nghiệp Lâm Quái Ma'
 từ Drop Zone.
 
 258
@@ -1133,7 +1137,7 @@ G-Gay rồi!
 
 262
 00:18:15,500 --> 00:18:19,670
-Ai cũng mong ước một điều...
+Ai cũng ướ nguyên một điều...
 là lấy lại những gì đã mất.
 
 263
@@ -1160,12 +1164,12 @@ Nếu ước nguyện sinh ra từ trái tim,
 
 268
 00:18:33,260 --> 00:18:36,940
-thì anh sẽ khẳng định tất cả ước nguyện,
-tất cả dục vọng của con người!
+thì anh đây công nhận tất cả ước nguyện,
+hay cả dục vọng của con người!
 
 269
 00:18:37,460 --> 00:18:39,150
-Abomination of Impending Karma tấn công!
+Nghiệp Lâm Quái Ma tấn công!
 
 270
 00:18:39,400 --> 00:18:40,570
@@ -1173,7 +1177,7 @@ No guard!
 
 271
 00:18:41,830 --> 00:18:44,280
-Greedon của tôi không thua ông đâu!
+Greedon của tô sẽ không thua loại như ông đâu!
 
 272
 00:18:45,200 --> 00:18:49,080
@@ -1182,7 +1186,7 @@ tấn công Vanguard!
 
 273
 00:18:49,630 --> 00:18:52,250
-Rót đầy, rót đầy chén này.
+Lấp đầy đi, lấp đầy đi, hỡi tửu bôi (sakazuki: chén rượu).
 
 274
 00:18:52,430 --> 00:18:54,660
@@ -1207,7 +1211,7 @@ Divine Skill phát động!
 
 279
 00:19:07,730 --> 00:19:11,470
-Stand 'Abomination of Impending Karma'
+Stand 'Nghiệp Lâm Quái Ma'
 và 'Philander' cùng cột!
 
 280
@@ -1236,7 +1240,7 @@ Critical trigger.
 
 286
 00:19:27,830 --> 00:19:31,200
-Roaming Prison Dragon +10.000 sức mạnh
+Lang thang +10.000 sức mạnh
 và thêm một critical.
 
 287
@@ -1245,7 +1249,7 @@ Gay rồi! Gay rồi!
 
 288
 00:19:36,600 --> 00:19:38,830
-Roaming Prison Dragon tấn công.
+Lưu Lạc Ngục Long tấn công.
 
 289
 00:19:39,430 --> 00:19:42,500
@@ -1272,7 +1276,7 @@ mà con người mới thú vị!
 
 294
 00:19:58,200 --> 00:20:02,480
-Philander boost, Abomination of Impending Karma
+Philander boost, Nghiệp Lâm Quái ma
 tấn công Vanguard!
 
 295
@@ -1281,11 +1285,11 @@ No guard!
 
 296
 00:20:09,060 --> 00:20:10,780
-Lòng tham đó của nhóc,
+Cường Dục đó của nhóc,
 
 297
 00:20:11,520 --> 00:20:15,700
-anh sẽ nuốt trọn, không chừa chút nào!
+anh sẽ nuốt trọn, không chừa một chút nào!
 
 298
 00:20:22,430 --> 00:20:24,130
@@ -1293,7 +1297,7 @@ Cảm ơn vì bữa ăn.
 
 299
 00:20:26,560 --> 00:20:28,330
-Một thí nghiệm hay đấy.
+Một thí nghiệm tốt đấy.
 
 300
 00:20:28,900 --> 00:20:31,220
@@ -1307,7 +1311,7 @@ giữa lúc Vận Mệnh Đại Chiến diễn ra.
 302
 00:20:36,560 --> 00:20:40,310
 Phản ứng lúc nãy... quả nhiên
-nơi đó là điểm dị thường sao?
+nơi đó là đặc dị điểm sao?
 
 303
 00:20:40,900 --> 00:20:41,940
@@ -1319,7 +1323,7 @@ Masanori!
 
 305
 00:20:44,830 --> 00:20:48,190
-Kể tôi nghe đi! Dục vọng của ông,
+Kể tôi nghe đi! Dục vọng của Masanori,
 ước nguyện của ông là gì?!
 
 306
@@ -1342,8 +1346,8 @@ có khi cũng vui đấy.
 
 310
 00:21:00,800 --> 00:21:04,920
-Dù gì thì Cấm Kỵ (kinki) và Kỳ Tích (kiseki)
-cũng chỉ khác nhau một chữ thôi mà.
+Dù gì thì Cấm Kỵ và Kỳ Tích 
+cũng chỉ khác nhau đúng một chữ mà thôi.
 
 311
 00:21:06,460 --> 00:21:09,470
@@ -1392,7 +1396,7 @@ thằng bé đã sợ hãi đến mức nào.
 
 321
 00:21:44,030 --> 00:21:49,260
-Chú nghĩ khi còn nhỏ như vậy, nó đã tắt
+Chú nghĩ vì còn nhỏ như vậy, nó đã tắt
 công tắc trái tim để tự bảo vệ mình.
 
 322
@@ -1422,7 +1426,7 @@ mình hiểu cảm giác của cậu ấy,
 327
 00:22:12,760 --> 00:22:17,030
 nhưng sau khi bố mẹ cháu ly hôn,
-bố cháu lúc nào cũng bận việc.
+bố cháu thì lúc nào cũng bận việc.
 
 328
 00:22:18,000 --> 00:22:22,410
@@ -1445,7 +1449,7 @@ một người bạn cùng lớp như cháu.
 332
 00:22:31,500 --> 00:22:35,720
 Chú biết nó là đứa khó gần, nhưng nếu
-cháu làm bạn với nó thì chú vui lắm.
+cháu có thể làm bạn với nó thì chú vui lắm.
 
 333
 00:22:37,500 --> 00:22:38,350
@@ -1462,13 +1466,13 @@ Chẳng có gì á?
 
 336
 00:22:57,100 --> 00:23:00,160
-Biết không, một ngày nào đó
-tớ muốn thấy cậu cười.
+Biết không, một ngày nào đó tớ muốn thấy cậu cười.
+(cme đực ngài cũng ko tha ak)
 
 337
 00:23:00,660 --> 00:23:04,290
-Dù cậu có nghĩ tớ nhiều chuyện,
-hay thấy tớ phiền phức đi nữa.
+Dù cho cậu có tháy tớ nhiều chuyện,
+hay thấy tớ phiền phức đi chăng nữa.
 
 338
 00:23:04,400 --> 00:23:05,210
@@ -1489,12 +1493,12 @@ Ngại chết đi được!
 
 342
 00:23:10,900 --> 00:23:13,030
-- Không cho nói luôn à?!
+- Không cho to giải thích luôn à?!
 - Ồn quá.
 
 343
 00:23:13,130 --> 00:23:15,470
-- Này, tớ chỉ là...
+- Này nhé, ban nãy tớ chỉ là...
 - Ồn quá.
 
 344
@@ -1514,11 +1518,11 @@ Iseki Masanori.
 347
 00:23:32,700 --> 00:23:37,070
 Để thay đổi vận mệnh,
-tôi muốn anh ngăn chặn một người.
+có một nhân vật tôi muốn anh ngăn chặn.
 
 348
 00:23:38,160 --> 00:23:40,450
-Kẻ sẽ mang đến vận mệnh chết chóc.
+Tồn tại sẽ mang đến vận mệnh chết chóc.
 
 349
 00:23:41,760 --> 00:23:43,410
@@ -1575,5 +1579,5 @@ Như vậy cũng được sao?
 
 361
 00:26:26,480 --> 00:26:29,770
-{\an8}Mộng Tưởng Của Thiếu Nữ
-
+{\an8}Mộng Tưởng Thiếu Nữ
+(chơi chữ, Mộng Tưởng và Vô Song đều đọc là Musō)
