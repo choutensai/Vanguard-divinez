@@ -1471,7 +1471,7 @@ Biết không, một ngày nào đó tớ muốn thấy cậu cười.
 
 337
 00:23:00,660 --> 00:23:04,290
-Dù cho cậu có tháy tớ nhiều chuyện,
+Dù cho cậu có thấy tớ nhiều chuyện,
 hay thấy tớ phiền phức đi chăng nữa.
 
 338
@@ -1493,7 +1493,7 @@ Ngại chết đi được!
 
 342
 00:23:10,900 --> 00:23:13,030
-- Không cho to giải thích luôn à?!
+- Không cho tớ giải thích luôn à?!
 - Ồn quá.
 
 343
