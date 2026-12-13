@@ -414,7 +414,7 @@ Stand up, Vanguard!
 
 94
 00:08:13,000 --> 00:08:14,260
-'Kẻ Húp Tai Ương'.
+'Disastrous Slurper'.
 
 95
 00:08:14,700 --> 00:08:17,260
@@ -427,7 +427,7 @@ Tôi kết thúc lượt.
 
 97
 00:08:22,060 --> 00:08:24,060
-Anh ride 'Kẻ Câu Đầm Sâu'.
+Anh ride 'Abyss Fishing'.
 
 98
 00:08:24,430 --> 00:08:27,570
@@ -436,11 +436,11 @@ và Energy charge.
 
 99
 00:08:28,100 --> 00:08:29,760
-Call hai 'Quý Công Tử Ngạo Nghễ, Philander'.
+Call hai 'Philander'.
 
 100
 00:08:30,100 --> 00:08:31,820
-'Kẻ Câu Đầm Sâu' tấn công.
+Abyss Fishing tấn công.
 
 101
 00:08:32,460 --> 00:08:33,200
@@ -555,11 +555,11 @@ Hay lắm. Lượt của anh.
 
 128
 00:09:37,000 --> 00:09:38,510
-Anh ride 'Kẻ Xé Túc Duyên'.
+Anh ride 'Split the Preordained'.
 
 129
 00:09:38,830 --> 00:09:40,470
-Kỹ năng của 'Kẻ Câu Đầm Sâu',
+Kỹ năng của Abyss Fishing,
 
 130
 00:09:40,900 --> 00:09:44,380
@@ -572,11 +572,11 @@ và bỏ một lá.
 
 132
 00:09:46,300 --> 00:09:49,360
-Sử dụng Order card 'Hỡi Linh Hồn Không Nơi Nương Tựa'.
+Sử dụng Order card 'Ye Wandering Souls'.
 
 133
 00:09:49,460 --> 00:09:51,780
-'Kẻ Xé Túc Duyên' được +1 drive.
+Split the Preordained được +1 drive.
 
 134
 00:09:51,930 --> 00:09:54,320
@@ -593,7 +593,7 @@ Vì đã sử dụng Order card,
 
 137
 00:10:01,460 --> 00:10:03,910
-anh call 'Ngục Long Lang Thang'
+anh call 'Roaming Prison Dragon'
 từ Drop Zone.
 
 138
@@ -602,8 +602,8 @@ từ Drop Zone.
 
 139
 00:10:06,430 --> 00:10:09,330
-Call 'Quái Ma Nghiệp Lâm'
-và 'Kẻ Bắt Cóc Gió Biển'.
+Call 'Abomination of Impending Karma'
+và 'Sea Breeze Abduction'.
 
 140
 00:10:10,000 --> 00:10:11,920
@@ -611,7 +611,7 @@ Lại nữa à!
 
 141
 00:10:12,260 --> 00:10:13,800
-'Kẻ Xé Túc Duyên' tấn công.
+Split the Preordained tấn công.
 
 142
 00:10:14,230 --> 00:10:15,050
@@ -627,21 +627,21 @@ Second check.
 
 145
 00:10:18,700 --> 00:10:22,260
-Heal trigger. 'Quái Ma Nghiệp Lâm'
+Heal trigger. Abomination of Impending Karma
 +10.000 sức mạnh.
 
 146
 00:10:23,300 --> 00:10:25,680
-Tiếp đó, kỹ năng của 'Kẻ Bắt Cóc Gió Biển',
+Tiếp đó, kỹ năng của Sea Breeze Abduction,
 
 147
 00:10:25,900 --> 00:10:29,860
 bind một lá Order trong Drop Zone
-và thêm 'Hỡi Ấn Chú Thi Hài' lên tay.
+và thêm 'O' Brand of Corpses' lên tay.
 
 148
 00:10:30,960 --> 00:10:32,820
-'Ngục Long Lang Thang' tấn công.
+Roaming Prison Dragon tấn công.
 
 149
 00:10:33,100 --> 00:10:34,110
@@ -649,7 +649,7 @@ No guard!
 
 150
 00:10:34,830 --> 00:10:36,530
-'Quái Ma Nghiệp Lâm' tấn công!
+Abomination of Impending Karma tấn công!
 
 151
 00:10:37,060 --> 00:10:37,820
@@ -1076,8 +1076,8 @@ Thêm nữa, kỹ năng khác của Zorga Nadir,
 
 249
 00:17:36,500 --> 00:17:41,090
-dùng 'Hỡi Ấn Chú Thi Hài' trên tay
-và 'Hỡi Linh Hồn Không Nơi Nương Tựa' trong Bind Zone...
+dùng 'O' Brand of Corpses' trên tay
+và 'Ye Wandering Souls' trong Bind Zone...
 
 250
 00:17:41,330 --> 00:17:42,550
@@ -1103,7 +1103,7 @@ Zorga được +1 drive.
 
 255
 00:17:57,700 --> 00:18:00,320
-Call 'Ngục Long Lang Thang' từ Drop Zone.
+Call 'Roaming Prison Dragon' từ Drop Zone.
 
 256
 00:18:00,400 --> 00:18:03,200
@@ -1111,7 +1111,7 @@ Call 'Ngục Long Lang Thang' từ Drop Zone.
 
 257
 00:18:03,400 --> 00:18:07,050
-Chưa hết đâu! Call 'Quái Ma Nghiệp Lâm'
+Chưa hết đâu! Call 'Abomination of Impending Karma'
 từ Drop Zone.
 
 258
@@ -1165,7 +1165,7 @@ tất cả dục vọng của con người!
 
 269
 00:18:37,460 --> 00:18:39,150
-'Quái Ma Nghiệp Lâm' tấn công!
+Abomination of Impending Karma tấn công!
 
 270
 00:18:39,400 --> 00:18:40,570
@@ -1207,7 +1207,7 @@ Divine Skill phát động!
 
 279
 00:19:07,730 --> 00:19:11,470
-Stand 'Quái Ma Nghiệp Lâm'
+Stand 'Abomination of Impending Karma'
 và 'Philander' cùng cột!
 
 280
@@ -1236,7 +1236,7 @@ Critical trigger.
 
 286
 00:19:27,830 --> 00:19:31,200
-'Ngục Long Lang Thang' +10.000 sức mạnh
+Roaming Prison Dragon +10.000 sức mạnh
 và thêm một critical.
 
 287
@@ -1245,7 +1245,7 @@ Gay rồi! Gay rồi!
 
 288
 00:19:36,600 --> 00:19:38,830
-'Ngục Long Lang Thang' tấn công.
+Roaming Prison Dragon tấn công.
 
 289
 00:19:39,430 --> 00:19:42,500
@@ -1272,7 +1272,7 @@ mà con người mới thú vị!
 
 294
 00:19:58,200 --> 00:20:02,480
-Philander boost, 'Quái Ma Nghiệp Lâm'
+Philander boost, Abomination of Impending Karma
 tấn công Vanguard!
 
 295
