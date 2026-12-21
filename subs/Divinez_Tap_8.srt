@@ -312,21 +312,21 @@ Xin lỗi đã để quý vị chờ lâu!
 72
 00:06:50,560 --> 00:06:54,770
 Sau đây là trận chung kết
-Cúp Đăng Môn Long Vanguard!
+Cúp Đăng Long Vanguard xin phép được bắt đầu!
 
 73
 00:06:56,060 --> 00:06:58,100
-Hai người đã vượt qua những trận chiến
-khốc liệt để đến được đây!
+Vượt qua những trận chiến
+khốc liệt để đến được đây chính là hai người này!
 
 74
 00:06:58,600 --> 00:07:03,150
-Chiến thuật phải thay đổi
-tùy vào việc đi trước hay đi sau,
+Đi trước hay đi sau, tùy vào đó mà
+chiến thuật sẽ phải thay đổi
 
 75
 00:07:03,530 --> 00:07:05,360
-nhưng xét theo chủ đề của bộ bài...
+nhưng xét theo chủ đề của bộ bài đó thì...
 
 76
 00:07:05,430 --> 00:07:08,950
@@ -339,7 +339,7 @@ tuyển thủ Inabe Nao!
 
 78
 00:07:12,240 --> 00:07:16,830
-tay đấu kỳ cựu đã có màn tái xuất ngoạn mục
+bài thut kỳ cựu đã có màn tái xuất ngoạn mục
 sau lần giải nghệ đột ngột năm nào!
 
 79
@@ -352,12 +352,11 @@ Mong được chỉ giáo.
 
 81
 00:07:25,300 --> 00:07:27,170
-Đối thủ là Kirishima Mondo-san,
+Đối thủ là thành viên đội pro JIGEN,
 
 82
 00:07:27,900 --> 00:07:32,590
-thành viên đội pro JIGEN,
-lọt top 8 giải Deluxe lần thứ nhất.
+lọt top 8 giải Deluxe lần thứ nhất, Kirishima Mondo-san .
 
 83
 00:07:33,160 --> 00:07:35,220
@@ -382,11 +381,11 @@ lên pro sẽ rộng mở hơn nhiều.
 
 88
 00:07:48,060 --> 00:07:49,860
-Người như thế nhiều lắm.
+Cũng nhiều người như em lắm.
 
 89
 00:07:50,130 --> 00:07:53,620
-Nhưng muốn lên pro à...
+Nhưng mà lên pro à...
 Chắc vất vả lắm nhỉ.
 
 90
@@ -396,30 +395,31 @@ Phải, rất vất vả.
 91
 00:07:56,030 --> 00:08:00,710
 Trở thành pro hay tiếp tục làm pro
-đều là con đường đầy chông gai.
+đều là con đường đầy chông gai mà nhỉ.
 
 92
 00:08:01,630 --> 00:08:05,540
-Vậy tại sao anh lại
+Vậy thì tại sao anh lại
 quay lại làm pro ạ?
 
 93
 00:08:06,460 --> 00:08:09,700
-Có nhiều lý do,
-nhưng lý do lớn nhất là...
+Thì cũng có nhiều lý do,
+có mà lý do lớn nhất là...
 
 94
 00:08:10,460 --> 00:08:13,260
-vì có người mà anh muốn
-cho thấy bóng lưng của mình, chắc vậy.
+vì có người khiến anh muốn
+làm một gương tấm gương tốt, chắc vậy.
 
 95
 00:08:14,200 --> 00:08:15,720
-Bóng lưng muốn cho thấy...?
+Một gương tấm gương tốt...?
+(tấm lưng muốn người khác nhìn thấy/noi theo)
 
 96
 00:08:16,030 --> 00:08:19,680
-Anh muốn ra dáng ngầu một chút...
+Anh muốn tỏ ra ngầu một chút ấy mà...
 với tư cách một người cha!
 
 97
@@ -432,7 +432,7 @@ Stand up, Vanguard.
 
 99
 00:08:33,200 --> 00:08:35,120
-'Heated Blade, Ardart'.
+'Nhiệt Khí Chi Nhận, Ardart'.
 
 100
 00:08:35,730 --> 00:08:38,200
@@ -448,7 +448,7 @@ Em ride 'Blazembar'.
 
 103
 00:08:43,000 --> 00:08:45,960
-Đặt Energy Generator.
+sau đó là đặt Energy Generator.
 Em kết thúc lượt.
 
 104
@@ -462,12 +462,12 @@ Anh ride 'Galactic B-Hero, Architect Paseel'.
 106
 00:08:51,630 --> 00:08:56,090
 Nhờ kỹ năng của Paseel, thêm
-'Galactic Base "A.E.G.I.S."' lên tay.
+'Hero's Base "A.E.G.I.S."' lên tay.
 
 107
 00:08:56,700 --> 00:09:00,060
 'A.E.G.I.S.'...
-Lá bài chủ chốt trong bộ bài của Mondo-san.
+Lá keycard trong bộ bài của Mondo-san.
 
 108
 00:09:00,730 --> 00:09:03,980
@@ -532,7 +532,7 @@ Anh ride 'Galactic B-Hero, Wired Klosten'.
 
 123
 00:09:32,930 --> 00:09:35,050
-Tập hợp lại đi, hỡi các anh hùng.
+Hãy tâp hợp lại đây, hỡi các anh hùng.
 
 124
 00:09:35,530 --> 00:09:37,510
@@ -635,13 +635,13 @@ chiến thuật của anh ấy càng đa dạng.
 
 147
 00:10:45,230 --> 00:10:48,710
-'Đa toán thắng, thiểu toán bại'.
+'Đa toán thắng, thiểu toán bại' nhỉ.
 (Tính kỹ thì thắng, tính ít thì thua - Tôn Tử)
 
 148
 00:10:49,630 --> 00:10:52,210
-Phải đánh sập trước khi
-anh ấy kịp lấy đà!
+Trước khi anh ấy kịp có đà,
+mình phải ra kiếm trước!
 
 149
 00:10:52,600 --> 00:10:53,880
@@ -649,16 +649,16 @@ Lượt của em!
 
 150
 00:11:59,200 --> 00:12:01,290
-Gió mát quá!
+Gió mát quá đi!
 
 151
 00:12:02,360 --> 00:12:03,800
-Nhìn kìa, nhìn kìa!
+Nhìn kìa, nhìn kìa Mi-tan!
 
 152
 00:12:03,930 --> 00:12:06,840
 Mà này, cô senpai đó
-là bạn gái của cậu à?
+là bạn gái của Akina-kun à?
 
 153
 00:12:06,930 --> 00:12:07,700
@@ -679,7 +679,7 @@ Cô ấy là người thế nào?
 
 157
 00:12:14,700 --> 00:12:15,560
-Ừm...
+Eto...
 
 158
 00:12:16,400 --> 00:12:19,310
@@ -697,7 +697,7 @@ Nao-senpai ấy.
 
 161
 00:12:31,860 --> 00:12:32,820
-Tăng tốc nào!
+Bay thôi nào!
 
 162
 00:12:33,230 --> 00:12:35,580
@@ -727,7 +727,7 @@ Ride!
 
 168
 00:13:01,630 --> 00:13:03,480
-Lá bài mà anh chưa từng thấy.
+Lá bài mà mình chưa từng thấy.
 
 169
 00:13:05,160 --> 00:13:06,270
@@ -747,7 +747,7 @@ Boulder Axe tấn công!
 
 173
 00:13:15,030 --> 00:13:16,950
-Xuất kích đi, các anh hùng!
+Đến lúc rồi, hỡi những anh hùng!
 
 174
 00:13:17,830 --> 00:13:19,540
@@ -760,11 +760,11 @@ guard bằng Aspida đã scout!
 
 176
 00:13:24,530 --> 00:13:26,590
-Intercept thêm bằng Sufrey!
+thêm nữa là intercept thêm bằng Sufrey!
 
 177
 00:13:28,800 --> 00:13:32,930
-Kết thúc trận đánh,
+Sau khi kết thúc bước chiến đấu,
 retire Boulder Axe và rút một lá.
 
 178
@@ -795,8 +795,8 @@ và thêm một critical.
 
 184
 00:13:52,830 --> 00:13:55,740
-Để em cho anh thấy
-tinh túy của nhị đao lưu!
+Tinh túy của nhị đao lưu,
+em sẽ cho a chiêm ngưỡng nó!
 
 185
 00:13:56,700 --> 00:13:57,960
@@ -833,7 +833,7 @@ mà chỉ trúng có một.
 
 193
 00:14:20,530 --> 00:14:25,270
-Tham thì muốn thêm một damage nữa,
+Mình thì muốn xin thêm một damage nữa,
 nhưng đúng là không dễ ăn chút nào.
 
 194
@@ -843,7 +843,7 @@ Em kết thúc lượt.
 195
 00:14:27,260 --> 00:14:30,190
 Varga Dragres...
-Đúng là lá bài ghê gớm.
+Đúng là một lá bài tuyệt vời.
 
 196
 00:14:34,560 --> 00:14:36,780
@@ -864,8 +864,8 @@ Lượt của anh!
 
 200
 00:14:47,760 --> 00:14:50,750
-Hỡi tiếng gầm của chính nghĩa...
-hãy vang dội khắp ngân hà.
+Hãy vang dội khắp ngân hà,
+hỡi tiếng gầm của chính nghĩa....
 
 201
 00:14:51,260 --> 00:14:56,720
@@ -878,7 +878,7 @@ Ride...
 
 203
 00:15:16,930 --> 00:15:18,780
-Triệu tập thêm anh hùng.
+Tiếp tục triệu tập thêm anh hùng.
 
 204
 00:15:19,800 --> 00:15:23,120
@@ -891,7 +891,7 @@ Kỹ năng khác của 'A.E.G.I.S.' phát động!
 
 206
 00:15:26,030 --> 00:15:31,000
-Rest và bỏ một lá trên tay,
+Rest nó và bỏ một lá trên tay,
 call 'Sender Faris' đã scout!
 
 207
@@ -925,7 +925,7 @@ Xoay vòng kỹ năng không chút thừa thãi.
 213
 00:15:57,530 --> 00:16:01,660
 Hỡi các anh hùng,
-đã đến lúc hợp sức lại rồi!
+bây giờ chính là thời khắc tập hợp thứ sức mạnh lại!
 
 214
 00:16:02,360 --> 00:16:03,410
@@ -976,7 +976,7 @@ Matyz thêm một critical!
 
 225
 00:16:31,630 --> 00:16:34,360
-Kết thúc trận đánh,
+Kết thúc tấn công,
 kỹ năng của Foriel phát động.
 
 226
@@ -994,7 +994,7 @@ No guard.
 
 229
 00:16:43,260 --> 00:16:44,700
-Mất quân tấn công rồi!
+Quân tấn công bị tiêu diệt mất rồi!
 
 230
 00:16:44,830 --> 00:16:46,290
@@ -1020,11 +1020,11 @@ lại ra guard tiếp.
 
 235
 00:17:01,630 --> 00:17:03,010
-Chính xác.
+Chính là như vậy đấy.
 
 236
 00:17:03,500 --> 00:17:06,890
-Các anh hùng tề tựu nơi 'A.E.G.I.S.'
+Các anh hùng tề tựu tại 'A.E.G.I.S.'
 không có lấy một kẽ hở!
 
 237
@@ -1033,7 +1033,7 @@ No guard.
 
 238
 00:17:11,900 --> 00:17:14,900
-Woa! Bố giỏi quá!
+Tuyệt quá! Quả là bố!
 
 239
 00:17:16,430 --> 00:17:17,530
@@ -1049,12 +1049,12 @@ Rear-guard còn một.
 
 242
 00:17:23,460 --> 00:17:25,620
-Lượt sau khó mà trụ nổi.
+Muốn thủ qua lượt sau thì thật sự rất khó.
 
 243
 00:17:26,560 --> 00:17:28,870
 Muốn thắng thì lượt này
-phải gây 3 damage.
+phải gây được 3 damage.
 
 244
 00:17:29,760 --> 00:17:31,920
@@ -1079,8 +1079,8 @@ Cố lên, Nao-senpai!
 
 249
 00:18:09,230 --> 00:18:12,040
-Em nhớ ra rồi,
-em còn một lý do khác để muốn thắng.
+Lý do muốn thắng,
+em vừa nhớ ra thêm 1 cái nữa rồi .
 
 250
 00:18:12,830 --> 00:18:13,750
@@ -1088,7 +1088,7 @@ em còn một lý do khác để muốn thắng.
 
 251
 00:18:14,130 --> 00:18:19,020
-Em cũng có người mà em muốn
+Bởi vì em cũng có người mà em muốn
 cho thấy bóng lưng ngầu của mình!
 
 252
@@ -1101,12 +1101,12 @@ Draw!
 
 254
 00:18:26,900 --> 00:18:29,640
-Đúng là luôn đến
-vào thời điểm đẹp nhất mà.
+Cậu đúng là luôn timing mà xuất hiện
+vào những thời điểm quan trọng mà.
 
 255
 00:18:31,330 --> 00:18:34,300
-Cùng ta tiến lên nào, phân thân của ta!
+Cùng nhau tiến lên nào, phân thân của ta!
 
 256
 00:18:34,760 --> 00:18:37,150
@@ -1149,7 +1149,7 @@ Guard từ scout! Guard thêm nữa!
 
 265
 00:19:02,300 --> 00:19:03,630
-Nhận lấy nhát kiếm này!
+Nhất đao lưỡng đoạn!
 
 266
 00:19:04,600 --> 00:19:06,340
@@ -1187,7 +1187,7 @@ Varga Dragres +10.000 sức mạnh.
 
 274
 00:19:29,130 --> 00:19:30,700
-Rút được lá tốt đấy.
+Lật ra bài ngon đấy chứ.
 
 275
 00:19:31,360 --> 00:19:32,910
@@ -1199,7 +1199,7 @@ Nhờ kỹ năng, stand.
 
 277
 00:19:35,660 --> 00:19:37,000
-Đánh tiếp!
+Tiếp tục lên đây!
 
 278
 00:19:38,000 --> 00:19:39,830
@@ -1231,8 +1231,8 @@ Anh đoán đúng rồi.
 
 285
 00:19:55,330 --> 00:19:58,900
-Kiếm của Varga Dragres
-ba lần lóe sáng.
+Nhất thiểm của Varga Dragres,
+sẽ rực sáng lần thứ 3.
 
 286
 00:19:59,330 --> 00:20:00,940
@@ -1279,8 +1279,8 @@ Bố ơi!
 
 296
 00:20:30,260 --> 00:20:34,430
-Có vẻ cả hai ta đều chung cảm giác
-không thể thua vì người mình trân trọng.
+Có vẻ cả hai ta đều có chung cảm giác
+không muốn thua vì những người quan trọng nhỉ.
 
 297
 00:20:34,760 --> 00:20:35,560
@@ -1351,7 +1351,7 @@ Inabe Nao.
 313
 00:22:03,130 --> 00:22:06,940
 Thích quá, thích quá!
-Em cũng muốn chơi pháo hoa.
+Chị cũng muốn chơi pháo hoa quá.
 
 314
 00:22:07,360 --> 00:22:09,730
@@ -1397,7 +1397,7 @@ Cảm ơn em đã đến cổ vũ chị.
 
 324
 00:22:39,760 --> 00:22:42,100
-Nhờ có Aki-kun mà chị có thêm can đảm.
+Nhờ có Aki-kun mà chị mới có thêm dũng khí.
 
 325
 00:22:42,760 --> 00:22:44,020
@@ -1409,7 +1409,7 @@ Cuối cùng cũng đến lượt mình à.
 
 327
 00:23:02,960 --> 00:23:06,540
-Thôi thì đáp lại kỳ vọng vậy.
+Thôi thì đành đáp lại kỳ vọng vậy.
 
 328
 00:23:10,060 --> 00:23:11,210
@@ -1432,7 +1432,7 @@ lá bài Vận Mệnh Giả!
 332
 00:23:26,630 --> 00:23:29,770
 Không thể nào!
-Lẽ ra chỉ có sáu lá thôi chứ.
+Vận Mệnh Giả lẽ ra chỉ có sáu lá thôi chứ.
 
 333
 00:23:30,500 --> 00:23:31,360
@@ -1445,11 +1445,11 @@ thì tôi đã chẳng ở đây.
 
 335
 00:23:36,530 --> 00:23:38,360
-Cậu định làm gì?
+Rốt cuộc thì cậu muốn làm gì?
 
 336
 00:23:39,900 --> 00:23:43,040
-Kẻ sở hữu lá bài Vận Mệnh Giả thứ bảy!
+Hỡi người sở hữu lá bài Vận Mệnh Giả thứ bảy!
 
 337
 00:25:44,820 --> 00:25:45,900
@@ -1498,5 +1498,5 @@ kể chuyện chẳng liên quan chứ.
 
 347
 00:26:26,570 --> 00:26:29,850
-{\an8}Cấm Kỵ Dẫn Tới Số Không
+{\an8}Cấm Kỵ Nơi Số Không
 
